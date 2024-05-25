@@ -1,0 +1,17 @@
+Module 2 -> Offline
+
+Aim-Understand fundamentals of a programming language and be able to solve problems in that language.
+
+Curriculum-
+1.Understanding logic behind data structures & algorithms, and implementing using Javascript. (84 hours + 140 hours)
+
+Topics to be Included-
+1.Asyn + await
+2.Classes -> Freecodecamp
+3.Unit testing - concepts and usage
+4.Functional programming - map, filter, reduce
+5.Map/Hashing -> Basic concepts
+6.Tree/BST 
+7.Sorting algorithms - Selection, bubble, insertion, quick (optional mega, shell)
+8.Searching algorithms - Binary search and linear search (Concepts)
+9.DP -> fibonacci and longest common substring (Concepts)
