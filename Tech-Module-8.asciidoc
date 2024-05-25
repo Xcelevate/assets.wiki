@@ -1,0 +1,8 @@
+Module 8 -> Offline
+
+Aim - Create dynamic web pages using Next Js and React on Server side. (160 hours)
+
+Learning Outcomes - 
+[square]
+ 1.Server side rendering with Next js
+ 2.Advanced React
