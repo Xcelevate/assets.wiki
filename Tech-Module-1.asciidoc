@@ -1,6 +1,6 @@
 The pre-bootcamp phase + the 1 month of waiting period after the selection
 
-Aim- This module equips you to construct basic websites,seamlessly manage code with Git version control, and utilize AI-powered tools.
+Aim - This module equips you to construct basic websites,seamlessly manage code with Git version control, and utilize AI-powered tools.
 
 Curriculum -
 [square] 
