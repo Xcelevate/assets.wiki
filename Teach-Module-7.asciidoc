@@ -1,0 +1,9 @@
+Module 7 -> Online
+
+Aim - To be able to create full stack projects with hoisting on AWS both individually and in teamspace.
+
+Learning Outcomes-
+[square]
+ 1.Complete backend and frontend projects both in teams and individually.
+
+
