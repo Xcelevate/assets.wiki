@@ -1,0 +1,20 @@
+Module 4 -> Offline
+
+Aim - Master backend development and cloud deployment 
+
+Learning Outcomes -
+[square]
+ 1.They become proficient backend engineers. (120 hours + 120 hours)
+ 2.They should be able to host backend services on AWS. (100 hours)
+
+Topics to be Included - 
+[square]
+ 1.Ajax -> fetching
+ 2.Json data
+ 3.Basic node
+ 4.Database (RDBMS)
+ 5.SQL
+ 6.Rest api creation
+ 7.Consume Apis in project + javascript injection
+ 8.Hosting backend services on AWS
+
