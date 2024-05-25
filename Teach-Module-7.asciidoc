@@ -1,0 +1,45 @@
+Module 7 -> Offline
+
+Aim -  Master CI/CD for backend automation and build dynamic web pages with React.
+
+Learning Outcomes -
+[square]
+ 1.They are able to implement CI/CD for backend projects. (100 hours)
+ 2.To be able to create dynamic web pages using react. (100 hours)
+
+Topics to be Included-
+[square]
+ 1.React
+    What are the advantages and disadvantages of using it
+    What is SPAs
+    Virtual DOM and it working
+    React vs angular ( Framework versus library)
+    Latest react version and its features
+    Setting up development environment
+    JSX Syntax (Event binding , Arrow function)
+    Functional components
+    Props in functional components
+    Class-based components
+    State management in functional components( useState hook)
+    Package.json and npm library
+    Hooks for advanced functionality ( useEffect)
+    Hooks for advanced functionality ( useEffect)
+    Data fetching with API -> Fetch API and error Handling
+    Data fetching with API -> Loading states and advanced techniques
+    Suspense and Error Boundary
+    Routing in react applications -> Introduction to react router
+    Routing in react applications ->  implementing routes and navigation
+    Routing in react applications ->  nested routes
+    CSS in react - An overview
+    CSS module in depth
+    Introduction to react testing libraries
+    Testing react components with just
+    Testing Strategies for react application
+    Component Optimisation in react
+    Advance react hooks ( useReducer, useCallback, and useMemo)
+    State management for complex application (Redux)
+    Integrating third party libraries ( material UI,  babel)
+    Code splitting and dynamic imports
+    Higher order components
+ 2.CI/CD Pipeline
+
