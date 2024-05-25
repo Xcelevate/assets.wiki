@@ -2,7 +2,7 @@ Module 2 -> Offline
 
 Aim - Understand fundamentals of a programming language and be able to solve problems in that language.
 
-Curriculum-
+Learning Outcomes-
 [square]
  1.Understanding logic behind data structures & algorithms, and implementing using Javascript. (84 hours + 140 hours)
 
