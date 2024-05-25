@@ -1,0 +1,16 @@
+The pre-bootcamp phase + the 1 month of waiting period after the selection
+
+Aim- This module equips you to construct basic websites,seamlessly manage code with Git version control, and utilize AI-powered tools.
+
+Curriculum -
+1.Basic website development (200 hours). 
+2.Code commit using Git (15 hours + 5 hours)
+3.Using IDE & AI tools for productivity (5 hours + 5 hours)
+
+Topics to be Included -
+1.Basic JS (Free code camp)
+2.Git and git commands
+3.Prompt Engineering -> Google
+4.Co-pilot -> IDE
+5.Basic JS -> Book
+6.ES6 (JavaScript) -> Freecodecamp
