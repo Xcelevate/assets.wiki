@@ -1,0 +1,25 @@
+Module 5 -> Online
+
+Aim - Grasp SDLC, agile methodologies, and deliver functional OLTP websites
+
+Learning Outcomes-
+[square]
+ 1.Understand SDLC and learn the agile ways of working. (64 hours)
+ 2.They will deliver functioning OLTP websites. (64 hours )
+
+Topics to be Included-
+[square]
+ 1.Fundamentals of SDLC
+   (a) What is an SDLC?
+   (b) Importance and Benefits of SDLC
+   (c) Different SDLC Models (Waterfall, Agile, Spiral, etc.) - Each model has its own strengths and weaknesses, and the best model for a project will depend on the specific needs of that project.	
+ 2.SDLC Phases
+   (a) Planning and Requirement Analysis
+   (b) Design
+   (c) Development
+   (d) Testing
+   (e) Deployment
+   (f) Maintenance
+ 3.SDLC Best Practices
+ 4.OLTP Concepts
+
