@@ -17,3 +17,53 @@ Topics to be Included-
  7.Sorting algorithms - Selection, bubble, insertion, quick (optional mega, shell)
  8.Searching algorithms - Binary search and linear search (Concepts)
  9.DP -> fibonacci and longest common substring (Concepts)
+
+Curriculum - 
+[square]
+ Week 1: Asynchronous Programming (Async/Await) (24 hours)
+
+ (a) Introduction to Asynchronous Programming: Understand the limitations of synchronous code and the need for asynchronous operations.
+     Resources: FreeCodeCamp asynchronous programming course, online tutorials.
+ (b) Async/Await Fundamentals:  Learn the syntax and usage of  async and await keywords for handling asynchronous operations effectively. 
+     Resources: FreeCodeCamp lessons, practice exercises. 
+ (c) Working with Promises:  Review Promises as a precursor to async/await. Learn how to manage asynchronous code using Promises and explore chaining 
+     and error handling.
+     Resources: Online tutorials, practice working with Promises. 
+ (d) Building Asynchronous Applications:  Apply your learning by building a small project that utilizes async/await for tasks like fetching data or 
+     handling user interactions.
+
+ Week 2: Classes & Unit Testing (35 hours)
+
+ (a) Object-Oriented Programming (OOP) with Classes: (FreeCodeCamp)  Understand the concept of classes, objects, methods, and inheritance in OOP. 
+     Resources: FreeCodeCamp OOP and classes curriculum, complete lessons and practice exercises.
+ (b) Unit Testing Fundamentals: Learn the importance of unit testing and explore the concept of testing small units of code in isolation.
+     Resources: Online tutorials on unit testing frameworks like Jest or Mocha. 
+ (c) Implementing Unit Tests:  Choose a simple project and write unit tests for its functionalities using a chosen framework. Practice writing 
+     assertions and testing various scenarios.
+     Resources: Tutorials on specific testing frameworks, practice writing basic unit tests.
+ (d) Benefits of Unit Testing: Discuss the benefits of unit testing like improving code quality, maintainability, and preventing regressions.  
+
+ Week 3: Functional Programming Paradigms (24 hours)
+
+ (a) Introduction to Functional Programming: Explore the principles of functional programming and its benefits for writing concise and maintainable 
+     code.
+     Resources: Online tutorials, articles on functional programming concepts.
+ (b) Functional Programming Techniques: Deep dive into core functional programming concepts like Higher-Order Functions (HOFs), pure functions, 
+     immutability. Explore examples of using map, filter, and reduce functions in JavaScript.
+     Resources: Tutorials on HOFs, practice applying map, filter, and reduce functions to solve problems.
+ (c) Building Functional Programs:  Practice writing code using functional programming principles in a small project. Focus on immutability and 
+     utilizing HOFs for data manipulation.
+
+ Week 4 & 5: Data Structures & Algorithms (55 hours)
+
+ (a) Map/Hashing Fundamentals (Implement basic hash table operations)
+ (b) Tree & Binary Search Tree (BST) (Implement BST insertion, deletion, and search)
+ (c) Sorting Algorithms: Selection, Bubble, Insertion, Quick Sort (Implement and Analyze time complexity)
+ (d) Sorting Algorithms (Optional: Merge Sort, Heap Sort) & Searching Algorithms (Linear & Binary Search)
+ (e) Introduction to Dynamic Programming (DP)
+ 
+Week 6 & 7: Dynamic Programming (DP) & Problem Solving (50 hours)
+
+ (a) Implementing DP Solutions (Focus on classic problems like Fibonacci, Longest Common Substring)
+ (b) Practice DSA Problems on Platforms like LeetCode, HackerRank (Practice various problems using learned data structures and algorithms)
+ (c) Reflect on learning progress, identify areas for improvement, plan for further practice.
