@@ -62,7 +62,7 @@ Curriculum -
  (d) Sorting Algorithms (Optional: Merge Sort, Heap Sort) & Searching Algorithms (Linear & Binary Search)
  (e) Introduction to Dynamic Programming (DP)
  
-Week 6 & 7: Dynamic Programming (DP) & Problem Solving (50 hours)
+ Week 6 & 7: Dynamic Programming (DP) & Problem Solving (50 hours)
 
  (a) Implementing DP Solutions (Focus on classic problems like Fibonacci, Longest Common Substring)
  (b) Practice DSA Problems on Platforms like LeetCode, HackerRank (Practice various problems using learned data structures and algorithms)
