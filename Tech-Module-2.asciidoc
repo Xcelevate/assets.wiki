@@ -20,7 +20,7 @@ Topics to be Included-
 
 Curriculum - 
 [square]
- Week 1: Asynchronous Programming (Async/Await) (24 hours)
+ Week 1: Asynchronous Programming (Async/Await) (2 weeks -> 72 hours)
 
  (a) Introduction to Asynchronous Programming: Understand the limitations of synchronous code and the need for asynchronous operations.
      Resources: FreeCodeCamp asynchronous programming course, online tutorials.
@@ -32,7 +32,7 @@ Curriculum -
  (d) Building Asynchronous Applications:  Apply your learning by building a small project that utilizes async/await for tasks like fetching data or 
      handling user interactions.
 
- Week 2: Classes & Unit Testing (35 hours)
+ Week 2: Classes & Unit Testing (2 weeks -> 75 hours)
 
  (a) Object-Oriented Programming (OOP) with Classes: (FreeCodeCamp)  Understand the concept of classes, objects, methods, and inheritance in OOP. 
      Resources: FreeCodeCamp OOP and classes curriculum, complete lessons and practice exercises.
@@ -43,7 +43,7 @@ Curriculum -
      Resources: Tutorials on specific testing frameworks, practice writing basic unit tests.
  (d) Benefits of Unit Testing: Discuss the benefits of unit testing like improving code quality, maintainability, and preventing regressions.  
 
- Week 3: Functional Programming Paradigms (24 hours)
+ Week 3: Functional Programming Paradigms (40 hours)
 
  (a) Introduction to Functional Programming: Explore the principles of functional programming and its benefits for writing concise and maintainable 
      code.
@@ -54,7 +54,7 @@ Curriculum -
  (c) Building Functional Programs:  Practice writing code using functional programming principles in a small project. Focus on immutability and 
      utilizing HOFs for data manipulation.
 
- Week 4 & 5: Data Structures & Algorithms (55 hours)
+ Week 4 & 5: Data Structures & Algorithms (150 hours)
 
  (a) Map/Hashing Fundamentals (Implement basic hash table operations)
  (b) Tree & Binary Search Tree (BST) (Implement BST insertion, deletion, and search)
@@ -62,7 +62,7 @@ Curriculum -
  (d) Sorting Algorithms (Optional: Merge Sort, Heap Sort) & Searching Algorithms (Linear & Binary Search)
  (e) Introduction to Dynamic Programming (DP)
  
- Week 6 & 7: Dynamic Programming (DP) & Problem Solving (50 hours)
+ Week 6 & 7: Dynamic Programming (DP) & Problem Solving (150 hours)
 
  (a) Implementing DP Solutions (Focus on classic problems like Fibonacci, Longest Common Substring)
  (b) Practice DSA Problems on Platforms like LeetCode, HackerRank (Practice various problems using learned data structures and algorithms)
