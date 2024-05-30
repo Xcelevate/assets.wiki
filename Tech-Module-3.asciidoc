@@ -4,8 +4,8 @@ Aim - Develop competitive coding skills and gain industry readiness through prob
 
 Learning Outcomes -
 [square]
- 1.Able to solve problems on a competitive coding platform and be able to create visibility in industry. (80 hours)
- 2.Understand the basics of AWS. (48 hours)
+ 1.Able to solve problems on a competitive coding platform and be able to create visibility in industry.
+ 2.Understand the basics of AWS.
 
 Topics to be Included -
 [square]
