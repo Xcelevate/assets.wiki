@@ -4,8 +4,8 @@ Aim - Master backend development and cloud deployment
 
 Learning Outcomes -
 [square]
- 1.They become proficient backend engineers. (120 hours + 120 hours)
- 2.They should be able to host backend services on AWS. (100 hours)
+ 1.They become proficient backend engineers.
+ 2.They should be able to host backend services on Google Cloud.
 
 Topics to be Included - 
 [square]
@@ -16,5 +16,96 @@ Topics to be Included -
  5.SQL
  6.Rest api creation
  7.Consume Apis in project + javascript injection
- 8.Hosting backend services on AWS
+ 8.Hosting backend services on Google Cloud.
+
+Curriculum - 
+[square]
+ Week 1 & 2: Introduction to Web Technologies & APIs (M+S)
+
+ (a) Client-Server Interaction & The Web
+    * Understand the fundamental concepts of client-server architecture, HTTP requests and responses, and the role of web servers.
+    * Learn about the basics of HTML, CSS, and JavaScript for frontend-backend communication. (Revision)
+ (b) Introduction to Ajax & JSON
+    * Explore Asynchronous JavaScript and XML (Ajax) for fetching data from servers without reloading the entire page.
+    * Understand the JSON (JavaScript Object Notation) data format for exchanging data between clients and servers.  
+    * Practice: Build a simple web page that uses Ajax to fetch and display data from a public API in JSON format (e.g., weather data).
+ (c) Introduction to Node.js & APIs
+    * Install Node.js and explore its event-driven architecture for building server-side applications.
+    * Learn about APIs (Application Programming Interfaces) as a way for applications to communicate and exchange data.
+    * Practice: Set up a basic Node.js project to handle incoming HTTP requests and respond with JSON data.
+
+ Week 3 & 4: Databases & SQL (M+S)
+
+ (a) Introduction to Relational Databases (RDBMS)
+    * Understand the concept of relational databases for structured data storage and retrieval.
+    * Learn about database components like tables, columns, rows, and relationships between tables.
+ (b) SQL Fundamentals
+    * Explore Structured Query Language (SQL) for interacting with relational databases.
+    * Learn basic CRUD operations (Create, Read, Update, Delete) using SQL statements (SELECT, INSERT, UPDATE, DELETE).
+    * Practice: Set up a local database management system (DBMS) like MySQL or PostgreSQL and practice writing SQL queries to create tables, insert 
+                data, query data, and modify data.
+ (c) Introduction to Node.js Database Drivers & Integration
+    * Learn about Node.js database drivers (e.g., mysql2, pg) for interacting with databases from your Node.js application.
+    * Explore integrating your Node.js application with a local database to perform CRUD operations using SQL queries.
+    * Practice: Build a simple Node.js application that connects to your local database, performs CRUD operations based on user input, and returns 
+                data in JSON format.
+
+ Week 5 & 6: Building REST APIs with Node.js (L)
+
+ (a) REST API Fundamentals
+    * Understand the core principles of RESTful APIs, including resources, representations (JSON), and HTTP methods (GET, POST, PUT, DELETE).
+    * Learn about designing RESTful API endpoints for CRUD operations on your data.
+ (b) Building Node.js REST APIs with Express.js
+    * Explore Express.js, a popular Node.js framework for building web applications and APIs.
+    * Learn to define routes, handle HTTP requests, and send JSON responses using Express.js middleware.
+    * Practice: Build a RESTful API with Express.js that allows CRUD operations on your database data using appropriate HTTP methods and returns data 
+                in JSON format.
+ (c) Authentication & Security Considerations
+    * Introduce basic authentication mechanisms (e.g., API keys) to secure your REST API and control access.
+    * Discuss security best practices for Node.js applications and APIs, including input validation and error handling.
+    * Practice: Implement basic authentication mechanisms in your Node.js API and explore techniques for handling potential security vulnerabilities.
+
+ Week 7: Consuming APIs & Deployment on GCP (M)
+
+ (a) Consuming APIs in Frontend Projects with JavaScript
+    * Learn how to make Ajax requests from a JavaScript frontend application to your Node.js REST API.
+    * Explore techniques for handling API responses, displaying data, and updating the user interface.
+    * Practice: Build a simple frontend application (e.g., using HTML, CSS and JavaScript
+ (b) JavaScript Injection & Security Concerns
+    * Understand the concept of JavaScript Injection (XSS) vulnerabilities that can arise when incorporating user-generated content into web pages.
+    * Learn about techniques for mitigating XSS vulnerabilities, such as proper data sanitization and validation before displaying it on the 
+      frontend.
+    * Practice: Implement data validation and sanitization on your Node.js API to prevent potential XSS attacks on the frontend application.
+ (c) Introduction to Google Cloud Platform (GCP)
+    * Explore Google Cloud Platform (GCP) as a suite of cloud computing services for building, deploying, and scaling applications.
+    * Learn about core GCP services relevant for backend development, such as:
+        * Compute Engine (virtual machines for running your Node.js application)
+        * Cloud SQL (managed database service for your relational database)
+        * Cloud Storage (object storage for storing application assets)
+    * Practice: Set up a free GCP account and explore the GCP Console for managing cloud resources.
+
+Week 8 & 9: Deploying Backend Services on GCP (L)
+
+ (a) Deploying Node.js Applications to Compute Engine
+    * Learn how to configure your Node.js application for deployment on GCP Compute Engine.
+    * Explore creating a virtual machine instance on Compute Engine and deploying your application code to it.
+    * Practice: Package your Node.js API as a deployable unit, create a Compute Engine instance, and deploy your application to run on the instance.
+ (b) Integrating Cloud SQL with Deployed Application
+    * Learn how to connect your deployed Node.js application on Compute Engine to a Cloud SQL database instance.
+    * Explore managing database connections and security considerations for accessing the database from your deployed application.
+    * Practice: Configure your deployed Node.js application to connect and interact with the Cloud SQL database instance.
+ (c) Load Balancing & Scalability
+    * Understand the concept of load balancing for distributing traffic across multiple instances of your application for scalability.
+    * Explore GCP Cloud Load Balancing for automatically scaling your application based on incoming traffic.
+    * Practice: Set up Cloud Load Balancing to distribute traffic across multiple Compute Engine instances running your Node.js API.
+
+Week 10:  Monitoring & Beyond (Optional, M)
+
+ (a) Monitoring & Logging
+    * Learn about monitoring tools and techniques for keeping track of your deployed application's health and performance on GCP.
+    * Explore using GCP Cloud Monitoring to collect metrics and logs from your Compute Engine instances and Cloud SQL database.
+ (b) Further Exploration & Continuous Integration/Continuous Delivery (CI/CD)
+    * Explore additional GCP services relevant for backend development, such as Cloud Functions (serverless functions) or Cloud Storage.
+    * Consider integrating your development workflow with CI/CD practices for automated testing and deployment of your application.
+
 
