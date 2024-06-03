@@ -5,12 +5,12 @@ Aim - Develop competitive coding skills and gain industry readiness through prob
 Learning Outcomes -
 [square]
  1.Able to solve problems on a competitive coding platform and be able to create visibility in industry.
- 2.Understand the basics of AWS.
+ 2.Understand the basics of Google Cloud.
 
 Topics to be Included -
 [square]
  1.Competitive Coding (Hackerrank)
- 2.Basics of AWS
+ 2.Basics of Google Cloud
 
 Curriculum - 
 [square]
@@ -27,74 +27,19 @@ Curriculum -
  (f) Participate in Contests: Consider participating in short coding contests offered by HackerRank to test your skills under time pressure and 
      compete with others.
 
- Week 1: Foundational Concepts & Account Setup (L)
+ Google Cloud-
 
- (a) Introduction to Cloud Computing
-    * Understand core concepts like scalability, elasticity, and the shared responsibility model in cloud computing.
-    * Explore different service models (IaaS, PaaS, SaaS) with a focus on IaaS offerings from AWS.
- (b) Setting Up Your AWS Environment
-    * Sign up for a free tier AWS account and explore the AWS Management Console.
-    * Familiarize yourself with basic account management tasks like IAM users and security credentials.
- (c) AWS Products & Services Overview
-    * Get a high-level understanding of major AWS service categories:
-        * Compute (EC2, Lambda)
-        * Storage (S3, EBS)
-        * Databases (RDS)
-        * Networking (VPC, EC2)
-        * Management & Monitoring (CloudWatch, CloudTrail)
-        * Security (IAM)
-
- Week 2: Deep Dive into Core Services (S+M)
-
- (a) Amazon Elastic Compute Cloud (EC2)
-    * Understand the concept of virtual servers (instances) in the cloud.
-    * Learn about different instance types, pricing models, launching instances, and basic instance management.
-    * **Hands-on Lab:** Launch a basic EC2 instance, connect to it, and explore the command line interface.
- (b) Amazon Simple Storage Service (S3)
-    * Understand S3 for object storage in the cloud.
-    * Learn about S3 buckets, object versions, basic S3 operations for uploading and downloading data, and access controls.
- (c) Hands-on Lab: Create an S3 bucket, upload and download objects, and explore basic S3 management tasks.
-
- Week 3: Core Services Continued & Networking (M)
-
- (a) Amazon Relational Database Service (RDS)
-    * Understand managed database solutions in RDS.
-    * Learn about supported database engines, setting up database instances, basic database management tasks, and security considerations.
-    * **Hands-on Lab:** Launch a basic RDS database instance, connect to it using a database client, and create simple tables.
- (b) Virtual Private Cloud (VPC) & Networking
-    * Understand VPC for creating isolated network environments in AWS.
-    * Learn about VPC concepts like subnets, security groups, internet gateways, and route tables.
-    * Explore advanced EC2 features like security groups for controlling network traffic and instance types optimized for specific use cases.
- (c) Hands-on Lab: Create a basic VPC with a subnet, launch an EC2 instance in the VPC, and configure security groups to allow access.
-
- Week 4: Management Services & Additional Services (L)
-
- (a) Identity & Access Management (IAM)
-    * Introduction to IAM for managing access control and permissions in your AWS account.
-    * Learn about IAM roles, users, and policies for controlling access to AWS resources.
- (b) Management & Monitoring (CloudWatch & CloudTrail)
-    * Understand Amazon CloudWatch for monitoring performance and resources in your AWS environment.
-        * Learn about CloudWatch metrics, logs, and alarms for proactive monitoring.
-    * Explore Amazon CloudTrail for logging AWS API calls and tracking user activity.
- (c) Hands-on Lab: Configure CloudWatch to monitor basic metrics for your EC2 instance and S3 bucket.
- (d) Other Interesting AWS Services
-    * Briefly explore additional AWS services like:
-        * Amazon Simple Notification Service (SNS) for notifications
-        * Amazon SQS for message queuing
-        * Amazon Lambda for serverless computing
-
- Week 5: Advanced Topics & Cost Management (L)
-
- (a) Advanced Topics (Choose based on your interest)
-     * Explore more advanced features of a specific service you learned about (e.g., EC2 auto-scaling, RDS backups).
-     * Consider topics like:
-         * Building a simple web application on AWS (e.g., using EC2 and S3)
-         * Deploying static websites using S3
-         * Serverless computing with AWS Lambda (creating functions that trigger based on events)
-         * Introduction to AWS Elastic Beanstalk for simplified application deployment
- (b) Cost Management & Optimization
-     * Learn about AWS pricing models and explore the AWS Cost Management service for understanding and optimizing your cloud costs.
-     * Identify cost-saving strategies like using reserved instances for frequently used resources or exploring spot instances for flexible 
-       workloads.
-     * Consider using AWS Cost Explorer to analyze your costs across different services and resources.
- (c) Hands-on Lab: Explore the AWS Cost Management service and Cost Explorer to analyze sample billing data or estimate costs for a simple scenario.
+ (a) Google Cloud - Intermediate Level - Coursera - (https://www.coursera.org/professional-certificates/cloud-engineering-gcp)
+     * Google Cloud Fundamentals: Core Infrastructure
+     * Essential Google Cloud Infrastructure: Foundation
+     * Essential Google Cloud Infrastructure: Core Services
+     * Elastic Google Cloud Infrastructure: Scaling and Automation
+     * Architecting with Google Kubernetes Engine: Foundations
+     * Preparing for Your Associate Cloud Engineer Journey
+ (b) Google Cloud Documentation: (https://cloud.google.com/) The official Google Cloud documentation is an invaluable resource, offering in-depth 
+     information on all Google Cloud services, including tutorials and best practices. While it's not a structured course, it's a comprehensive and 
+     reliable source for learning specific functionalities.
+ (c) Udacity Intro to Google Cloud Platform: (https://www.udacity.com/catalog/google-cloud-digital-leader) Udacity offers a free introductory course 
+     to Google Cloud Platform. It covers fundamental concepts and gives you a hands-on introduction to some core services.
+ (d) Google Cloud Free Tier: (https://cloud.google.com/free) Google Cloud offers a free tier with a limited amount of resources for many services. 
+     This allows you to experiment and practice with actual GCP services at no cost.
