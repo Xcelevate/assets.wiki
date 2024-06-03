@@ -4,8 +4,8 @@ Aim -  Master CI/CD for backend automation and build dynamic web pages with Reac
 
 Learning Outcomes -
 [square]
- 1.They are able to implement CI/CD for backend projects. (100 hours)
- 2.To be able to create dynamic web pages using react. (100 hours)
+ 1.They are able to implement CI/CD for backend projects.
+ 2.To be able to create dynamic web pages using react.
 
 Topics to be Included-
 [square]
@@ -43,3 +43,77 @@ Topics to be Included-
     Higher order components
  2.CI/CD Pipeline
 
+Curriculum-
+[square]
+ Week 1-2: Introduction to CI/CD (16 hours)
+
+ (a) CI/CD Fundamentals:
+    * Understand the core concepts of CI/CD (Continuous Integration & Continuous Delivery).
+    * Learn about the benefits of CI/CD for automating testing, building, and deployment processes.
+ (b) Popular CI/CD Tools & Platforms:
+    * Explore popular CI/CD tools like Jenkins, GitLab CI/CD, CircleCI, and Travis CI.
+    * Understand the functionalities offered by these tools and their key differences.
+ (c) CI/CD Pipeline Design:
+    * Learn how to design CI/CD pipelines for backend projects.
+    * Explore building stages like code linting, unit testing, integration testing, building artifacts, and deployment automation.
+ (d) CI/CD Configuration & Integration:
+    * Practice configuring a CI/CD pipeline using your chosen tool (e.g., setting up triggers, defining build stages).
+    * Learn about integrating the CI/CD pipeline with your version control system (e.g., Git).
+
+ Week 3-4: Introduction to React
+
+ (a) Why React? & Core Concepts:
+    * Understand the purpose and benefits of using React for building dynamic and interactive web pages.
+    * Learn about React's core concepts like components, state management, and JSX syntax.
+ (b) Building React Components:
+    * Explore creating reusable React components for structuring your web page UI.
+    * Practice building components with props and state for handling user interactions and dynamic content.
+ (c) Event Handling & Conditional Rendering:
+    * Learn about handling user events in React components (clicks, form submissions).
+    * Explore techniques for conditional rendering of content based on component state or props.
+ (d) List Rendering & Data Fetching:
+    * Understand how to render lists and dynamic content in React components using techniques like mapping.
+    * Learn about fetching data from APIs (e.g., using libraries like Axios) and integrating it into React components.
+
+ Week 5-6: Building React Applications
+
+ (a) Routing & Navigation:
+    * Understand the concept of routing in React applications and explore libraries like React Router for managing navigation between different 
+      views.Learn how to define routes, handle user navigation, and pass data between components.
+ (b) State Management Solutions:
+    * Explore managing application state in larger React projects.
+    * Learn about libraries like Redux or for centralized state management and propagating state changes to different components.
+ (c) Form Handling & User Input:
+    * Understand how to create and handle forms in React applications for user input.
+    * Learn about form validation and techniques for managing form data and submitting it to servers.
+
+ Week 7-8: Advanced React Topics
+
+ (a) Optimizing Performance:
+    * Explore techniques for optimizing the performance of React applications, including virtual DOM, lazy loading, and memoization.
+ (b) Testing React Components:
+    * Learn about testing methodologies for React components, including unit testing and integration testing with tools like Jest and React Testing 
+      Library.
+ (c) Connecting React to Backend (API Integration):
+    * Explore techniques for integrating React applications with backend APIs for fetching and manipulating data.
+    * Learn about making HTTP requests from React components and handling API responses.
+ (d) Deployment & Hosting:
+    * Explore options for deploying React applications to production environments (static hosting, server-side rendering).
+    * Learn about tools and considerations for building and deploying production-ready React applications.
+
+ Week 9: Deepening Your Skills
+
+ (a) Advanced CI/CD Topics (Choose based on your needs):
+    * Explore advanced CI/CD concepts like containerization with Docker for building portable deployments.
+    * Learn about integrating security scanning and vulnerability checks into your CI/CD pipeline.
+    * Consider deploying to cloud platforms (GCP) and integrating CI/CD with their services.
+ (b) React Ecosystem & Advanced Features:
+    * Explore popular React libraries and tools like Redux for complex state management, Material-UI for pre-built components, and React Router for 
+      advanced routing.Learn about TypeScript integration with React for improved type safety and code maintainability.
+
+ Week 10: Hands-on Projects & Real-world Application
+
+ (a) Build a Real-world React Application:
+    * Dedicate this time to building a small to medium-sized React application that incorporates the skills you learned.
+    * Consider project ideas like a to-do list app, a weather dashboard, or a simple e-commerce storefront.
+    * Focus on integrating backend functionality (e.g., using a mock API or a real backend service) with your React frontend.
