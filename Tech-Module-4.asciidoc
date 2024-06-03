@@ -84,7 +84,7 @@ Curriculum -
         * Cloud Storage (object storage for storing application assets)
     * Practice: Set up a free GCP account and explore the GCP Console for managing cloud resources.
 
-Week 8 & 9: Deploying Backend Services on GCP (L)
+ Week 8 & 9: Deploying Backend Services on GCP (L)
 
  (a) Deploying Node.js Applications to Compute Engine
     * Learn how to configure your Node.js application for deployment on GCP Compute Engine.
@@ -99,7 +99,7 @@ Week 8 & 9: Deploying Backend Services on GCP (L)
     * Explore GCP Cloud Load Balancing for automatically scaling your application based on incoming traffic.
     * Practice: Set up Cloud Load Balancing to distribute traffic across multiple Compute Engine instances running your Node.js API.
 
-Week 10:  Monitoring & Beyond (Optional, M)
+ Week 10:  Monitoring & Beyond (Optional, M)
 
  (a) Monitoring & Logging
     * Learn about monitoring tools and techniques for keeping track of your deployed application's health and performance on GCP.
