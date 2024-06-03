@@ -20,7 +20,7 @@ Topics to be Included-
 
 Curriculum - 
 [square]
- Week 1: Asynchronous Programming (Async/Await) (2 weeks -> 72 hours)
+ Week 1: Asynchronous Programming (Async/Await) (M+S)
 
  (a) Introduction to Asynchronous Programming: Understand the limitations of synchronous code and the need for asynchronous operations.
      Resources: FreeCodeCamp asynchronous programming course, online tutorials.
@@ -32,18 +32,81 @@ Curriculum -
  (d) Building Asynchronous Applications:  Apply your learning by building a small project that utilizes async/await for tasks like fetching data or 
      handling user interactions.
 
- Week 2: Classes & Unit Testing (2 weeks -> 75 hours)
+ Week 2: Classes (L)
 
- (a) Object-Oriented Programming (OOP) with Classes: (FreeCodeCamp)  Understand the concept of classes, objects, methods, and inheritance in OOP. 
-     Resources: FreeCodeCamp OOP and classes curriculum, complete lessons and practice exercises.
- (b) Unit Testing Fundamentals: Learn the importance of unit testing and explore the concept of testing small units of code in isolation.
-     Resources: Online tutorials on unit testing frameworks like Jest or Mocha. 
- (c) Implementing Unit Tests:  Choose a simple project and write unit tests for its functionalities using a chosen framework. Practice writing 
-     assertions and testing various scenarios.
-     Resources: Tutorials on specific testing frameworks, practice writing basic unit tests.
- (d) Benefits of Unit Testing: Discuss the benefits of unit testing like improving code quality, maintainability, and preventing regressions.  
+ (a) Introduction to Classes
+     * Classes vs. Objects: Understand the difference between traditional objects and class-based objects.
+       Explore benefits of using classes for code organization, reusability, and object creation with specific properties and methods.
+     * Defining Classes: Learn the syntax for creating classes in JavaScript using the class keyword.
+       Understand the concept of constructors and how they are used to initialize properties when creating objects from a class.
+     * Properties & Methods: Explore defining both instance properties (specific to each object) and static properties (shared across all instances) 
+       within a class.Learn how to define methods (functions) within a class that operate on the object's data.
+     * Creating Objects from Classes (Object Instantiation): Practice creating objects (instances) from a class definition and accessing their 
+       properties and methods.Explore the concept of the this keyword within methods to reference the current object instance.
+ (b) Class Inheritance & Polymorphism
+     * Introduction to Inheritance: Understand the concept of inheritance where one class (subclass) can inherit properties and methods from another 
+       class (superclass).Learn the syntax for creating subclasses and how they inherit properties and methods from the superclass.
+     * Method Overriding: Explore how subclasses can override inherited methods from the superclass to provide specialized functionality.
+       Practice defining overridden methods in subclasses to modify behavior.
+     * Polymorphism in Action: Understand the concept of polymorphism, where objects of different classes can be treated similarly due to shared 
+       interfaces or methods.Explore examples of polymorphism with overridden methods and dynamic dispatch in JavaScript.
+     * Super Keyword & Method Chaining: Learn about the super keyword within a subclass to access properties and methods from the superclass.
+       Practice using super and explore method chaining for calling methods on an object instance in sequence.
+ (c) Advanced Class Concepts
+     * Encapsulation & Data Hiding: Understand the concept of encapsulation, where a class controls access to its properties and methods through 
+       getters and setters.Explore how encapsulation promotes data integrity and information hiding.
+     * Static Methods & Properties: Learn about defining static methods and properties within a class that can be accessed without creating an object 
+       instance.Understand the use cases for static methods and properties for utility functions or shared data across all instances.
+     * Classes as Blueprints vs. Prototypes: Explore the underlying concept of prototypes in JavaScript and how classes relate to the prototype 
+       chain.Understand the difference between classes as blueprints and object creation through prototypes.
+     * Practice & Project Building: Dedicate time to practicing learned concepts through coding exercises and building a small project that utilizes 
+       classes effectively.Consider building a simple simulation game, a shopping cart application, or a class management system to apply classes for 
+       object creation and interaction.
+ (d) Continued Learning (Optional)
+     * Explore advanced topics like class decorators, mixins, and abstract classes for more complex object-oriented programming scenarios in 
+       JavaScript.
 
- Week 3: Functional Programming Paradigms (40 hours)
+ Week 3: Unit Testing (L)
+
+ (a) Introduction to Unit Testing
+     * What is Unit Testing? Understand the importance of unit testing for code quality, maintainability, and bug detection.
+       Explore different testing methodologies, including unit testing, integration testing, and end-to-end testing.
+     * Choosing the Right Tool: Learn about Jest and Cypress as popular JavaScript testing frameworks and their key differences.
+       Understand Jest's focus on unit testing in isolation and Cypress's strength in end-to-end testing with a browser environment.
+ (b) Setting Up Jest
+     * Installing Jest & Project Setup: Install Jest as a development dependency and initialize a new project.
+       Learn about Jest's configuration options and configure basic settings for your project.
+     * Writing Basic Tests with Jest: Explore the Jest syntax for writing unit tests, including test cases, assertions, and expectations.
+       Practice writing tests for simple functions and exploring Jest's matchers for comparing values.
+ (c) Advanced Jest Features
+     * Mocking Dependencies: Understand the concept of mocking external dependencies for unit testing isolation.
+       Learn how to use Jest's built-in mocking capabilities or popular mocking libraries like Sinon.js.
+     * Test Cases & Test Suites: Explore organizing your tests with Jest's test cases and test suites for better structure and manageability.
+       Learn about Jest's test runners, test execution options, and filtering tests.
+     * Asynchronous Testing with Jest: Understand the challenges of testing asynchronous code and Jest's mechanisms for handling them.
+       Explore techniques like callbacks, promises, and async/await for asynchronous testing with Jest.
+     * Test Coverage & Reporting: Learn about generating code coverage reports with Jest to identify areas of your code that lack tests.
+       Explore options for visualizing and interpreting test coverage reports to improve test comprehensiveness.
+ (d) Introduction to Cypress
+     * Installing Cypress & Project Setup: Install Cypress and set up a project for writing end-to-end tests.
+       Understand Cypress's architecture and how it interacts with a real browser environment.
+     * Writing Basic Cypress Tests: Explore Cypress's syntax for writing end-to-end tests using commands for interacting with web page elements.
+       Learn about chaining commands, assertions, and waiting mechanisms for Cypress tests.
+     * Page Object Model (POM) with Cypress: Understand the Page Object Model (POM) for organizing and reusing test logic related to specific web 
+       pages.Practice creating POM classes for interacting with different page elements on your application.
+     * Running & Debugging Cypress Tests: Explore different ways to run Cypress tests, including from the command line or a graphical user interface 
+       (GUI).Learn about debugging techniques for Cypress tests to identify and fix issues.
+ (e) Advanced Cypress Features
+     * Cypress Integrations & Plugins: Explore integrating Cypress with other testing tools and frameworks like Mocha or Chai.
+       Learn about creating custom Cypress plugins to extend functionality or add custom commands.
+     * Data-Driven Testing with Cypress: Understand data-driven testing approaches and how to implement them with Cypress for reusable test cases 
+       with different data sets.
+     * Cypress Test Automation & CI/CD: Explore integrating Cypress tests into your continuous integration/continuous delivery (CI/CD) pipeline for 
+       automated testing on every code change.
+     * Cypress Best Practices & Community: Learn about Cypress best practices for writing maintainable and efficient end-to-end tests.
+       Explore the Cypress community resources for tutorials, troubleshooting guides, and support.  
+
+ Week 4: Functional Programming Paradigms (M+S)
 
  (a) Introduction to Functional Programming: Explore the principles of functional programming and its benefits for writing concise and maintainable 
      code.
@@ -54,7 +117,7 @@ Curriculum -
  (c) Building Functional Programs:  Practice writing code using functional programming principles in a small project. Focus on immutability and 
      utilizing HOFs for data manipulation.
 
- Week 4 & 5: Data Structures & Algorithms (150 hours)
+ Week 5 & 6: Data Structures & Algorithms (L)
 
  (a) Map/Hashing Fundamentals (Implement basic hash table operations)
  (b) Tree & Binary Search Tree (BST) (Implement BST insertion, deletion, and search)
@@ -62,7 +125,7 @@ Curriculum -
  (d) Sorting Algorithms (Optional: Merge Sort, Heap Sort) & Searching Algorithms (Linear & Binary Search)
  (e) Introduction to Dynamic Programming (DP)
  
- Week 6 & 7: Dynamic Programming (DP) & Problem Solving (150 hours)
+ Week 7 & 8: Dynamic Programming (DP) & Problem Solving (L)
 
  (a) Implementing DP Solutions (Focus on classic problems like Fibonacci, Longest Common Substring)
  (b) Practice DSA Problems on Platforms like LeetCode, HackerRank (Practice various problems using learned data structures and algorithms)
