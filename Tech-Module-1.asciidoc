@@ -19,7 +19,7 @@ Topics to be Included -
 
 Curriculum -
 [square]
- Week 1 and 2 (20 + 20 hours):
+ Week 1 and 2 (M):
 
  (a) Basic JavaScript (FreeCodeCamp) - Follow the curriculum for variables, data types, operators, control flow, functions, DOM manipulation.
  (b) HTML Basics: Learn the structure of HTML documents, elements, attributes, and tags. Practice writing basic HTML code for simple web 
@@ -27,30 +27,30 @@ Curriculum -
  (c) CSS Fundamentals: Understand the role of CSS in styling web pages. Explore basic selectors, properties, and values to apply styles like color, 
      font, and layout.FreeCodeCamp CSS curriculum or online tutorials.
 
- Week 3 (25 hours):
+ Week 3 (L):
 
  (a) Git & Git Commands - Install Git, learn version control basics, staging, committing, and branching.
  (b) HTML: Explore forms, tables, multimedia elements (images, audio, video). Practice building interactive elements in your HTML pages.
  (c) CSS: Delve into more CSS properties like positioning, box model, margins, and padding. Learn basic layout techniques (float, inline-block).
 
- Week 4 (15 hours):
+ Week 4 (S):
 
  (a) Introduction to Prompt Engineering (Google) - Research online resources and explore core concepts.
  (b) Practice building simple web pages with basic HTML, CSS, and JavaScript functionality (optional).
 
- Week 5 (18 hours):
+ Week 5 (M):
  (a) HTML: Learn semantic HTML elements, accessibility considerations, and explore frameworks like Bootstrap (optional).
  (b) CSS : Delve into pseudo-classes, pseudo-elements, responsive design principles, and media queries.
  (c) Co-pilot Integration: Explore tutorials on using Co-pilot within your chosen IDE and experiment with its features.
 
- Week 6 & 7 (30 hours):
+ Week 6 & 7 (L):
 
  (a) Advanced JavaScript (FreeCodeCamp - ES6): Follow the ES6 curriculum, learn modern features, and practice applying them in coding projects.
  (b) Advanced CSS: Explore techniques like preprocessors (SASS), animations, and layouts Flexbox.
  (c) Practice building simple web pages with basic HTML, CSS, and JavaScript functionality
 
 
- Week 8 & 9 (30 hours):
+ Week 8 & 9 (L):
 
  (a) JavaScript (Book) - Dedicate daily time to reading and practicing concepts from your chosen book, focusing on chapters related to web 
      development (e.g., DOM manipulation).
