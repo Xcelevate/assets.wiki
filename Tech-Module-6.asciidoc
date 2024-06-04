@@ -45,7 +45,7 @@ Topics to be Included-
 
 Curriculum-
 [square]
- Week 1-2: Introduction to CI/CD (16 hours)
+ Week 1-2: Introduction to CI/CD
 
  (a) CI/CD Fundamentals:
     * Understand the core concepts of CI/CD (Continuous Integration & Continuous Delivery).
