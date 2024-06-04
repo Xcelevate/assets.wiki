@@ -1,6 +1,6 @@
 Module 3 -> Online
 
-Aim - Develop competitive coding skills and gain industry readiness through problem-solving practice and cloud fundamentals (AWS).
+Aim - Develop competitive coding skills and gain industry readiness through problem-solving practice and cloud fundamentals.
 
 Learning Outcomes -
 [square]
