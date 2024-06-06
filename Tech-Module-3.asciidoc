@@ -5,12 +5,10 @@ Aim - Develop competitive coding skills and gain industry readiness through prob
 Learning Outcomes -
 [square]
  1.Able to solve problems on a competitive coding platform and be able to create visibility in industry.
- 2.Understand the basics of Google Cloud.
 
 Topics to be Included -
 [square]
  1.Competitive Coding (Hackerrank)
- 2.Basics of Google Cloud
 
 Curriculum - 
 [square]
@@ -26,20 +24,3 @@ Curriculum -
      complex logic or advanced data structures.
  (f) Participate in Contests: Consider participating in short coding contests offered by HackerRank to test your skills under time pressure and 
      compete with others.
-
- Google Cloud-
-
- (a) Google Cloud - Intermediate Level - Coursera - (https://www.coursera.org/professional-certificates/cloud-engineering-gcp)
-     * Google Cloud Fundamentals: Core Infrastructure
-     * Essential Google Cloud Infrastructure: Foundation
-     * Essential Google Cloud Infrastructure: Core Services
-     * Elastic Google Cloud Infrastructure: Scaling and Automation
-     * Architecting with Google Kubernetes Engine: Foundations
-     * Preparing for Your Associate Cloud Engineer Journey
- (b) Google Cloud Documentation: (https://cloud.google.com/) The official Google Cloud documentation is an invaluable resource, offering in-depth 
-     information on all Google Cloud services, including tutorials and best practices. While it's not a structured course, it's a comprehensive and 
-     reliable source for learning specific functionalities.
- (c) Udacity Intro to Google Cloud Platform: (https://www.udacity.com/catalog/google-cloud-digital-leader) Udacity offers a free introductory course 
-     to Google Cloud Platform. It covers fundamental concepts and gives you a hands-on introduction to some core services.
- (d) Google Cloud Free Tier: (https://cloud.google.com/free) Google Cloud offers a free tier with a limited amount of resources for many services. 
-     This allows you to experiment and practice with actual GCP services at no cost.
