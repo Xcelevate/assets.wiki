@@ -1,6 +1,4 @@
-Module 7 -> Offline
-
-Aim -  Master CI/CD for backend automation and build dynamic web pages with React.
+Aim -  Master CI/CD for frontend automation and build dynamic web pages with React.
 
 Learning Outcomes -
 [square]
@@ -10,55 +8,43 @@ Learning Outcomes -
 Topics to be Included-
 [square]
  1.React
-    What are the advantages and disadvantages of using it
-    What is SPAs
-    Virtual DOM and it working
-    React vs angular ( Framework versus library)
-    Latest react version and its features
-    Setting up development environment
-    JSX Syntax (Event binding , Arrow function)
-    Functional components
-    Props in functional components
-    Class-based components
-    State management in functional components( useState hook)
-    Package.json and npm library
-    Hooks for advanced functionality ( useEffect)
-    Hooks for advanced functionality ( useEffect)
-    Data fetching with API -> Fetch API and error Handling
-    Data fetching with API -> Loading states and advanced techniques
-    Suspense and Error Boundary
-    Routing in react applications -> Introduction to react router
-    Routing in react applications ->  implementing routes and navigation
-    Routing in react applications ->  nested routes
-    CSS in react - An overview
-    CSS module in depth
-    Introduction to react testing libraries
-    Testing react components with just
-    Testing Strategies for react application
-    Component Optimisation in react
-    Advance react hooks ( useReducer, useCallback, and useMemo)
-    State management for complex application (Redux)
-    Integrating third party libraries ( material UI,  babel)
-    Code splitting and dynamic imports
-    Higher order components
  2.CI/CD Pipeline
 
 Curriculum-
 [square]
- Week 1-2: Introduction to CI/CD
+ Week 1-2: CI/CD for Frontend
 
- (a) CI/CD Fundamentals:
-    * Understand the core concepts of CI/CD (Continuous Integration & Continuous Delivery).
-    * Learn about the benefits of CI/CD for automating testing, building, and deployment processes.
- (b) Popular CI/CD Tools & Platforms:
-    * Explore popular CI/CD tools like Jenkins, GitLab CI/CD, CircleCI, and Travis CI.
-    * Understand the functionalities offered by these tools and their key differences.
- (c) CI/CD Pipeline Design:
-    * Learn how to design CI/CD pipelines for backend projects.
-    * Explore building stages like code linting, unit testing, integration testing, building artifacts, and deployment automation.
- (d) CI/CD Configuration & Integration:
-    * Practice configuring a CI/CD pipeline using your chosen tool (e.g., setting up triggers, defining build stages).
-    * Learn about integrating the CI/CD pipeline with your version control system (e.g., Git).
+ (a) Core Concepts (CI & CD)
+    * CI - Continuous Integration:
+      * Introduction to CI/CD and its benefits for frontend development.
+      * Understanding the concept of version control systems (VCS) like Git.
+      * Exploring CI pipelines and their stages (code commit, building, testing).   
+    * CD - Continuous Delivery/Deployment:
+      * Introduction to the concept of continuous delivery/deployment.
+      * Different deployment strategies (manual, automated, feature flags).
+      * Understanding CD pipelines and their stages (deployment to various environments).
+ (b) Setting Up CI/CD Tools (Hands-on)
+    * Choose a popular CI/CD tool for frontend development (e.g., GitHub Actions, Jenkins, CircleCI).
+    * Explore the user interface and basic functionalities of the chosen tool.
+    * Learn how to connect your VCS repository (e.g., GitHub) with the CI/CD tool.
+    * Configure your CI/CD pipeline for basic tasks:
+        * Triggering the pipeline on code push.
+        * Running automated tests (unit tests, integration tests).
+        * Building your frontend application (bundling, minification).
+ (c) Testing & Automation (Frontend)
+    * Importance of automated testing in frontend development.
+    * Introduction to popular frontend testing frameworks (e.g., Jest, Mocha, Cypress).
+    * Learn how to write basic unit tests for your frontend components.
+    * Integrate automated tests into your CI/CD pipeline.
+    * Configure the pipeline to fail if tests fail, ensuring code quality.
+    * Explore additional testing tools like linters for code style checks.
+ (d) Advanced CI/CD Practices (Optional)**
+    * Introduction to environment variables and secrets management in CI/CD.
+    * Learn how to securely store sensitive information (API keys) for different environments.
+    * Explore advanced deployment strategies (feature flags, blue/green deployments).
+    * Monitor your CI/CD pipelines for success and failures.
+    * Analyze build logs and test reports to identify issues.
+    * Explore continuous monitoring tools for real-time insights (optional).
 
  Week 3-4: Introduction to React
 
@@ -94,7 +80,7 @@ Curriculum-
  (b) Testing React Components:
     * Learn about testing methodologies for React components, including unit testing and integration testing with tools like Jest and React Testing 
       Library.
- (c) Connecting React to Backend (API Integration):
+ (c) Connecting React to Backend (API Integration, optional):
     * Explore techniques for integrating React applications with backend APIs for fetching and manipulating data.
     * Learn about making HTTP requests from React components and handling API responses.
  (d) Deployment & Hosting:
@@ -103,11 +89,7 @@ Curriculum-
 
  Week 9: Deepening Your Skills
 
- (a) Advanced CI/CD Topics (Choose based on your needs):
-    * Explore advanced CI/CD concepts like containerization with Docker for building portable deployments.
-    * Learn about integrating security scanning and vulnerability checks into your CI/CD pipeline.
-    * Consider deploying to cloud platforms (GCP) and integrating CI/CD with their services.
- (b) React Ecosystem & Advanced Features:
+ (a) React Ecosystem & Advanced Features:
     * Explore popular React libraries and tools like Redux for complex state management, Material-UI for pre-built components, and React Router for 
       advanced routing.Learn about TypeScript integration with React for improved type safety and code maintainability.
 
