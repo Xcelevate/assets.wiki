@@ -3,6 +3,7 @@ Aim - Master backend development.
 Learning Outcomes -
 [square]
  1.They become proficient backend engineers.
+ 2.Are able to understand CI/CD for backend.
 
 Topics to be Included - 
 [square]
@@ -13,6 +14,7 @@ Topics to be Included -
  5.SQL
  6.Rest api creation
  7.Consume Apis in project + javascript injection
+ 8.CI/CD pipeline
 
 Curriculum - 
 [square]
@@ -72,3 +74,41 @@ Curriculum -
     * Learn about techniques for mitigating XSS vulnerabilities, such as proper data sanitization and validation before displaying it on the 
       frontend.
     * Practice: Implement data validation and sanitization on your Node.js API to prevent potential XSS attacks on the frontend application.
+
+ Week 8: CI/CD for Backend Development (L)
+
+ (a) Core Concepts & Version Control
+    * CI/CD Introduction
+      * Understand the benefits of CI/CD in backend development (faster deployments, improved code quality).
+      * Explore the CI/CD pipeline stages (code commit, building, testing, deployment).
+      * Differentiate between Continuous Integration (CI) and Continuous Delivery/Deployment (CD). 
+ (b) Version Control with Git
+    * Grasp the importance of version control systems (VCS) like Git for backend development.
+    * Learn basic Git commands for creating a repository, committing changes, and pushing code.
+    * Understand the concept of branches for managing different development versions (optional).
+ (c) Building & Testing Automation
+    * Building Your Backend
+      * Explore build tools relevant to your chosen backend technology (e.g., Maven for Java, npm for Node.js).
+      * Learn how to configure build scripts to automate tasks like code compilation, dependency management, and packaging.
+    * Testing in Backend
+      * Grasp the significance of automated testing for backend applications.
+      * Explore popular testing frameworks for your backend technology (e.g., JUnit for Java, Jest for Node.js).
+      * Learn how to write basic unit and integration tests to ensure code functionality.
+ (d) Setting Up CI/CD Tools
+    * Choose a CI/CD Tool
+      * Choose a popular beginner-friendly CI/CD tool for backend development (e.g., Jenkins, Travis CI, GitLab CI/CD).
+      * Explore the user interface and basic functionalities of the chosen tool.
+    * Configuring Your Pipeline
+      * Connect your VCS repository (e.g., GitHub) with the CI/CD tool.
+      * Configure your CI/CD pipeline for core tasks:
+        * Triggering the pipeline on code push.
+        * Running automated tests (unit, integration).
+        * Building your backend application (compilation, packaging).
+ (e) Deploying Your Backend
+    * Deployment Strategies)
+      * Explore different deployment strategies for backend applications (manual, automated).
+      * Understand the concept of environments (development, staging, production).
+    * Basic Deployment Setup
+      * Learn how to manually deploy your backend application to a target environment (e.g., server configuration). (This provides a foundational 
+        understanding before integrating with CI/CD).
+      * Explore basic integration techniques for deploying through the CI/CD pipeline (optional introduction).
