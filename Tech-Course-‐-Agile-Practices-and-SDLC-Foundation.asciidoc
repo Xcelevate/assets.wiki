@@ -1,11 +1,9 @@
-Module 5 -> Online
-
-Aim - Grasp SDLC, agile methodologies, and deliver functional OLTP websites
+Aim - Grasp SDLC and agile methodologies
 
 Learning Outcomes -
 [square]
  1.Understand SDLC and learn the agile ways of working.
- 2.They will deliver functioning OLTP websites.
+
 
 Topics to be Included -
 [square]
@@ -21,7 +19,6 @@ Topics to be Included -
    (e) Deployment
    (f) Maintenance
  3.SDLC Best Practices
- 4.OLTP Concepts
 
 Curriculum -
 [square]
@@ -52,29 +49,3 @@ Curriculum -
  (d) Agile Testing & Continuous Integration/Delivery (CI/CD):
     * Understand the role of testing in Agile and practices like Test-Driven Development (TDD) or Behavior-Driven Development (BDD).
     * Learn about CI/CD pipelines for automating testing, building, and deployment processes in Agile development.
-
- Week 3: Building OLTP Websites (L)
-
- (a) Introduction to OLTP & Web Development Fundamentals:
-    * Understand the concept of OLTP systems and their characteristics (high concurrency, data integrity).
-    * Learn the basics of web development technologies like HTML, CSS, and JavaScript.
- (b) Server-Side Development Languages & Frameworks:
-    * Explore popular server-side languages like Node.js for building OLTP web applications.
-    * Learn about web frameworks like Express.js (Node.js) for rapid development and code organization.
- (c) Databases & Data Access:
-    * Understand relational databases (MySQL, PostgreSQL) for storing and managing data in OLTP applications.
-    * Learn about connecting to databases from your chosen server-side language and performing CRUD operations (Create, Read, Update, Delete).
- (d) User Authentication & Security:
-    * Explore implementing user authentication mechanisms (login, registration) in your OLTP website.
-    * Learn about security best practices for preventing common web vulnerabilities like SQL injection and cross-site scripting (XSS).
-
- Week 4: Additional Topics & Integration (M, Optional)
-
- (a) Performance Optimization & Scalability:
-    * Explore techniques for optimizing website performance and considerations for scaling OLTP systems to handle high traffic.
-    * Learn about caching mechanisms, load balancing, and database indexing strategies.
- (b) Deployment & Monitoring:
-    * Explore options for deploying your OLTP website to a web server like Vercel.
-    * Learn about monitoring tools and techniques for tracking website performance and user behavior.
- (c) Testing & Quality Assurance:
-    * Implement comprehensive testing strategies
