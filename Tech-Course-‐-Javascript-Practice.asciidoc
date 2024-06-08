@@ -9,6 +9,7 @@ Learning Outcomes -
 Topics to be Included -
 [square]
  1.Competitive Coding (Hackerrank)
+ 2.Projects (using JavaScript, HTML, and CSS)
 
 Curriculum - 
 [square]
