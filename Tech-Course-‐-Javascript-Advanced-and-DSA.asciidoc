@@ -1,4 +1,4 @@
-Module 2 -> Offline
+
 
 Aim - Understand fundamentals of a programming language and be able to solve problems in that language.
 
