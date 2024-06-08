@@ -1,5 +1,3 @@
-Module 7 -> Online
-
 Aim - To be able to create full stack projects with hoisting on Google Cloud both individually and in teamspace.
 
 Learning Outcomes -
