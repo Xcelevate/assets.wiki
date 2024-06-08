@@ -4,7 +4,7 @@ Aim - Understand fundamentals of a programming language and be able to solve pro
 
 Learning Outcomes-
 [square]
- 1.Understanding logic behind data structures & algorithms, and implementing using Javascript. (84 hours + 140 hours)
+ 1.Understanding logic behind data structures & algorithms, and implementing using Javascript.
 
 Topics to be Included-
 [square]
