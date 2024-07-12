@@ -12,3 +12,5 @@
  >  Pseudo-code and flowchart
 
 
+***
+[Sample Aptitude Test.xlsx](https://github.com/user-attachments/files/16188899/Sample.Aptitude.Test.xlsx)
