@@ -3,11 +3,12 @@ Prompts -
  1.Can you guide me step by step to learn [ Technology ]? Make this interactive and prompt me as we learn.
  2.I know [ Technology ] can you help me learn [ Technology ]  by incorporating concepts that I already know.
  3.Take me step by step through this and make the learning interactive by prompting me.
- 4.I just finished learning [ Technology ]. What are some possible next learning paths if I want to become [ job profile ]?
- 5.I just finished learning [ Concept ] and I want to practice my skills. Can you give me a  [ skill level ( beginner, intermediate, advanced) ] 
-   level project brief and some hints to get me started?
- 6.I just finished learning [ Concept ]. Can you build me a comprehensive quiz that tests my knowledge of this and walk me through the quiz step by 
-   step?
+ 4.I just finished learning [ Technology ]. What are some possible next learning paths if I want to 
+   become [ job profile ]?
+ 5.I just finished learning [ Concept ] and I want to practice my skills. Can you give me a  
+   [ skill level ( beginner, intermediate, advanced) ] level project brief and some hints to get me started?
+ 6.I just finished learning [ Concept ]. Can you build me a comprehensive quiz that tests my 
+   knowledge of this and walk me through the quiz step by step?
  7.Act as a [Technology Name] developer. [Write a detailed description].
 
 
@@ -22,7 +23,8 @@ Example Prompts to learn JavaScript -
  2.Concept Reinforcement
   (a)"I've learned about loops and functions. Can you give me a small challenge to practice these concepts?"
   (b)"Can you quiz me on JavaScript basics to see if I've understood them correctly?"
-  (c)"I want to make sure I understand DOM manipulation. Can you give me a task that involves creating and modifying HTML elements with JavaScript?"
+  (c)"I want to make sure I understand DOM manipulation. Can you give me a task that involves creating and modifying HTML 
+     elements with JavaScript?"
 
  3.Setting new goal
   (a)"What should I learn next after understanding the basics of JavaScript?"
