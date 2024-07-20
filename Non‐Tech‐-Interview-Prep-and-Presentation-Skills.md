@@ -1,4 +1,3 @@
-Non-Tech Module-6 -> Offline
 
 Learning Outcome:Facing mock interviews
 * Awareness sessions on interviews-16 hours
