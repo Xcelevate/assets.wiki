@@ -1,5 +1,4 @@
-Non-Tech Module-3 -> Online 
-***
+
 Learning Outcome:Become proficient in Conversational English
 * Interact with Ai assistant - 4 hours
 * Buddy interactions - 1 hour
