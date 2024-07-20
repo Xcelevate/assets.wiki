@@ -38,5 +38,4 @@ Example Prompts to learn JavaScript -
   (b)"Can you suggest a small project that combines HTML, CSS, and JavaScript?"
   (c)"What's a good resource for learning about APIs and how to use them with JavaScript?"
 
- Github prompts link -> Prompts
 
