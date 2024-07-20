@@ -1,4 +1,3 @@
-Non-Tech module 4- Offline
 
 Learning Outcome: Overcoming impostor syndrome
 * Weekly sharing success and achievements - 4 hours
