@@ -1,5 +1,3 @@
-Non-Tech Module-6 -> Offline
-
 
 Learning Outcome: Well versed with business communication
 * Complete Alison course on business comms - 4 hours
