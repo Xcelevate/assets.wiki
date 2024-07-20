@@ -1,3 +1,10 @@
+Introduction of AI-
+[square]
+ 1.Ability to use AI efficiently with good prompting
+ 2.AI as a tutor
+ 3.Using AI apis to add functionalities into the projects.
+
+
 Prompts -
 [square]
  1.Can you guide me step by step to learn [ Technology ]? Make this interactive and prompt me as we learn.
