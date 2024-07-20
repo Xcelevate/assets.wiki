@@ -1,6 +1,4 @@
-Non-Tech Module-2 -> Offline 
 
-Non-tech:
 ***
 Learning Outcome 1: Able to present a given topic in front of audience
 * Presentation workshops - 8 hours
