@@ -1,4 +1,3 @@
-Non-Tech module 5- Online
 
 Learning outcome :Learn how to face interviews
 * Interview practice with AI - 2 hours
