@@ -94,3 +94,129 @@ Curriculum -
     * Learn about monitoring tools and techniques for tracking website performance and user behavior.
  (c) Testing & Quality Assurance:
     * Implement comprehensive testing strategies
+
+Course Links - 
+Week 1: State Management Beyond Props
+(a) Context API
+
+YouTube: Context API in React - A Complete Guide
+Link
+FreeCodeCamp: React Context API
+Link
+(b) Redux
+
+YouTube: Redux Crash Course with React
+
+Link
+Udemy: Getting Started with Redux
+
+Link
+Week 2: Routing, Optimization, and Forms
+(a) Routing in React
+
+YouTube: React Router Tutorial
+
+Link
+Udemy: React Router for Beginners
+
+Link
+(b) Lazy Loading & Forms
+
+YouTube: React Lazy Loading Tutorial
+
+Link
+YouTube: Formik in React
+
+Link
+Week 3: Testing & Advanced Hooks
+(a) Testing React Applications
+
+YouTube: Testing React Applications with Jest
+
+Link
+Udemy: React Testing Library
+
+Link
+(b) Advanced Custom Hooks
+
+YouTube: Advanced React Custom Hooks
+
+Link
+FreeCodeCamp: Custom Hooks in React
+
+Link
+Week 4: Performance Optimization & Deployment
+(a) Performance Optimization Techniques
+
+YouTube: React Performance Optimization
+
+Link
+FreeCodeCamp: React Performance Optimization
+
+Link
+(b) Deployment Considerations & Styling
+
+YouTube: Deploying React Applications
+
+Link
+YouTube: Styled Components Tutorial
+
+Link
+Week 5: Building OLTP Websites
+(a) Introduction to OLTP & Web Development Fundamentals
+
+YouTube: Introduction to OLTP Systems
+
+Link
+FreeCodeCamp: HTML, CSS, and JavaScript Basics
+
+Link
+(b) Server-Side Development Languages & Frameworks
+
+YouTube: Node.js Crash Course
+
+Link
+YouTube: Express.js Tutorial
+
+Link
+(c) Databases & Data Access
+
+YouTube: SQL Basics for Beginners
+
+Link
+YouTube: Node.js with MySQL
+
+Link
+(d) User Authentication & Security
+
+YouTube: User Authentication in Node.js
+
+Link
+YouTube: Security Best Practices in Web Development
+
+Link
+Week 6: Additional Topics & Integration
+(a) Performance Optimization & Scalability
+
+YouTube: Web Performance Optimization
+
+Link
+YouTube: Scaling Web Applications
+
+Link
+(b) Deployment & Monitoring
+
+YouTube: Deploying a Web Application with Vercel
+
+Link
+YouTube: Web Monitoring Tools
+
+Link
+(c) Testing & Quality Assurance
+
+YouTube: Comprehensive Testing Strategies
+
+Link
+YouTube: Quality Assurance in Web Development
+
+Link
