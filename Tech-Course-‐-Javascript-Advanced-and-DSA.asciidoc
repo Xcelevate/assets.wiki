@@ -130,3 +130,333 @@ Curriculum -
  (a) Implementing DP Solutions (Focus on classic problems like Fibonacci, Longest Common Substring)
  (b) Practice DSA Problems on Platforms like LeetCode, HackerRank (Practice various problems using learned data structures and algorithms)
  (c) Reflect on learning progress, identify areas for improvement, plan for further practice.
+
+Course Links - 
+
+FreeCodeCamp
+Week 1: Asynchronous Programming (Async/Await)
+(a) Introduction to Asynchronous Programming
+FreeCodeCamp:
+
+JavaScript Asynchronous Programming
+Link
+YouTube:
+
+Asynchronous JavaScript - Traversy Media
+
+Link
+Asynchronous JavaScript: Callbacks, Promises, and Async/Await - Academind
+
+Link
+Other Resources:
+
+Asynchronous JavaScript - MDN Web Docs
+Link
+(b) Async/Await Fundamentals
+FreeCodeCamp:
+
+JavaScript Async/Await - FreeCodeCamp
+Link
+YouTube:
+
+Async/Await Tutorial - Traversy Media
+
+Link
+Understanding Async/Await - Programming with Mosh
+
+Link
+Other Resources:
+
+Async/Await - JavaScript.info
+Link
+(c) Working with Promises
+YouTube:
+
+JavaScript Promises Tutorial - The Net Ninja
+
+Link
+Understanding JavaScript Promises - Traversy Media
+
+Link
+Other Resources:
+
+JavaScript Promises - MDN Web Docs
+Link
+(d) Building Asynchronous Applications
+YouTube:
+
+Building an Asynchronous Application - Traversy Media
+
+Link
+JavaScript Async/Await Project Tutorial - CodeAcademy
+
+Link
+Other Resources:
+
+JavaScript Projects - FreeCodeCamp
+Link
+Week 2: Classes
+(a) Introduction to Classes
+YouTube:
+
+JavaScript Classes Tutorial - Traversy Media
+
+Link
+JavaScript Classes - The Net Ninja
+
+Link
+Other Resources:
+
+JavaScript Classes - MDN Web Docs
+Link
+(b) Class Inheritance & Polymorphism
+YouTube:
+
+JavaScript Inheritance Tutorial - Traversy Media
+
+Link
+JavaScript Polymorphism - The Net Ninja
+
+Link
+Other Resources:
+
+JavaScript Inheritance - MDN Web Docs
+Link
+(c) Advanced Class Concepts
+YouTube:
+
+JavaScript Encapsulation & Static Methods - Traversy Media
+
+Link
+Advanced JavaScript Classes - The Net Ninja
+
+Link
+Other Resources:
+
+JavaScript Advanced Classes - MDN Web Docs
+Link
+(d) Continued Learning (Optional)
+YouTube:
+
+JavaScript Decorators & Mixins - CodeAcademy
+Link
+Other Resources:
+
+JavaScript Design Patterns - Refactoring Guru
+Link
+Week 3: Unit Testing
+(a) Introduction to Unit Testing
+YouTube:
+
+Introduction to Unit Testing - Traversy Media
+
+Link
+Unit Testing Overview - Academind
+
+Link
+Other Resources:
+
+Unit Testing - MDN Web Docs
+Link
+(b) Setting Up Jest
+YouTube:
+
+Jest Crash Course - Traversy Media
+
+Link
+Getting Started with Jest - Academind
+
+Link
+Other Resources:
+
+Jest Documentation - Jest
+Link
+(c) Advanced Jest Features
+YouTube:
+
+Advanced Jest Testing - Traversy Media
+
+Link
+Jest Mocking & Asynchronous Testing - Academind
+
+Link
+Other Resources:
+
+Jest Advanced Features - Jest Documentation
+Link
+(d) Introduction to Cypress
+YouTube:
+
+Introduction to Cypress - Traversy Media
+
+Link
+Cypress Crash Course - The Net Ninja
+
+Link
+Other Resources:
+
+Cypress Documentation - Cypress
+Link
+(e) Advanced Cypress Features
+YouTube:
+
+Cypress Advanced Features - The Net Ninja
+
+Link
+Integrating Cypress with CI/CD - CodeAcademy
+
+Link
+Other Resources:
+
+Cypress Best Practices - Cypress Documentation
+Link
+Week 4: Functional Programming Paradigms
+(a) Introduction to Functional Programming
+YouTube:
+
+Functional Programming Concepts - The Net Ninja
+
+Link
+Introduction to Functional Programming - Academind
+
+Link
+Other Resources:
+
+Functional Programming - MDN Web Docs
+Link
+(b) Functional Programming Techniques
+YouTube:
+
+JavaScript Functional Programming - Traversy Media
+
+Link
+Higher Order Functions in JavaScript - The Net Ninja
+
+Link
+Other Resources:
+
+Functional Programming with JavaScript - FreeCodeCamp
+Link
+(c) Building Functional Programs
+YouTube:
+
+Functional Programming Projects - Traversy Media
+
+Link
+Practice Functional Programming - CodeAcademy
+
+Link
+Other Resources:
+
+Functional Programming Examples - MDN Web Docs
+Link
+Week 5 & 6: Data Structures & Algorithms
+(a) Map/Hashing Fundamentals
+YouTube:
+
+Hash Tables Explained - The Net Ninja
+
+Link
+Hash Tables in JavaScript - Traversy Media
+
+Link
+Other Resources:
+
+Hash Tables - GeeksforGeeks
+Link
+(b) Tree & Binary Search Tree (BST)
+YouTube:
+
+Introduction to Trees - The Net Ninja
+
+Link
+Binary Search Tree - Traversy Media
+
+Link
+Other Resources:
+
+Trees and BST - GeeksforGeeks
+Link
+(c) Sorting Algorithms
+YouTube:
+
+Sorting Algorithms - The Net Ninja
+
+Link
+Sorting Algorithms Explained - Traversy Media
+
+Link
+Other Resources:
+
+Sorting Algorithms - GeeksforGeeks
+Link
+(d) Sorting Algorithms (Optional) & Searching Algorithms
+YouTube:
+
+Merge Sort & Heap Sort - The Net Ninja
+
+Link
+Linear & Binary Search Algorithms - Traversy Media
+
+Link
+Other Resources:
+
+Merge Sort & Heap Sort - GeeksforGeeks
+
+Link
+Searching Algorithms - GeeksforGeeks
+
+Link
+(e) Introduction to Dynamic Programming
+YouTube:
+
+Dynamic Programming Basics - The Net Ninja
+
+Link
+Introduction to Dynamic Programming - Traversy Media
+
+Link
+Other Resources:
+
+Dynamic Programming - GeeksforGeeks
+Link
+Week 7 & 8: Dynamic Programming (DP) & Problem Solving
+(a) Implementing DP Solutions
+YouTube:
+
+Dynamic Programming Examples - The Net Ninja
+
+Link
+Dynamic Programming Problems - Traversy Media
+
+Link
+Other Resources:
+
+Dynamic Programming Solutions - GeeksforGeeks
+Link
+(b) Practice DSA Problems
+YouTube:
+
+LeetCode & HackerRank Solutions - The Net Ninja
+
+Link
+Data Structures & Algorithms Practice - Traversy Media
+
+Link
+Other Resources:
+
+LeetCode Practice - LeetCode
+
+Link
+HackerRank Practice - HackerRank
+
+Link
+(c) Reflect on Learning Progress
+YouTube:
+
+Reflecting on Coding Progress - The Net Ninja
+Link
+Other Resources:
+
+Self-Assessment & Progress Reflection - Medium Articles
+Link
