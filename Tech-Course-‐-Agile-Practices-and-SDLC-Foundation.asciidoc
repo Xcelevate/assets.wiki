@@ -49,3 +49,144 @@ Curriculum -
  (d) Agile Testing & Continuous Integration/Delivery (CI/CD):
     * Understand the role of testing in Agile and practices like Test-Driven Development (TDD) or Behavior-Driven Development (BDD).
     * Learn about CI/CD pipelines for automating testing, building, and deployment processes in Agile development.
+
+Course Links - 
+[square]
+ Week 1: Understanding SDLC (L)
+(a) Introduction to SDLC:
+Udemy:
+
+Introduction to Software Development Lifecycle
+Link
+YouTube:
+
+Software Development Life Cycle (SDLC) - GeeksforGeeks
+
+Link
+Software Development Life Cycle in 9 minutes - Edureka
+
+Link
+Other Resources:
+
+Software Development Life Cycle (SDLC) - Tutorialspoint
+Link
+(b) Planning & Requirements Gathering:
+Udemy:
+
+Software Development Lifecycle (SDLC) Planning Phase
+Link
+YouTube:
+
+Requirements Gathering Techniques - The BA Guide
+
+Link
+How to Gather Requirements for a Project - ITU Online
+
+Link
+Other Resources:
+
+Effective Requirements Gathering Techniques - Lucidchart Blog
+Link
+(c) Design & Development:
+Udemy:
+
+Software Design and Development: The Complete Course
+Link
+YouTube:
+
+System Design Basics - Gaurav Sen
+
+Link
+Introduction to Git and GitHub for Beginners - Amigoscode
+
+Link
+Other Resources:
+
+System Design Primer - GitHub
+Link
+(d) Testing & Deployment:
+Udemy:
+
+Software Testing: A Quick Introduction
+Link
+YouTube:
+
+Software Testing Tutorial for Beginners - Guru99
+
+Link
+Continuous Deployment to AWS - Academind
+
+Link
+Other Resources:
+
+Software Testing Tutorial - Tutorialspoint
+Link
+Week 2: Introduction to Agile (M)
+(a) Agile Manifesto & Principles:
+Udemy:
+
+Agile Fundamentals: Including Scrum and Kanban
+Link
+YouTube:
+
+The Agile Manifesto Explained - Henrik Kniberg
+
+Link
+Agile Methodology - Edureka
+
+Link
+Other Resources:
+
+Agile Manifesto Principles - Agile Alliance
+Link
+(b) Popular Agile Methodologies:
+Udemy:
+
+Scrum Master Certification: Agile Scrum Training
+Link
+YouTube:
+
+Scrum in Under 10 Minutes - Scrum.org
+
+Link
+Kanban Explained - Lean Agile Training
+
+Link
+Other Resources:
+
+Scrum Guide - Scrum.org
+Link
+(c) Agile Project Management Tools:
+Udemy:
+
+Jira Crash Course | Jira Fundamentals for Agile Projects
+Link
+YouTube:
+
+How to Use Trello Effectively - Simpletivity
+
+Link
+Jira Tutorial for Beginners | Jira Project Management - Edureka
+
+Link
+Other Resources:
+
+Jira Software Guide - Atlassian
+Link
+(d) Agile Testing & Continuous Integration/Delivery (CI/CD):
+Udemy:
+
+Agile Testing: A Practical Guide for Testers and Agile Teams
+Link
+YouTube:
+
+Test-Driven Development (TDD) Crash Course - Academind
+
+Link
+CI/CD Pipeline with GitHub Actions - CodeWithChris
+
+Link
+Other Resources:
+
+Continuous Integration and Continuous Delivery (CI/CD) - Red Hat
+Link
