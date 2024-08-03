@@ -48,3 +48,97 @@ Curriculum -
  (b) Advanced Features
     * Introduction to additional Next.js features (API routes, data fetching strategies, styling).
     * Explore resources for further learning and best practices for building production-ready Next.js applications.
+
+Course Links - 
+Week 1: Next.js Fundamentals
+(a) Introduction
+
+YouTube: Next.js Crash Course
+
+Link
+YouTube: Next.js Tutorial for Beginners
+
+Link
+Next.js Official Documentation: Getting Started
+
+Link
+(b) Building a Simple App
+
+YouTube: Building a Simple Next.js App
+
+Link
+YouTube: Next.js Tutorial: Creating Your First App
+
+Link
+FreeCodeCamp: Build a Simple Blog with Next.js
+
+Link
+Week 2: Server-Side Rendering (SSR) in Next.js
+(a) Understanding SSR
+
+YouTube: What is Server-Side Rendering (SSR) in Next.js?
+
+Link
+YouTube: Server-Side Rendering with Next.js Explained
+
+Link
+Next.js Official Documentation: Data Fetching
+
+Link
+(b) Data Fetching with getStaticProps
+
+YouTube: Static Generation with Next.js (getStaticProps)
+
+Link
+YouTube: Using getStaticProps for Static Site Generation
+
+Link
+Next.js Official Documentation: getStaticProps
+
+Link
+Week 3: Dynamic Routes & Data Fetching
+(a) Dynamic Routes
+
+YouTube: Dynamic Routing in Next.js
+
+Link
+YouTube: Creating Dynamic Routes in Next.js
+
+Link
+Next.js Official Documentation: Dynamic Routes
+
+Link
+(b) Data Fetching with getServerSideProps
+
+YouTube: Server-Side Data Fetching with getServerSideProps
+
+Link
+YouTube: Using getServerSideProps in Next.js
+
+Link
+Next.js Official Documentation: getServerSideProps
+
+Link
+Week 4: Deploying & Additional Features
+(a) Deployment Options
+
+YouTube: Deploying Next.js Apps to Vercel
+
+Link
+YouTube: Deploying a Next.js Application on Netlify
+
+Link
+Next.js Official Documentation: Deployment
+
+Link
+(b) Advanced Features
+
+YouTube: Advanced Next.js Features
+
+Link
+YouTube: Next.js API Routes and Custom Server
+
+Link
+Next.js Official Documentation: API Routes
+
+Link
