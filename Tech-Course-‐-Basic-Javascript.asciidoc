@@ -54,3 +54,227 @@ Curriculum -
 
  (a) JavaScript (Book) - Dedicate daily time to reading and practicing concepts from your chosen book, focusing on chapters related to web 
      development (e.g., DOM manipulation).
+
+Course Links - 
+ Freecodecamp
+ Link
+
+Week 1 and 2 (M)
+(a) Basic JavaScript
+FreeCodeCamp:
+
+JavaScript Algorithms and Data Structures
+Link
+YouTube:
+
+JavaScript Tutorial for Beginners - Programming with Mosh
+
+Link
+JavaScript Basics - Traversy Media
+
+Link
+Other Resources:
+
+JavaScript Basics - Mozilla Developer Network (MDN)
+Link
+(b) HTML Basics
+FreeCodeCamp:
+
+Responsive Web Design Certification (HTML/CSS)
+Link
+YouTube:
+
+HTML Crash Course for Beginners - Traversy Media
+
+Link
+HTML Tutorial for Beginners - CodeAcademy
+
+Link
+Other Resources:
+
+HTML Basics - W3Schools
+Link
+(c) CSS Fundamentals
+FreeCodeCamp:
+
+CSS Basics - Responsive Web Design Certification
+Link
+YouTube:
+
+CSS Crash Course for Beginners - Traversy Media
+
+Link
+CSS Fundamentals - The Net Ninja
+
+Link
+Other Resources:
+
+CSS Basics - Mozilla Developer Network (MDN)
+Link
+Week 3 (L)
+(a) Git & Git Commands
+FreeCodeCamp:
+
+Git & GitHub - FreeCodeCamp
+Link
+YouTube:
+
+Git Tutorial for Beginners - Git and GitHub - Programming with Mosh
+
+Link
+Git and GitHub Full Course - Traversy Media
+
+Link
+Other Resources:
+
+Git Documentation - Git SCM
+Link
+(b) HTML (Advanced)
+YouTube:
+
+HTML Forms and Tables - The Net Ninja
+
+Link
+HTML Multimedia Elements - Web Dev Simplified
+
+Link
+Other Resources:
+
+HTML Forms - W3Schools
+
+Link
+HTML Tables - W3Schools
+
+Link
+(c) CSS (Advanced)
+YouTube:
+
+CSS Positioning - Web Dev Simplified
+
+Link
+CSS Box Model - Traversy Media
+
+Link
+Other Resources:
+
+CSS Box Model - Mozilla Developer Network (MDN)
+Link
+Week 4 (S)
+(a) Introduction to Prompt Engineering
+YouTube:
+
+Prompt Engineering Tutorial - Learn Prompt Engineering
+
+Link
+Introduction to Prompt Engineering - AI Alignment Podcast
+
+Link
+Other Resources:
+
+Prompt Engineering Guide - Towards Data Science
+Link
+(b) Practice Building Web Pages
+YouTube:
+
+Build a Basic Web Page - The Net Ninja
+
+Link
+HTML CSS JavaScript Projects - Traversy Media
+
+Link
+Other Resources:
+
+Build Your First Web Page - W3Schools
+Link
+Week 5 (M)
+(a) HTML (Semantic & Frameworks)
+YouTube:
+
+Semantic HTML Elements - Traversy Media
+
+Link
+Bootstrap 4 Tutorial for Beginners - The Net Ninja
+
+Link
+Other Resources:
+
+Bootstrap Documentation - Bootstrap
+Link
+(b) CSS (Advanced)
+YouTube:
+
+CSS Pseudo-Classes and Pseudo-Elements - Traversy Media
+
+Link
+Responsive Web Design - Web Dev Simplified
+
+Link
+Other Resources:
+
+CSS Media Queries - MDN Web Docs
+Link
+(c) Co-pilot Integration
+YouTube:
+
+How to Use GitHub Copilot - The Net Ninja
+
+Link
+GitHub Copilot - GitHub
+
+Link
+Other Resources:
+
+GitHub Copilot Documentation - GitHub
+Link
+Week 6 & 7 (L)
+(a) Advanced JavaScript (FreeCodeCamp - ES6)
+FreeCodeCamp:
+
+JavaScript ES6 - FreeCodeCamp
+Link
+YouTube:
+
+JavaScript ES6 Tutorial - Traversy Media
+
+Link
+JavaScript ES6 - The Net Ninja
+
+Link
+Other Resources:
+
+ES6 Features - MDN Web Docs
+Link
+(b) Advanced CSS
+YouTube:
+
+CSS Flexbox Tutorial - Traversy Media
+
+Link
+SASS Crash Course - Traversy Media
+
+Link
+Other Resources:
+
+SASS Documentation - SASS
+Link
+(c) Practice Building Web Pages
+YouTube:
+
+Complete Responsive Web Design - Traversy Media
+
+Link
+JavaScript Projects for Beginners - Traversy Media
+
+Link
+Week 8 & 9 (L)
+(a) JavaScript (Book)
+YouTube:
+
+JavaScript Book Recommendations - The Net Ninja
+Link
+Other Resources:
+
+Eloquent JavaScript (Book) - Available Online
+Link
+You Don’t Know JS (Book Series) - GitHub
+Link
