@@ -112,3 +112,137 @@ Curriculum -
       * Learn how to manually deploy your backend application to a target environment (e.g., server configuration). (This provides a foundational 
         understanding before integrating with CI/CD).
       * Explore basic integration techniques for deploying through the CI/CD pipeline (optional introduction).
+
+Course Links - 
+Week 1 & 2: Introduction to Web Technologies & APIs
+(a) Client-Server Interaction & The Web
+
+YouTube: Client-Server Architecture Explained
+Client-Server Architecture | Introduction | Simple Explanation
+
+FreeCodeCamp: Basic HTML and CSS
+FreeCodeCamp - Responsive Web Design Certification
+
+(b) Introduction to Ajax & JSON
+
+YouTube: Introduction to AJAX and JSON
+AJAX Tutorial for Beginners
+
+FreeCodeCamp: JavaScript Algorithms and Data Structures
+FreeCodeCamp - JavaScript Algorithms and Data Structures
+
+(c) Introduction to Node.js & APIs
+
+YouTube: Node.js Crash Course
+Node.js Tutorial for Beginners
+
+FreeCodeCamp: Learn Node.js
+FreeCodeCamp - Full Course Node.js
+
+Week 3 & 4: Databases & SQL
+(a) Introduction to Relational Databases (RDBMS)
+
+YouTube: Relational Database Concepts
+Introduction to Relational Databases
+
+FreeCodeCamp: SQL for Beginners
+FreeCodeCamp - SQL Tutorial
+
+(b) SQL Fundamentals
+
+YouTube: SQL Tutorial for Beginners
+SQL Tutorial Full Course
+
+FreeCodeCamp: SQL Course
+FreeCodeCamp - SQL Course
+
+(c) Introduction to Node.js Database Drivers & Integration
+
+YouTube: Using MySQL with Node.js
+Node.js and MySQL Tutorial
+
+FreeCodeCamp: Node.js MySQL Integration
+FreeCodeCamp - Node.js with MySQL
+
+Week 5 & 6: Building REST APIs with Node.js
+(a) REST API Fundamentals
+
+YouTube: REST API Concepts
+REST API Design Guide
+
+FreeCodeCamp: REST API Tutorial
+FreeCodeCamp - REST API Tutorial
+
+(b) Building Node.js REST APIs with Express.js
+
+YouTube: Express.js Tutorial
+Express.js Crash Course
+
+FreeCodeCamp: Build REST APIs with Node.js
+FreeCodeCamp - Build REST APIs with Node.js
+
+(c) Authentication & Security Considerations
+
+YouTube: Node.js Authentication
+Node.js Authentication Tutorial
+
+FreeCodeCamp: Secure Node.js Applications
+FreeCodeCamp - Securing Node.js Apps
+
+Week 7: Consuming APIs
+(a) Consuming APIs in Frontend Projects with JavaScript
+
+YouTube: Consuming APIs with JavaScript
+How to Consume an API with JavaScript
+
+FreeCodeCamp: Working with APIs
+FreeCodeCamp - Working with APIs
+
+(b) JavaScript Injection & Security Concerns
+
+YouTube: JavaScript Injection Attacks
+XSS and JavaScript Injection
+
+FreeCodeCamp: Web Security Basics
+FreeCodeCamp - Web Security
+
+Week 8: CI/CD for Backend Development
+(a) Core Concepts & Version Control
+
+YouTube: CI/CD Introduction
+CI/CD for Beginners
+
+FreeCodeCamp: Introduction to Version Control with Git
+FreeCodeCamp - Git and GitHub
+
+(b) Version Control with Git
+
+YouTube: Git Tutorial for Beginners
+Git Tutorial
+
+FreeCodeCamp: Git and GitHub
+FreeCodeCamp - Git and GitHub
+
+(c) Building & Testing Automation
+
+YouTube: Build Automation with npm
+Automate Your Builds with npm
+
+FreeCodeCamp: Automated Testing with Jest
+FreeCodeCamp - Jest Testing
+
+(d) Setting Up CI/CD Tools
+
+YouTube: CI/CD with Jenkins
+CI/CD Pipeline with Jenkins
+
+FreeCodeCamp: GitLab CI/CD
+FreeCodeCamp - GitLab CI/CD
+
+(e) Deploying Your Backend
+
+YouTube: Deployment Strategies
+Deployment Strategies Explained
+
+FreeCodeCamp: Deploying Node.js Applications
+FreeCodeCamp - Deploy Node.js
