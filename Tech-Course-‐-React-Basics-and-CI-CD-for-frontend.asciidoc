@@ -99,3 +99,135 @@ Curriculum-
     * Dedicate this time to building a small to medium-sized React application that incorporates the skills you learned.
     * Consider project ideas like a to-do list app, a weather dashboard, or a simple e-commerce storefront.
     * Focus on integrating backend functionality (e.g., using a mock API or a real backend service) with your React frontend.
+
+Course Links - 
+
+Week 1-2: CI/CD for Frontend
+(a) Core Concepts (CI & CD)
+
+YouTube: Introduction to CI/CD
+Link
+YouTube: CI/CD Pipeline Basics
+Link
+(b) Setting Up CI/CD Tools (Hands-on)
+
+YouTube: GitHub Actions for CI/CD
+
+Link
+YouTube: Jenkins CI/CD Tutorial for Beginners
+
+Link
+YouTube: CircleCI Tutorial for Beginners
+
+Link
+(c) Testing & Automation (Frontend)
+
+YouTube: Introduction to Jest for React Testing
+
+Link
+YouTube: Cypress for End-to-End Testing
+
+Link
+YouTube: Integrating Tests into CI/CD Pipelines
+
+Link
+(d) Advanced CI/CD Practices (Optional)
+
+YouTube: Advanced CI/CD with GitHub Actions
+
+Link
+YouTube: Managing Secrets and Environment Variables
+
+Link
+YouTube: Feature Flags and Blue/Green Deployments
+
+Link
+Week 3-4: Introduction to React
+(a) Why React? & Core Concepts
+
+YouTube: Introduction to React
+Link
+FreeCodeCamp: React Tutorial for Beginners
+Link
+(b) Building React Components
+
+YouTube: React Components and Props
+
+Link
+YouTube: Managing State in React
+
+Link
+(c) Event Handling & Conditional Rendering
+
+YouTube: Handling Events in React
+Link
+YouTube: Conditional Rendering in React
+Link
+(d) List Rendering & Data Fetching
+
+YouTube: Rendering Lists in React
+
+Link
+YouTube: Fetching Data with Axios
+
+Link
+Week 5-6: Building React Applications
+(a) Routing & Navigation
+
+YouTube: React Router Basics
+Link
+YouTube: Advanced React Router
+Link
+(b) State Management Solutions
+
+YouTube: Introduction to Redux
+Link
+YouTube: React Context vs. Redux
+Link
+(c) Form Handling & User Input
+
+YouTube: Form Handling in React with Formik
+Link
+YouTube: Building Forms with React Hook Form
+Link
+Week 7-8: Advanced React Topics
+(a) Optimizing Performance
+
+YouTube: React Performance Optimization
+
+Link
+YouTube: React Memoization & Lazy Loading
+
+Link
+(b) Testing React Components
+
+YouTube: Testing React Components with Jest & React Testing Library
+Link
+YouTube: Advanced Testing in React
+Link
+(c) Connecting React to Backend (API Integration, optional)
+
+YouTube: Connecting React with Backend APIs
+Link
+YouTube: Fetching Data in React
+Link
+(d) Deployment & Hosting
+
+YouTube: Deploying React Apps to Netlify
+Link
+YouTube: Deploying React Apps with Vercel
+Link
+Week 9: Deepening Your Skills
+(a) React Ecosystem & Advanced Features
+
+YouTube: React Ecosystem Overview
+Link
+YouTube: Integrating TypeScript with React
+Link
+Week 10: Hands-on Projects & Real-world Application
+(a) Build a Real-world React Application
+
+YouTube: Building a To-Do List App with React
+Link
+YouTube: React E-commerce App Tutorial
+Link
