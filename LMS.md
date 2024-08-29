@@ -13,7 +13,8 @@
 12. Accessibility: Compliance with accessibility standards to accommodate diverse learners.
 13. Regular updates: Continuous improvement and addition of new features.
 14. Cost-effective: Reasonable pricing and value for the features and services offered.
--**AI Interventions**
+
+**AI Interventions**
 15. Gamification: Features that encourage engagement, such as points, badges, and leaderboards.
 16. Personalized Learning Paths: AI can analyze learner data to create tailored learning paths that cater to individual needs, learning styles, and goals.
 17. Adaptive Assessments: AI-powered assessments can adjust difficulty levels based on a learner's performance, providing a more engaging and effective learning experience.
