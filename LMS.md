@@ -1,4 +1,4 @@
-**Outline of features:**
+### **Outline of features:**
 1. Interface: Easy navigation, intuitive design, and clear instructions.
 2. Customization: Ability to tailor the platform to meet specific needs and branding.
 3. Content management: Tools for creating, organizing, and managing courses, including content, assignments, and assessments.
@@ -15,6 +15,16 @@
 14. Regular updates: Continuous improvement and addition of new features.
 15. Cost-effective: Reasonable pricing and value for the features and services offered.
 
-**Personas:**
+### **Personas:**
 
-1. 
+**1. The Learner**
+Needs: A platform that provides flexible learning options, personalized recommendations, and opportunities for collaboration with peers.
+Challenges: Limited access to reliable internet connectivity, difficulty in staying focused on learning.
+
+**2. The Content Creator**
+Needs: A platform that makes it easy to create and publish educational content, provides opportunities for collaboration with other content creators, and offers tools for measuring the impact of their contributions.
+Challenges: Limited technical skills, difficulty in reaching a target audience, and ensuring the quality and relevance of their content.
+
+**3. The Technology Partner**
+Needs: A platform that is open-source, scalable, and compatible with federated content sourcing.
+Challenges: Ensuring the platform is accessible to users with limited technical resources, and addressing privacy and security concerns.
