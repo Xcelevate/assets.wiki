@@ -5,7 +5,7 @@
 4. Assessment and feedback: Features for evaluating student performance, providing feedback, and tracking progress.
 5. Communication and collaboration: Options for discussion boards, messaging, and group work.
 6. Mobile compatibility: Accessible on various devices, including desktops, laptops, tablets, and smartphones.
-7. Integration: Compatibility with other tools and platforms, such as calendar, email,  third-party software, APIs.
+7. Integration: Compatibility with other tools and platforms, such as calendar, email,  third-party software, APIs, AI interventions.
 8. Scalability: Ability to handle growing numbers of users and courses without compromising performance.
 9. Security and data protection: Robust measures to safeguard user information and ensure data integrity.
 10. Support and training: Reliable customer support, documentation, and training resources for administrators and users.
