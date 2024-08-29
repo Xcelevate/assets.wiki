@@ -27,4 +27,4 @@ Challenges: Limited technical skills, difficulty in reaching a target audience, 
 
 **3. The Technology Partner**
 Needs: A platform that is open-source, scalable, and compatible with federated content sourcing.
-Challenges: Ensuring the platform is accessible to users with limited technical resources, and addressing privacy and security concerns.
+Challenges: Ensuring the platform is accessible to users with limited technical resources, and addressing privacy and security concerns
