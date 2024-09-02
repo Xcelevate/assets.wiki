@@ -29,15 +29,12 @@
 25. Advanced Accessibility: Using AI to provide accommodations like text-to-speech, speech-to-text, and alternative input methods.
 
 ### **Personas:**
-
-**1. The Learner**
-* Needs: A platform that provides flexible learning options, personalized recommendations, and opportunities for collaboration with peers.
-* Challenges: Limited access to reliable internet connectivity, difficulty in staying focused on learning.
-
-**2. The Content Creator**
-* Needs: A platform that makes it easy to create and publish educational content, provides opportunities for collaboration with other content creators, and offers tools for measuring the impact of their contributions.
-* Challenges: Limited technical skills, difficulty in reaching a target audience, and ensuring the quality and relevance of their content.
-
-**3. The Technology Partner**
-* Needs: A platform that is open-source, scalable, and compatible with federated content sourcing.
-* Challenges: Ensuring the platform is accessible to users with limited technical resources, and addressing privacy and security concerns
+1. The Learner/Student
+2. The Content Creator
+3. The Technology Partner
+4. Skill Provider
+5. Recruiter
+6. Hiring Manager
+7. Student Provider
+8. Donor/Finance Provider
+9. Training Provider
