@@ -1,6 +1,3 @@
-Here's the edited text in Markdown format with added placeholder links:
-
----
 
 ## The Pre-Bootcamp Phase + 1 Month of Waiting Period After Selection
 
