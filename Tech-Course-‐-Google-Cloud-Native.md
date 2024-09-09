@@ -6,8 +6,7 @@ Understand the basics of Google Cloud and be able to host backend services on Go
 - [ ] Basics of Google Cloud  
 - [ ] Hosting backend services on Google Cloud  
 
-### Curriculum  
-- [ ]  
+### Curriculum 
 
 #### Week 1: Google Cloud  
 
