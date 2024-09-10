@@ -31,9 +31,6 @@ Module 4 focuses on essential software engineering practices, providing students
 - **Video Guides:**
   - [Git and GitHub Crash Course](https://www.youtube.com/watch?v=SWYqp7iY_Tc) - Introductory video on Git and GitHub essentials.
 
-#### **Trainer-Guided Sessions**
-- **Live Workshops:** Demonstrations of Git workflows and handling merge conflicts.
-- **Project Setup:** Guidance on setting up repositories, making commits, and performing merges.
 
 #### **Activities**
 - **Version Control Practice:** Set up and manage a Git repository for personal projects, perform commits, and collaborate with peers.
@@ -58,10 +55,6 @@ Module 4 focuses on essential software engineering practices, providing students
   - [Kanban Guide](https://kanbanize.com/kanban-resources/getting-started) - Introduction to Kanban methodology.
 - **Books:**
   - [Agile Estimating and Planning by Mike Cohn](https://www.amazon.com/Agile-Estimating-Planning-Mike-Cohn/dp/0137043295) - In-depth guide on agile practices.
-
-#### **Trainer-Guided Sessions**
-- **Workshops:** Interactive sessions on SDLC models and agile methodologies.
-- **Case Studies:** Analyzing real-world applications of various SDLC models.
 
 #### **Activities**
 - **Project Management Exercise:** Implement a mini-project using Scrum or Kanban methodologies.
