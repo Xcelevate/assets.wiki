@@ -1,5 +1,3 @@
-### **Module 1: Digital Literacy, Problem Solving, and Introduction to RDBMS**
-
 **Aim:** Equip students with foundational skills in digital literacy, problem-solving, and relational database management systems (RDBMS) including SQL. Emphasize practical application, interactive learning, and real-world relevance.
 
 **Learning Outcomes:**
