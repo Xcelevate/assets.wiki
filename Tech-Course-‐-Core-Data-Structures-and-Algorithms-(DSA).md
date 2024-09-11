@@ -217,8 +217,6 @@
 
 #### **Assessment:**
 - **Final Quiz (30 mins):** Recursion and binary tree concepts.
-- **Practical Test (30 mins):** Write a
-
- recursive solution for a problem and implement tree traversal methods.
+- **Practical Test (30 mins):** Write arecursive solution for a problem and implement tree traversal methods.
 
 ---
