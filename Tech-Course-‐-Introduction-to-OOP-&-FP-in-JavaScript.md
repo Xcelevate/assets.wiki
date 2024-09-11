@@ -1,90 +1,123 @@
-### Module 4: Introduction to OOP and Functional Programming in JavaScript
+## **A: Introduction to Object-Oriented Programming (OOP)**
 
-**Aim:** Provide foundational exposure to Object-Oriented Programming (OOP) and a deeper understanding of Functional Programming (FP) within JavaScript.
-
-**Learning Outcomes:**
-- Basic understanding of OOP concepts and their application in JavaScript.
-- Practical knowledge of FP principles and their use in JavaScript.
-
-**Duration:** 4 Weeks  
-**Hours:** 8 hours per week (32 hours total)
+### **Duration:** 2 Weeks  
+**Total Learning Hours:** 8 hours per week  
+**Assessment/Project Time:** Additional 2 hours per week for hands-on assessments and activities.
 
 ---
 
-### Week 1: Introduction to Object-Oriented Programming (OOP)
+### **Week 1: Introduction to Basic OOP Concepts**
 
-**Objective:** Provide a comprehensive introduction to core OOP concepts and their application in JavaScript.
+**Objective:** Provide a foundational understanding of OOP concepts like classes and objects, and how they are implemented in JavaScript.
 
-**Content (6 hours):**
-- **Core OOP Concepts (3 hours):**
-  - Classes, objects, inheritance, encapsulation.
-- **JavaScript OOP Basics (3 hours):**
-  - Using `class` syntax, constructors, methods, and properties.
+| **Content**                                   | **Learning Time** | **Hands-On/Practice Time** |
+|-----------------------------------------------|-------------------|----------------------------|
+| Core OOP Concepts: Classes and Objects        | 180 mins          | 90 mins                    |
+| JavaScript OOP Basics: ES6 `class` Syntax     | 180 mins          | 60 mins                    |
 
-**Hands-on/Activity (1.5 hours):**
-- Implement simple classes and objects in JavaScript.
+#### **Breakdown:**
+1. **Classes and Objects (180 mins):**
+   - **Theory (90 mins):**  
+     What are classes, objects, and how to use them.
+   - **Hands-on Practice (90 mins):**  
+     Write a simple class, define properties, and create instances (e.g., `Person` class).
 
-**Assessment (0.5 hour):**
-- **Mini Quiz:** OOP concepts and JavaScript class basics.
+2. **JavaScript OOP Basics (180 mins):**
+   - **Theory (90 mins):**  
+     Introduction to the ES6 `class` syntax, constructor functions, and methods.
+   - **Hands-on Practice (60 mins):**  
+     Create classes with methods and properties using ES6 `class` syntax.
 
----
-
-### Week 2: Introduction to Functional Programming (FP)
-
-**Objective:** Provide a robust introduction to Functional Programming concepts and their implementation in JavaScript.
-
-**Content (6 hours):**
-- **Core FP Concepts (3 hours):**
-  - First-class functions, pure functions, immutability, higher-order functions.
-- **JavaScript FP Implementation (3 hours):**
-  - Using map, filter, reduce, and creating higher-order functions.
-
-**Hands-on/Activity (1.5 hours):**
-- Implement FP concepts with practical exercises (e.g., array transformations using FP methods).
-
-**Assessment (0.5 hour):**
-- **Mini Quiz:** FP principles and JavaScript implementation.
+#### **Assessment (30 mins):**
+- **Mini Quiz:** Basic OOP concepts and JavaScript class syntax.
 
 ---
 
-### Week 3: Applying Object-Oriented Programming (OOP) and Functional Programming (FP)
+### **Week 2: Expanding OOP Concepts**
 
-**Objective:** Combine both OOP and FP principles in practical JavaScript projects.
+**Objective:** Build on the basics of OOP with more advanced topics like inheritance and encapsulation.
 
-**Content (4 hours):**
-- **Combining OOP and FP (2 hours):**
-  - Examples of using both paradigms in JavaScript.
-- **Integration with React (2 hours):**
-  - Basic use of functional and class-based components in React.
+| **Content**                                     | **Learning Time** | **Hands-On/Practice Time** |
+|-------------------------------------------------|-------------------|----------------------------|
+| Inheritance and Encapsulation                   | 180 mins          | 90 mins                    |
+| Practical Application of OOP Concepts           | 180 mins          | 60 mins                    |
 
-**Hands-on/Activity (2 hours):**
-- Develop a small project that demonstrates both OOP and FP principles (e.g., a task manager or simple application).
+#### **Breakdown:**
+1. **Inheritance and Encapsulation (180 mins):**
+   - **Theory (90 mins):**  
+     Explain inheritance, how one class can inherit from another, and encapsulation of data using methods and properties.
+   - **Hands-on Practice (90 mins):**  
+     Create a parent class and extend it (e.g., `Animal` and `Dog` classes).
 
-**Assessment (2 hours):**
-- **Final Project Presentation:** Showcase the project with an emphasis on applying OOP and FP concepts.
+2. **Practical Application (180 mins):**
+   - **Theory (90 mins):**  
+     Discuss the practical uses of OOP in larger applications.
+   - **Hands-on Practice (60 mins):**  
+     Build a small project that uses inheritance (e.g., a simple library system with classes like `Book`, `Library`, and `Member`).
 
----
-
-### Week 4: Review and Advanced Application
-
-**Objective:** Review key concepts and apply them in more complex scenarios.
-
-**Content (4 hours):**
-- **Advanced Applications (2 hours):**
-  - Complex examples of combining OOP and FP in larger projects.
-- **React Integration Review (2 hours):**
-  - Advanced component patterns and state management.
-
-**Hands-on/Activity (2 hours):**
-- Work on an advanced project or refine the existing project with new concepts.
-
-**Assessment (2 hours):**
-- **Comprehensive Review:** Evaluate understanding of OOP and FP through quizzes or mini-projects.
+#### **Assessment (30 mins):**
+- **Mini Project:** Create a small program that uses basic OOP concepts like inheritance.
 
 ---
 
-### Summary
+## **B: Introduction to Functional Programming (FP)**
 
-**Adjusted Time Allocation:**
-- **Learning Hours:** 6 hours per week on core content, with more balanced focus on OOP and FP.
-- **Assessment and Projects:** 2 hours of assessments and practical assignments per week.
+### **Duration:** 2 Weeks  
+**Total Learning Hours:** 8 hours per week  
+**Assessment/Project Time:** Additional 2 hours per week for hands-on assessments and activities.
+
+---
+
+### **Week 1: Core FP Concepts in JavaScript**
+
+**Objective:** Introduce the core principles of Functional Programming and how they can be implemented in JavaScript.
+
+| **Content**                                   | **Learning Time** | **Hands-On/Practice Time** |
+|-----------------------------------------------|-------------------|----------------------------|
+| Pure Functions, Immutability                  | 180 mins          | 90 mins                    |
+| Higher-Order Functions (HOFs)                 | 180 mins          | 60 mins                    |
+
+#### **Breakdown:**
+1. **Pure Functions and Immutability (180 mins):**
+   - **Theory (90 mins):**  
+     Introduce pure functions and immutability, explaining how they avoid side effects.
+   - **Hands-on Practice (90 mins):**  
+     Write pure functions to avoid changing input data (e.g., functions to handle data processing in a functional way).
+
+2. **Higher-Order Functions (HOFs) (180 mins):**
+   - **Theory (90 mins):**  
+     What are higher-order functions, and how to use them to make functions more reusable.
+   - **Hands-on Practice (60 mins):**  
+     Create higher-order functions that take functions as arguments and return other functions (e.g., `map`, `filter`, and `reduce`).
+
+#### **Assessment (30 mins):**
+- **Mini Quiz:** Test understanding of pure functions and HOFs in JavaScript.
+
+---
+
+### **Week 2: Applying FP Techniques**
+
+**Objective:** Apply functional programming techniques to solve problems and write clean, maintainable code in JavaScript.
+
+| **Content**                                   | **Learning Time** | **Hands-On/Practice Time** |
+|-----------------------------------------------|-------------------|----------------------------|
+| Practical Use of `map`, `filter`, and `reduce`| 180 mins          | 90 mins                    |
+| Function Composition and Currying             | 180 mins          | 60 mins                    |
+
+#### **Breakdown:**
+1. **Using `map`, `filter`, and `reduce` (180 mins):**
+   - **Theory (90 mins):**  
+     Explain how these array methods work and their real-world applications.
+   - **Hands-on Practice (90 mins):**  
+     Implement array transformations using these methods to process data (e.g., filter out even numbers, sum an array of numbers).
+
+2. **Function Composition and Currying (180 mins):**
+   - **Theory (90 mins):**  
+     Introduce function composition and currying for more modular code.
+   - **Hands-on Practice (60 mins):**  
+     Write small composable functions and use currying in practical scenarios (e.g., currying a function to calculate the area of different shapes).
+
+#### **Assessment (30 mins):**
+- **Mini Project:** Implement a small functional program (e.g., a data processing tool that uses FP techniques like `map`, `filter`, and `reduce`).
+
+---
