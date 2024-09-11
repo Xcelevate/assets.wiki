@@ -1,165 +1,165 @@
-### **Module 1: Digital Literacy and Logical Thinking**  
-**Goal**: To provide students with a strong foundation in digital literacy, problem-solving, and logical thinking. This module will equip students with essential digital skills, familiarize them with development environments, and introduce them to problem-solving techniques and algorithms. The module emphasizes practical, hands-on learning to foster confidence and readiness for more advanced topics.
+### **Module 1: Digital Literacy, Problem Solving, and Introduction to RDBMS**  
+**Goal**: To provide a robust foundation in digital literacy, problem-solving, and Relational Database Management Systems (RDBMS), including SQL. This module will equip students with essential skills in computing, logical thinking, and database management, preparing them for more advanced programming and database topics.
 
 #### **Duration**: 4 Weeks  
 **Hours**: 8 hours per week (32 hours total)
 
 ---
 
-### **Week 1: Introduction to Digital Literacy**  
-**Objective**: To familiarize students with the fundamental aspects of computers, operating systems, and essential digital skills.
+### **Week 1: Introduction to Digital Literacy and Development Environments**  
+**Objective**: To familiarize students with the basics of computers, operating systems, development environments, and essential tools.
 
 #### **Day 1-2 (4 hours): Computer Basics and Operating Systems**  
 - **Content**:  
   - **Introduction to Computers**:  
-    - What is a computer? Overview of types (desktop, laptop, server, IoT devices, etc.).  
-    - Understanding basic components: CPU, RAM, storage, input/output devices.  
-    - Overview of how a computer works at a high level (fetch-decode-execute cycle).  
+    - **Definition and Types**: Desktop, laptop, server, etc.  
+    - **Components**: CPU, RAM, storage (HDD/SSD), input/output devices.  
+    - **Basic Functionality**: How these components interact.
   - **Operating Systems**:  
-    - What is an operating system? Key examples (Windows, macOS, Linux).  
-    - Overview of file systems, directory structures, and file management.  
-    - Introduction to commonly used OS tools: file explorer, task manager, terminal/command prompt.  
+    - **Definition and Examples**: Windows, macOS, Linux.  
+    - **File Systems**: How files and directories are managed.  
+    - **Common Tools**: File explorer, task manager, terminal/command prompt.
 
 - **Hands-On Activities**:  
-  - **Exploring the Computer**: Identifying hardware components and understanding their functions through guided exploration.  
-  - **Navigating an Operating System**: Creating, renaming, and deleting folders and files; using search; understanding file extensions; managing processes with task manager.  
-  - **Terminal Commands**: Basic commands like `ls`, `cd`, `mkdir`, `rm`, `cp`, `mv`, and their usage across different OS terminals (Linux/Mac Terminal, Windows Command Prompt).  
+  - **Exploring Hardware**: Identify and understand computer components.  
+  - **Navigating Operating Systems**: Basic file management tasks.  
+  - **Using Terminal/Command Prompt**: Simple commands like `ls`, `cd`, `mkdir`, `rm`, `cp`, `mv`.
 
 - **Assessment**:  
-  - **Mini Quiz**: Multiple-choice questions covering the basics of computers and operating systems.  
-  - **Practical Assignment**: Simple tasks like creating a folder structure, using terminal commands to navigate, create, and delete files/folders.
+  - **Mini Quiz**: Covering computer components, operating systems, and file management.  
+  - **Practical Assignment**: Tasks such as creating and organizing files and folders, and using terminal commands.
 
-#### **Day 3-4 (4 hours): Introduction to Development Environments and Basic Tools**  
+#### **Day 3-4 (4 hours): Development Environments and Basic Tools**  
 - **Content**:  
   - **Development Environments**:  
-    - What is a development environment? Differences between local vs. cloud environments.  
-    - Introduction to Visual Studio Code (VSCode): Setting up, extensions, and basic usage.  
+    - **Definition**: Local vs. cloud environments.  
+    - **Introduction to Visual Studio Code (VSCode)**: Setup, extensions, and basic usage.
   - **Basic Tools**:  
-    - Introduction to text editors (VSCode), code formatters, and debuggers.  
-    - Setting up an integrated terminal in VSCode for seamless development.  
-    - Overview of Markdown: Writing README files, documentation basics.  
+    - **Text Editors**: Features and importance of VSCode.  
+    - **Code Formatters and Debuggers**: Tools for improving code quality.  
+    - **Markdown**: Writing and formatting documentation.
 
 - **Hands-On Activities**:  
-  - **VSCode Setup**: Installing VSCode, essential extensions (like Prettier, ESLint), setting up the integrated terminal.  
-  - **Markdown Practice**: Writing a simple README file with headings, lists, links, and code snippets.  
+  - **Setting Up VSCode**: Installation and configuration, including extensions and integrated terminal.  
+  - **Markdown Practice**: Writing a README file with headings, lists, and links.
 
 - **Assessment**:  
-  - **Mini Project**: Setting up a simple project folder in VSCode with a README file explaining their learning journey.  
-  - **Quiz**: Questions about development environments, text editors, and their purposes.
+  - **Mini Project**: Set up a VSCode project, including a README file documenting the setup process.  
+  - **Quiz**: Questions on development environments, text editors, and basic tools.
 
 ---
 
 ### **Week 2: Problem Solving and Logical Thinking**  
-**Objective**: To develop students' problem-solving skills and introduce them to logical thinking through simple problems and algorithms.
+**Objective**: To develop problem-solving skills and introduce logical thinking, algorithms, and their practical applications.
 
 #### **Day 1-2 (4 hours): Fundamentals of Problem Solving**  
 - **Content**:  
   - **Understanding Problems**:  
-    - What is a problem in computing? Identifying problems and defining clear objectives.  
-    - Breaking down a problem: Problem decomposition and step-by-step analysis.  
+    - **Definition**: What constitutes a problem in computing.  
+    - **Problem Decomposition**: Breaking down complex problems into manageable parts.
   - **Algorithm Basics**:  
-    - Introduction to algorithms: Definition and significance.  
-    - Writing simple algorithms: Step-by-step instructions for solving basic tasks (e.g., making tea, finding the largest number in a list).  
-  - **Flowcharts and Pseudocode**:  
-    - Introduction to flowcharts: Visualizing algorithms.  
-    - Writing pseudocode: Expressing logic without syntax.  
+    - **Definition**: What is an algorithm and its significance.  
+    - **Writing Algorithms**: Step-by-step instructions for solving tasks.  
+    - **Flowcharts and Pseudocode**: Visualizing and expressing logic without syntax.
 
 - **Hands-On Activities**:  
-  - **Create Flowcharts**: Simple exercises like "finding the maximum of three numbers" or "checking if a number is even or odd."  
-  - **Pseudocode Practice**: Write pseudocode for common everyday tasks (like baking a cake or navigating a maze).  
+  - **Creating Flowcharts**: For simple problems like finding the largest number in a list.  
+  - **Pseudocode Writing**: Documenting algorithms for everyday tasks.
 
 - **Assessment**:  
-  - **Flowchart Assignment**: Create a flowchart for a simple problem.  
-  - **Quiz**: Basic multiple-choice questions on problem-solving steps and algorithms.
+  - **Flowchart Assignment**: Design flowcharts for given problems.  
+  - **Quiz**: On problem-solving techniques and algorithms.
 
 #### **Day 3-4 (4 hours): Introduction to Logical and Computational Thinking**  
 - **Content**:  
   - **Logical Thinking**:  
-    - Introduction to logical operators: AND, OR, NOT.  
-    - Understanding truth tables and logical reasoning.  
-  - **Basic Computational Thinking**:  
-    - Breaking down a task into smaller, manageable parts.  
-    - Identifying patterns and generalizing solutions.  
+    - **Logical Operators**: AND, OR, NOT.  
+    - **Truth Tables**: Understanding and creating truth tables.
+  - **Computational Thinking**:  
+    - **Task Breakdown**: Decomposing tasks into smaller steps.  
+    - **Pattern Recognition**: Identifying patterns and generalizing solutions.
 
 - **Hands-On Activities**:  
-  - **Truth Table Exercises**: Create truth tables for different logical expressions.  
-  - **Pattern Recognition**: Solve puzzles that involve recognizing patterns and logical sequences.  
+  - **Creating Truth Tables**: For different logical expressions.  
+  - **Pattern Recognition Exercises**: Solving puzzles and identifying logical sequences.
 
 - **Assessment**:  
-  - **Mini-Test**: Short questions on logical operators, truth tables, and computational thinking.  
-  - **Group Activity**: Solve a complex problem as a team, breaking it down step-by-step.
+  - **Mini-Test**: On logical operators, truth tables, and computational thinking.  
+  - **Group Activity**: Collaborative problem-solving and step-by-step breakdown.
 
 ---
 
-### **Week 3: Advanced Problem Solving and Introduction to Basic Algorithms**  
-**Objective**: To equip students with the ability to write basic algorithms and solve more complex problems.
+### **Week 3: Basic Algorithms and Advanced Problem Solving**  
+**Objective**: To introduce basic algorithms and enhance problem-solving abilities using more complex algorithms and techniques.
 
 #### **Day 1-2 (4 hours): Introduction to Basic Algorithms**  
 - **Content**:  
-  - **Common Algorithmic Problems**:  
-    - Sorting: Introduction to Bubble Sort and Selection Sort.  
-    - Searching: Introduction to Linear Search and Binary Search.  
+  - **Algorithmic Problems**:  
+    - **Sorting**: Bubble Sort, Selection Sort.  
+    - **Searching**: Linear Search, Binary Search.
   - **Analyzing Algorithms**:  
-    - Understanding efficiency: What makes an algorithm efficient? Basic idea of time complexity.  
+    - **Efficiency**: Basic idea of time complexity and performance.
 
 - **Hands-On Activities**:  
-  - **Implement Basic Algorithms**: Write pseudocode for Bubble Sort, Selection Sort, Linear Search, and Binary Search.  
+  - **Implementing Algorithms**: Write pseudocode for sorting and searching algorithms.
 
 - **Assessment**:  
-  - **Assignment**: Solve algorithm-based problems using pseudocode.  
-  - **Quiz**: Questions on sorting, searching, and understanding algorithms.
+  - **Assignment**: Solve problems using pseudocode.  
+  - **Quiz**: On sorting, searching, and algorithm efficiency.
 
-#### **Day 3-4 (4 hours): Practical Problem-Solving with Algorithms**  
+#### **Day 3-4 (4 hours): Practical Problem Solving with Algorithms**  
 - **Content**:  
   - **Advanced Problem Solving**:  
-    - More complex problems involving a combination of sorting, searching, and basic arithmetic.  
-    - Introduction to Recursion: What is recursion? Simple recursive problems (like calculating the factorial).  
+    - **Combining Algorithms**: Use sorting and searching in combination.  
+    - **Introduction to Recursion**: Basic recursive problems, like calculating factorials.
 
 - **Hands-On Activities**:  
-  - **Recursion Practice**: Write pseudocode for simple recursive problems.  
+  - **Recursion Practice**: Write and analyze pseudocode for recursive problems.
 
 - **Assessment**:  
-  - **Mini-Project**: Create a set of pseudocode for given problems, solve, and present solutions.  
-  - **Peer Review**: Students review each other’s work and provide feedback.
+  - **Mini-Project**: Create and solve problems using pseudocode and recursion.  
+  - **Peer Review**: Review and provide feedback on peer’s work.
 
 ---
 
-### **Week 4: Introduction to Data and its Management**  
-**Objective**: To understand data, its types, how to manage data, and introduce students to basic data concepts.
+### **Week 4: Introduction to Relational Databases and SQL**  
+**Objective**: To understand the fundamentals of RDBMS and SQL, focusing on database design and basic querying.
 
-#### **Day 1-2 (4 hours): Understanding Data Types and Structures**  
+#### **Day 1-2 (4 hours): Understanding RDBMS**  
 - **Content**:  
-  - **Data Types**:  
-    - What is data? Types of data: Numerical, categorical, textual, etc.  
-    - Introduction to data structures: Arrays, lists, and their significance.  
-  - **Introduction to Data Storage**:  
-    - Understanding files and databases for storing data.  
+  - **Introduction to RDBMS**:  
+    - **Concepts**: What is RDBMS, its importance, and how it differs from file systems.  
+    - **Database Design**: Tables, primary keys, foreign keys, relationships.
+  - **Basic Database Design**:  
+    - **Schema Design**: Creating and defining tables and their relationships.
 
 - **Hands-On Activities**:  
-  - **Data Type Exercises**: Identify and classify different types of data.  
-  - **Mini Data Project**: Organize data using simple arrays and lists.  
+  - **Designing a Database Schema**: Create tables, define relationships, and manage data integrity.
 
 - **Assessment**:  
-  - **Quiz**: Multiple-choice questions on data types and data structures.  
-  - **Practical Exercise**: Create a simple data table and manage it using a basic data structure.
+  - **Quiz**: On RDBMS concepts and database design principles.  
+  - **Practical Assignment**: Design a simple database schema and document it.
 
-#### **Day 3-4 (4 hours): Preparing for the Next Steps – Introduction to Databases**  
+#### **Day 3-4 (4 hours): Introduction to SQL**  
 - **Content**:  
-  - **Introduction to Databases**:  
-    - Basic concept of databases, why databases are essential.  
-    - Difference between a file system and a database.  
-  - **Data Management and Query Basics**:  
-    - Simple introduction to querying (without SQL syntax yet) using a data table.  
+  - **SQL Basics**:  
+    - **Commands**: SELECT, INSERT, UPDATE, DELETE.  
+    - **Data Manipulation**: Querying and modifying data.
+  - **Basic SQL Queries**:  
+    - **Writing and Executing Queries**: Retrieving and manipulating data in tables.
 
 - **Hands-On Activities**:  
-  - **Create and Manage Data Tables**: Understand primary keys, foreign keys, and simple data integrity.  
+  - **SQL Practice**: Write and execute basic SQL queries.  
+  - **Database Interaction**: Create and manage data tables, and perform queries.
 
 - **Assessment**:  
-  - **Reflection Exercise**: Write a reflection on what they learned about data and its importance in computing.  
-  - **Group Discussion**: Discuss the importance of data management and databases.
+  - **Reflection Exercise**: Write about the importance of RDBMS and SQL in data management.  
+  - **Group Discussion**: Discuss practical applications and implications of SQL.
 
 ---
 
 ### **Summary of Module 1**  
-**Purpose**: This module aims to build a strong foundation in computing, digital literacy, problem-solving, and data management.  
-**Outcome**: By the end of this module, students should feel confident using computers, understand basic computing and digital concepts, be familiar with development environments, and have foundational skills in problem-solving and logical thinking. They should be prepared to move into more technical subjects like SQL and programming with a solid understanding of the
+**Purpose**: To build a comprehensive foundation in computing, problem-solving, and relational database management.  
+**Outcome**: Students will gain confidence in using computers, understanding development environments, solving problems logically, and working with databases using SQL. They will be well-prepared for advanced programming and database topics.
+
+---
