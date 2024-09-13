@@ -39,7 +39,7 @@
    - **Hands-On Practice (45 mins):**
      - Analyze the time and space complexity of simple algorithms, such as finding the sum of elements in an array.
 
-3. **Basic Algorithm Design Techniques (120 mins)**  
+3. **Basic Algorithm Design Techniques (120 mins)**  - Needs to be revisited
    - **Theory (60 mins):**
      - Steps in designing an algorithm: problem breakdown, solution approaches.
      - Divide and conquer, recursion, and brute force strategies.
