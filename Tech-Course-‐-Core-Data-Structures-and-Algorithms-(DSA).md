@@ -32,7 +32,7 @@
    - **Hands-On Practice (45 mins):**
      - Write pseudocode for simple daily-life tasks (e.g., finding maximum of three numbers).
 
-2. **Time and Space Complexity (Big-O) (90 mins)**  
+2. **Time and Space Complexity (Big-O) (90 mins)**  shift to last level to explain with coding examples
    - **Theory (45 mins):**
      - Time complexity: analyzing the efficiency of algorithms.
      - Space complexity: memory usage during execution.
