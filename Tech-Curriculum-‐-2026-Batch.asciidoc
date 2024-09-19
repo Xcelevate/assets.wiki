@@ -1,0 +1,168 @@
+= Remote Phase - Timings (6 months)
+
+== Month 1: Basic Computer Learning
+
+**Objective:** Introduce students to the fundamentals of computers, including hardware, software, operating systems, and basic computer operations.
+
+---
+
+=== Week 1: Introduction to Computers
+* **Day 1:** History of Computers & Evolution
+* **Day 2:** Introduction to Hardware: CPU, Memory, Input & Output Devices
+* **Day 3:** Types of Computers (Supercomputers, Mainframes, PCs, Laptops, Tablets)
+* **Day 4:** Basic Components of a Computer: Motherboard, Storage Devices, Power Supply
+* **Day 5:** Assignment: Identifying Computer Components (Label parts of a computer in a diagram)
+
+=== Week 2: Software and Operating Systems
+* **Day 1:** What is Software? Types of Software (System Software vs Application Software)
+* **Day 2:** Introduction to Operating Systems: Windows, macOS, Linux
+* **Day 3:** Hands-on: Navigating the Windows Operating System (basic functions)
+* **Day 4:** Installing and Uninstalling Software
+* **Day 5:** Assignment: Write a comparison of two operating systems (Windows vs macOS or Linux)
+
+=== Week 3: Basic Computer Skills
+* **Day 1:** Introduction to File Management (Creating, Saving, and Organizing Files)
+* **Day 2:** Introduction to the Internet: Browsing, Search Engines, and Email
+* **Day 3:** Microsoft Word/Google Docs Basics: Creating and Formatting Documents
+* **Day 4:** Microsoft PowerPoint/Google Slides Basics: Creating Presentations
+* **Day 5:** Assignment: Create a simple presentation using PowerPoint/Google Slides
+
+=== Week 4: Introduction to Programming Concepts
+* **Day 1:** Introduction to Programming Languages (C, Java, Python, etc.)
+* **Day 2:** Basics of Algorithms and Flowcharts
+* **Day 3:** Introduction to Coding: Writing a Simple Program (Scratch or Python Basics)
+* **Day 4:** Logical Operators and Problem Solving Techniques
+* **Day 5:** Assignment: Write a short algorithm for making a sandwich (simple step-by-step instructions)
+
+---
+
+== Resources
+
+=== Week 1: Introduction to Computers
+* YouTube Video: https://www.youtube.com/watch?v=AKgISnC4fS4[What is a Computer? - Basics of Computers]
+* YouTube Video: https://www.youtube.com/watch?v=mCB_pcihhiY[How a Computer Works (in Plain English)]
+* Resource: https://edu.gcfglobal.org/en/computerbasics/[Computer Basics - GCFGlobal] – A comprehensive guide on basic computer operations and components.
+
+=== Week 2: Software and Operating Systems
+* YouTube Video: https://www.youtube.com/watch?v=KPVnWNmmMws[What is Software? (System and Application Software)]
+* YouTube Video: https://www.youtube.com/watch?v=26QPDBe-NB8[Operating Systems: Crash Course Computer Science]
+* Resource: https://www.geeksforgeeks.org/operating-system-introduction/[Operating Systems Guide - GeeksforGeeks] – In-depth introduction to operating systems.
+
+=== Week 3: Basic Computer Skills
+* YouTube Video: https://www.youtube.com/watch?v=0sQpiZQtOg4[Windows 10 Basics for Beginners]
+* YouTube Video: https://www.youtube.com/watch?v=OB1XhFGBN-M[Google Docs Full Tutorial - Beginners Guide]
+* Resource: https://edu.gcfglobal.org/en/subjects/office/[Microsoft Office Tutorials - GCFGlobal] – Tutorials for Microsoft Office suite and Google Workspace.
+
+=== Week 4: Introduction to Programming Concepts
+* YouTube Video: https://www.youtube.com/watch?v=fHfv5GJ8U1A[Introduction to Programming for Beginners]
+* YouTube Video: https://www.youtube.com/watch?v=CvSOaYi89B4[What is an Algorithm? Explained with Simple Examples]
+
+---
+
+== Month 2: Flowchart Learning
+
+**Objective:** Teach students how to create flowcharts to represent algorithms and improve logical and critical thinking skills.
+
+---
+
+=== Week 1: Basics of Flowcharts
+* **Day 1:** What is a Flowchart? Introduction to Flowchart Symbols
+* **Day 2:** Creating Simple Flowcharts (Start, Process, Input/Output, End)
+* **Day 3:** Hands-on: Draw a Flowchart for a Simple Task (e.g., Making Tea)
+* **Day 4:** Common Flowchart Mistakes and How to Avoid Them
+* **Day 5:** Assignment: Draw a flowchart for daily routine
+
+=== Week 2: Conditional Logic and Loops in Flowcharts
+* **Day 1:** Introduction to Decision-making (IF-Else Statements) in Flowcharts
+* **Day 2:** Loops in Flowcharts (While Loops, For Loops)
+* **Day 3:** Hands-on: Create a Flowchart for Checking if a Number is Even or Odd
+* **Day 4:** Complex Conditional Flowcharts (Multiple Conditions)
+* **Day 5:** Assignment: Design a flowchart to find the largest of three numbers
+
+=== Week 3: Problem-Solving with Flowcharts
+* **Day 1:** Understanding Problem Solving through Flowcharts
+* **Day 2:** Hands-on: Create a Flowchart for a Simple Calculator (Addition, Subtraction)
+* **Day 3:** Flowchart for Sorting Algorithms (Bubble Sort)
+* **Day 4:** Critical Thinking: Optimize Flowcharts to Minimize Steps
+* **Day 5:** Assignment: Create a flowchart for finding the factorial of a number
+
+---
+
+== Resources
+
+=== Week 1: Basics of Flowcharts
+* YouTube Video: https://www.youtube.com/watch?v=3agP1cNsl1g[Introduction to Flowcharts]
+* YouTube Video: https://www.youtube.com/watch?v=H4rG2Tl4g70[Flowchart Symbols and Tips]
+* Resource: https://www.lucidchart.com/pages/flowchart/what-is-a-flowchart-tutorial[Lucidchart Flowchart Guide] – Guide to creating flowcharts using Lucidchart.
+
+=== Week 2: Conditional Logic and Loops in Flowcharts
+* YouTube Video: https://www.youtube.com/watch?v=nzYxKXgPFxk[Flowchart with Conditional Statements]
+* YouTube Video: https://www.youtube.com/watch?v=v_qN-LNhCqs[Flowcharts: Loops and Conditionals]
+* Resource: https://creately.com/diagram/example/jwz2tkp11/flowchart-examples[Flowchart Maker Tools - Creately] – Free online flowchart-making tool.
+
+=== Week 3: Problem-Solving with Flowcharts
+* YouTube Video: https://www.youtube.com/watch?v=4KOXwU1WQjk[Flowchart for Simple Calculator Program]
+* YouTube Video: https://www.youtube.com/watch?v=lq3zP7iJHG8[Bubble Sort Algorithm using Flowchart]
+* Resource: https://creately.com/diagram/example/jwz2tkp11/flowchart-examples[Flowcharting Examples - Creately] – Examples of complex flowcharts.
+
+---
+
+== Month 3: Advanced Flowcharts and Critical Thinking
+
+**Objective:** Improve logical and critical thinking skills through complex problem-solving scenarios using flowcharts.
+
+---
+
+=== Week 1: Advanced Flowchart Techniques
+* **Day 1:** Modular Flowcharts (Breaking Down Complex Problems)
+* **Day 2:** Hands-on: Create a Flowchart for a Library Management System
+* **Day 3:** Working with Sub-processes in Flowcharts
+* **Day 4:** Decision Trees in Flowcharts (Multiple Levels of Decision Making)
+* **Day 5:** Assignment: Create a modular flowchart for an online shopping checkout process
+
+=== Week 2: Solving Logical Problems
+* **Day 1:** Solve Logical Problems using Flowcharts (e.g., Finding Prime Numbers)
+* **Day 2:** Hands-on: Design a Flowchart for a Simple Banking System (Deposit, Withdraw)
+* **Day 3:** Logical Puzzles and Flowchart Solutions (Water Jug Problem)
+* **Day 4:** Complex Algorithms in Flowcharts (Binary Search Algorithm)
+* **Day 5:** Assignment: Create a flowchart to solve the "Towers of Hanoi" problem
+
+=== Week 3: Critical Thinking Questions
+* **Day 1:** Analyzing a Flowchart and Finding Logical Errors
+* **Day 2:** Challenge: Create a Flowchart for the Elevator Control System
+* **Day 3:** Real-world Problem Solving using Flowcharts (e.g., Traffic Light Control System)
+* **Day 4:** Critical Thinking: Simplifying Complex Flowcharts
+* **Day 5:** Final Assignment: Design a comprehensive flowchart for a real-world application (such as a School Attendance System)
+
+=== Week 4: Review and Project
+* **Day 1:** Review Key Concepts (Basic Computer Skills and Flowcharts)
+* **Day 2:** Group Work: Collaborative Flowchart Design for a Complex System
+* **Day 3:** Hands-on: Review and Optimize Your Flowchart
+* **Day 4:** Presentation of Final Projects (Students Present Their Flowcharts)
+* **Day 5:** Assessment and Feedback
+
+---
+
+== Resources
+
+=== Week 1: Advanced Flowchart Techniques
+* YouTube Video: https://www.youtube.com/watch?v=_oY-BABNVK8[Modular Flowchart Design]
+* YouTube Video: https://www.youtube.com/watch?v=4BohtlnsAZo[Flowchart for a Library Management System]
+* Resource: https://www.edrawsoft.com/templates/[Flowchart Design Templates - Edraw Max] – Templates for complex flowcharts.
+
+=== Week 2: Solving Logical Problems
+* YouTube Video: https://www.youtube.com/watch?v=zkpUgzf1OuU[Prime Numbers with Flowchart]
+* YouTube Video: https://www.youtube.com/watch?v=xRT48C_jucM[How to Solve the Water Jug Problem (Flowchart Explanation)]
+* Resource: https://www.tutorialspoint.com/index.htm[Flowcharts for Logical Problems - TutorialsPoint] – Tutorials on solving logical problems using flowcharts.
+
+=== Week 3: Critical Thinking Questions
+* YouTube Video: https://www.youtube.com/watch?v=wZ5uXkw2Uuw[Elevator Control System Flowchart]
+* YouTube Video: https://www.youtube.com/watch?v=ZC_gMvnM6Sc[Traffic Light Control System Flowchart]
+* Resource: https://creately.com/diagram/example/jwz2tkp11/flowchart-examples[Real-World Problem Solving with Flowcharts] – Examples of how flowcharts solve real-world problems.
+
+---
+
+== Tools for Hands-on Learning
+* Lucidchart: https://www.lucidchart.com/ – Free online tool for creating flowcharts.
+* Creately: https://creately.com/ – Collaborative online flowchart tool.
+* Draw.io: https://app.diagrams.net/ – Free and easy-to-use diagramming tool.
