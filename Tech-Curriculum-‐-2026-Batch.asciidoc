@@ -20,7 +20,7 @@
 * **Day 4:** Installing and Uninstalling Software
 * **Day 5:** Assignment: Write a comparison of two operating systems (Windows vs macOS or Linux)
 
-=== Week 3: Basic Computer Skills
+=== Week 3: Basic Computer Skills - (Add subsection for each topics, add excel, add courses from youtube or udemy, add sequence/level for these) Add courses
 * **Day 1:** Introduction to File Management (Creating, Saving, and Organizing Files)
 * **Day 2:** Introduction to the Internet: Browsing, Search Engines, and Email
 * **Day 3:** Microsoft Word/Google Docs Basics: Creating and Formatting Documents
@@ -28,9 +28,9 @@
 * **Day 5:** Assignment: Create a simple presentation using PowerPoint/Google Slides
 
 === Week 4: Introduction to Programming Concepts
-* **Day 1:** Introduction to Programming Languages (C, Java, Python, etc.)
+* **Day 1:** Introduction to Programming Languages (JavaScript)
 * **Day 2:** Basics of Algorithms and Flowcharts
-* **Day 3:** Introduction to Coding: Writing a Simple Program (Scratch or Python Basics)
+* **Day 3:** Introduction to Coding: Writing a Simple Program
 * **Day 4:** Logical Operators and Problem Solving Techniques
 * **Day 5:** Assignment: Write a short algorithm for making a sandwich (simple step-by-step instructions)
 
