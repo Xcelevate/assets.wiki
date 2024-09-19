@@ -27,8 +27,8 @@
 * **Day 4:** Microsoft PowerPoint/Google Slides Basics: Creating Presentations
 * **Day 5:** Assignment: Create a simple presentation using PowerPoint/Google Slides
 
-=== Week 4: Introduction to Programming Concepts - Python -> (HTML CSS -> JS) -> 2nd Half of remote (basic python course)
-* **Day 1:** Introduction to Programming Languages
+=== Week 4: Introduction to Programming Language - Python -> (HTML CSS -> JS) -> 2nd Half of remote (basic python course)
+* **Day 1:** Introduction to Programming Languages - variable, datatypes, operators, logical , simple program 
           ** Introduction to Coding: Writing a Simple Program
           ** Logical Operators and Problem Solving Techniques
 * **Day 2:** Basics of Algorithms and Flowcharts
