@@ -57,6 +57,13 @@
 * YouTube Video: https://www.youtube.com/watch?v=fHfv5GJ8U1A[Introduction to Programming for Beginners]
 * YouTube Video: https://www.youtube.com/watch?v=CvSOaYi89B4[What is an Algorithm? Explained with Simple Examples]
 
+== Courses to do 
+* Google AI: https://www.cloudskillsboost.google/paths/118?utm_source=cgc&utm_medium=website&utm_campaign=evergreen[Prompt Engineering]
+* Simplilearn: https://www.youtube.com/watch?v=QZosTTcg7F8[Prompt Engineering Basics]
+* AssemblyAI: https://www.youtube.com/watch?v=aOm75o2Z5-o[Prompt Engineering 101]
+* freeCodeCamp.org: https://www.youtube.com/watch?v=_ZvnD73m40o[Prompt Engineering Tutorial – Master ChatGPT and LLM Responses]
+
+
 ---
 
 == Month 2: Flowchart Learning
@@ -166,3 +173,16 @@
 * Lucidchart: https://www.lucidchart.com/ – Free online tool for creating flowcharts.
 * Creately: https://creately.com/ – Collaborative online flowchart tool.
 * Draw.io: https://app.diagrams.net/ – Free and easy-to-use diagramming tool.
+
+
+=== Critical Thinking & Logical Reasoning Courses
+
+1. **Coursera: Critical Thinking Skills for University Success**
+   https://www.coursera.org/learn/critical-thinking-skills[Link to Course]
+
+2. **Khan Academy: Logic & Critical Thinking**
+   https://www.khanacademy.org/partner-content/wi-phi/critical-thinking[Link to Course]
+
+3. **Udemy: Logical and Critical Thinking - Improve Your Problem Solving Skills**
+   https://www.udemy.com/course/logical-and-critical-thinking/[Link to Course]
+
