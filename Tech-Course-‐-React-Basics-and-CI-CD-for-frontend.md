@@ -74,7 +74,7 @@ Master CI/CD for frontend automation and build dynamic web pages with React.
 - Understand the concept of routing in React applications and explore libraries like React Router for managing navigation between different views.
 - Learn how to define routes, handle user navigation, and pass data between components.
 
-#### (b) State Management Solutions
+#### (b) State Management Solutions - two (inbuild, and external)
 - Explore managing application state in larger React projects.
 - Learn about libraries like Redux for centralized state management and propagating state changes to different components.
 
