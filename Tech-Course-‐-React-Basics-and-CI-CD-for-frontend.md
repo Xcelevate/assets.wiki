@@ -80,6 +80,7 @@ Master CI/CD for frontend automation and build dynamic web pages with React.
 #### (c) Form Handling & User Input
 - Understand how to create and handle forms in React applications for user input.
 - Learn about form validation and techniques for managing form data and submitting it to servers.
+// React design patterns - HOC
 
 ### Week 7-8: Advanced React Topics
 
