@@ -35,7 +35,7 @@ Master CI/CD for frontend automation and build dynamic web pages with React.
 
 #### (c) Testing & Automation (Frontend)
 - Importance of automated testing in frontend development.
-- Introduction to popular frontend testing frameworks (e.g., Jest, Mocha, Cypress).
+- Introduction to popular frontend testing frameworks (e.g., Jest, React Testing Library, Cypress - playwright).
 - Learn how to write basic unit tests for your frontend components.
 - Integrate automated tests into your CI/CD pipeline.
 - Configure the pipeline to fail if tests fail, ensuring code quality.
