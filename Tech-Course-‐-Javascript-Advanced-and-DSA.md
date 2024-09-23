@@ -56,7 +56,7 @@ Apply your learning by building a small project that utilizes async/await for ta
 
 #### (c) Advanced Class Concepts  
 - **Encapsulation & Data Hiding:** Understand the concept of encapsulation, where a class controls access to its properties and methods through getters and setters.  
-- **Static Methods & Properties:** Learn about defining static methods and properties within a class that can be accessed without creating an object instance.
+- **Static Methods & Properties:** Learn about defining static methods and properties within a class that can be accessed without creating an object instance. - move to week 1
 
 #### (d) Continued Learning (Optional)  
 Explore advanced topics like class decorators, mixins, and abstract classes for more complex object-oriented programming scenarios in JavaScript.
