@@ -54,6 +54,7 @@ Master CI/CD for frontend automation and build dynamic web pages with React.
 #### (a) Why React? & Core Concepts
 - Understand the purpose and benefits of using React for building dynamic and interactive web pages.
 - Learn about React's core concepts like components, state management, and JSX syntax.
+- Virtual DOM
 
 #### (b) Building React Components
 - Explore creating reusable React components for structuring your web page UI.
