@@ -52,6 +52,7 @@ Master CI/CD for frontend automation and build dynamic web pages with React.
 ### Week 3-4: Introduction to React
 
 #### (a) Why React? & Core Concepts
+- CSR vs SSR
 - Understand the purpose and benefits of using React for building dynamic and interactive web pages.
 - Learn about React's core concepts like components, state management, and JSX syntax.
 - Virtual DOM
