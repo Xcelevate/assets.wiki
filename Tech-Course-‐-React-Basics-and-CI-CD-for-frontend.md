@@ -91,7 +91,7 @@ Master CI/CD for frontend automation and build dynamic web pages with React.
 #### (b) Testing React Components
 - Learn about testing methodologies for React components, including unit testing and integration testing with tools like Jest and React Testing Library.
 
-#### (c) Connecting React to Backend (API Integration, optional)
+#### (c) Data fetching from Backend (API Integration, ajax calls,optional)
 - Explore techniques for integrating React applications with backend APIs for fetching and manipulating data.
 - Learn about making HTTP requests from React components and handling API responses.
 
