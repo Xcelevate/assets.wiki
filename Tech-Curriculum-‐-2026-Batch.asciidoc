@@ -1,179 +1,274 @@
-= Remote Phase - Timings (6 months)
+# Remote Phase - Timings (6 months)
 
-== Month 1: Basic Computer Learning
+### Before Joining:
+1. Basics of Computer
+2. [HTML and CSS course from freeCodeCamp](https://www.freecodecamp.org/learn)
+
+---
+
+## Month 1: Basic Computer Learning (Revision + Settling in + MS Office) - 2 weeks
 
 **Objective:** Introduce students to the fundamentals of computers, including hardware, software, operating systems, and basic computer operations.
 
----
+### Week 1: MS Office Essentials
+**Goal:** Introduce and get hands-on experience with MS Office tools (Word, Excel, PowerPoint).
 
-=== Week 1: Introduction to Computers
-* **Day 1:** History of Computers & Evolution
-* **Day 2:** Introduction to Hardware: CPU, Memory, Input & Output Devices
-* **Day 3:** Types of Computers (Supercomputers, Mainframes, PCs, Laptops, Tablets)
-* **Day 4:** Basic Components of a Computer: Motherboard, Storage Devices, Power Supply
-* **Day 5:** Assignment: Identifying Computer Components (Label parts of a computer in a diagram)
+- **Day 1: MS Word Basics**
+  - Introduction to MS Word: Text formatting, inserting images, bullet points.
+  - **Practice:** Create a one-page report with a title, formatted text, and an image.
+  - [MS Word Tutorial](https://edu.gcfglobal.org/en/word/getting-started-with-word/1/)
 
-=== Week 2: Software and Operating Systems
-* **Day 1:** What is Software? Types of Software (System Software vs Application Software)
-* **Day 2:** Introduction to Operating Systems: Windows, macOS, Linux
-* **Day 3:** Hands-on: Navigating the Windows Operating System (basic functions)
-* **Day 4:** Installing and Uninstalling Software
-* **Day 5:** Assignment: Write a comparison of two operating systems (Windows vs macOS or Linux)
+- **Day 2: MS Excel Basics**
+  - Introduction to MS Excel: Entering data, basic formulas (sum, average).
+  - **Practice:** Create a simple budget spreadsheet.
+  - [MS Excel Tutorial](https://edu.gcfglobal.org/en/excel/getting-started-with-excel/1/)
 
-=== Week 3: Basic Computer Skills - (Add subsection for each topics, add excel, add courses from youtube or udemy, add sequence/level for these) Add courses
-* **Day 1:** Introduction to File Management (Creating, Saving, and Organizing Files)
-* **Day 2:** Introduction to the Internet: Browsing, Search Engines, and Email
-* **Day 3:** Microsoft Word/Google Docs Basics: Creating and Formatting Documents
-* **Day 4:** Microsoft PowerPoint/Google Slides Basics: Creating Presentations
-* **Day 5:** Assignment: Create a simple presentation using PowerPoint/Google Slides
+- **Day 3: MS PowerPoint Basics**
+  - Introduction to PowerPoint: Creating slides, adding transitions, and images.
+  - **Practice:** Make a simple 3-slide presentation on a favorite topic.
+  - [MS PowerPoint Tutorial](https://edu.gcfglobal.org/en/powerpoint/getting-started-with-powerpoint/1/)
 
-=== Week 4: Introduction to Programming Language - Python -> (HTML CSS -> JS) -> 2nd Half of remote (basic python course)
-* **Day 1:** Introduction to Programming Languages - variable, datatypes, operators, logical , simple program 
-          ** Introduction to Coding: Writing a Simple Program
-          ** Logical Operators and Problem Solving Techniques
-* **Day 2:** Basics of Algorithms and Flowcharts
-* **Day 3:** Assignment: Write a short algorithm for making a sandwich (simple step-by-step instructions)
+- **Day 4: MS Office Practical**
+  - **Recap and Practical:** Create a project that involves using MS Word, Excel, and PowerPoint.
+
+- **Day 5: Assignment and Review**
+  - **Assignment:** Finish a small project using MS Word (report), Excel (data table), and PowerPoint (slides).
+  - **Feedback session:** Discuss difficulties faced in using MS Office.
 
 ---
 
-== Resources
+## Resources
 
-=== Week 1: Introduction to Computers
-* YouTube Video: https://www.youtube.com/watch?v=AKgISnC4fS4[What is a Computer? - Basics of Computers]
-* YouTube Video: https://www.youtube.com/watch?v=mCB_pcihhiY[How a Computer Works (in Plain English)]
-* Resource: https://edu.gcfglobal.org/en/computerbasics/[Computer Basics - GCFGlobal] – A comprehensive guide on basic computer operations and components.
+### Courses to do:
+- [Google AI: Prompt Engineering](https://www.cloudskillsboost.google/paths/118?utm_source=cgc&utm_medium=website&utm_campaign=evergreen)
+- [Simplilearn: Prompt Engineering Basics](https://www.youtube.com/watch?v=QZosTTcg7F8)
+- [AssemblyAI: Prompt Engineering 101](https://www.youtube.com/watch?v=aOm75o2Z5-o)
+- [freeCodeCamp.org: Prompt Engineering Tutorial – Master ChatGPT and LLM Responses](https://www.youtube.com/watch?v=_ZvnD73m40o)
 
-=== Week 2: Software and Operating Systems
-* YouTube Video: https://www.youtube.com/watch?v=KPVnWNmmMws[What is Software? (System and Application Software)]
-* YouTube Video: https://www.youtube.com/watch?v=26QPDBe-NB8[Operating Systems: Crash Course Computer Science]
-* Resource: https://www.geeksforgeeks.org/operating-system-introduction/[Operating Systems Guide - GeeksforGeeks] – In-depth introduction to operating systems.
+### Week 2: Git Essentials
 
-=== Week 3: Basic Computer Skills
-* YouTube Video: https://www.youtube.com/watch?v=0sQpiZQtOg4[Windows 10 Basics for Beginners]
-* YouTube Video: https://www.youtube.com/watch?v=OB1XhFGBN-M[Google Docs Full Tutorial - Beginners Guide]
-* Resource: https://edu.gcfglobal.org/en/subjects/office/[Microsoft Office Tutorials - GCFGlobal] – Tutorials for Microsoft Office suite and Google Workspace.
-
-=== Week 4: Introduction to Programming Concepts
-* YouTube Video: https://www.youtube.com/watch?v=fHfv5GJ8U1A[Introduction to Programming for Beginners]
-* YouTube Video: https://www.youtube.com/watch?v=CvSOaYi89B4[What is an Algorithm? Explained with Simple Examples]
-
-== Courses to do 
-* Google AI: https://www.cloudskillsboost.google/paths/118?utm_source=cgc&utm_medium=website&utm_campaign=evergreen[Prompt Engineering]
-* Simplilearn: https://www.youtube.com/watch?v=QZosTTcg7F8[Prompt Engineering Basics]
-* AssemblyAI: https://www.youtube.com/watch?v=aOm75o2Z5-o[Prompt Engineering 101]
-* freeCodeCamp.org: https://www.youtube.com/watch?v=_ZvnD73m40o[Prompt Engineering Tutorial – Master ChatGPT and LLM Responses]
-
+- **Day 1:** Introduction to Version Control and Git Basics
+- **Day 2:** Working with Local Repositories
+- **Day 3:** Branching and Merging
+- **Day 4:** Collaborating with GitHub
+- **Day 5:** Advanced Git Features and Best Practices
 
 ---
 
-== Month 2: Flowchart Learning
+## Day 1: Introduction to Version Control and Git Basics
+
+**Topics:**
+- What is version control?
+- Introduction to Git and its importance in programming.
+- Git installation and setup (Configuring username, email).
+- Basic Git commands: `git init`, `git add`, `git commit`.
+
+**Practice:**
+- Install Git on your system.
+- Set up your Git username and email.
+- Initialize a Git repository and commit a sample file.
+
+**Resources:**
+- [YouTube: What is Git? (Core Concepts)](https://www.youtube.com/watch?v=8JJ101D3knE)
+- [YouTube: How to Install Git on Windows & Mac](https://www.youtube.com/watch?v=2j7fD92g-gE)
+- [Git Basics Documentation](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
+
+---
+
+## Day 2: Working with Local Repositories
+
+**Topics:**
+- Git file states: Untracked, Staged, Modified.
+- Tracking changes with `git status` and `git diff`.
+- Managing commits with `git log`, `git checkout`, and `git reset`.
+- Ignoring files using `.gitignore`.
+
+**Practice:**
+- Modify files in your Git repository and track changes.
+- Create multiple commits and view the history with `git log`.
+- Use `.gitignore` to ignore specific files in the repository.
+
+**Resources:**
+- [YouTube: Understanding Git Status and Git Log](https://www.youtube.com/watch?v=USjZcfj8yxE)
+- [YouTube: Git Ignore Tutorial](https://www.youtube.com/watch?v=RYPu2_hooxg)
+- [Git Documentation: `.gitignore`](https://git-scm.com/docs/gitignore)
+
+---
+
+## Day 3: Branching and Merging
+
+**Topics:**
+- What are branches in Git?
+- Creating and switching between branches: `git branch`, `git checkout`.
+- Merging branches: `git merge`.
+- Resolving merge conflicts.
+
+**Practice:**
+- Create new branches and switch between them.
+- Make changes in one branch, then merge it into the main branch.
+- Practice resolving simple merge conflicts.
+
+**Resources:**
+- [YouTube: Git Branching and Merging Explained](https://www.youtube.com/watch?v=FyAAIHHClqI)
+- [YouTube: How to Resolve Merge Conflicts in Git](https://www.youtube.com/watch?v=JtIX3HJKwfo)
+- [Pro Git Book: Branching in Git](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
+
+---
+
+## Day 4: Collaborating with GitHub
+
+**Topics:**
+- Setting up a remote repository on GitHub.
+- Pushing and pulling changes: `git push`, `git pull`.
+- Cloning repositories: `git clone`.
+- Git workflows for collaboration (e.g., Forking and Pull Requests).
+
+**Practice:**
+- Set up a GitHub account and create a repository.
+- Push a local repository to GitHub.
+- Fork an existing repository, make changes, and submit a pull request.
+
+**Resources:**
+- [YouTube: GitHub Tutorial for Beginners](https://www.youtube.com/watch?v=RGOj5yH7evk)
+- [YouTube: Forking and Pull Requests](https://www.youtube.com/watch?v=_NrSWLQsDL4)
+- [GitHub Docs: Fork a Repo](https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+
+---
+
+## Day 5: Advanced Git Features and Best Practices
+
+**Topics:**
+- Git tags: Marking important commits with `git tag`.
+- Stashing changes with `git stash`.
+- Rebasing: `git rebase` vs `git merge`.
+- Best practices for Git commits and project workflows.
+
+**Practice:**
+- Tag important commits in your project.
+- Use `git stash` to save work-in-progress changes.
+- Experiment with rebasing and understand how it affects the commit history.
+
+**Resources:**
+- [YouTube: Git Rebase vs Git Merge](https://www.youtube.com/watch?v=f1wnYdLEpgI)
+- [YouTube: How to Use Git Stash](https://www.youtube.com/watch?v=RF5_MPSNAtU)
+- [Pro Git Book: Rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing)
+
+---
+
+## Additional Resources:
+
+- [Git Official Documentation](https://git-scm.com/doc)
+- [GitHub Learning Lab](https://lab.github.com/)
+- [Pro Git Book (Free)](https://git-scm.com/book/en/v2)
+- [YouTube: Complete Git and GitHub Tutorial](https://www.youtube.com/watch?v=apGV9Kg7ics)
+
+---
+
+## Month 2: Flowchart Learning
 
 **Objective:** Teach students how to create flowcharts to represent algorithms and improve logical and critical thinking skills.
 
----
+### Week 1: Basics of Flowcharts
+- **Day 1:** What is a Flowchart? Introduction to Flowchart Symbols
+- **Day 2:** Creating Simple Flowcharts (Start, Process, Input/Output, End)
+- **Day 3:** Hands-on: Draw a Flowchart for a Simple Task (e.g., Making Tea)
+- **Day 4:** Common Flowchart Mistakes and How to Avoid Them
+- **Day 5:** **Assignment:** Draw a flowchart for your daily routine.
 
-=== Week 1: Basics of Flowcharts
-* **Day 1:** What is a Flowchart? Introduction to Flowchart Symbols
-* **Day 2:** Creating Simple Flowcharts (Start, Process, Input/Output, End)
-* **Day 3:** Hands-on: Draw a Flowchart for a Simple Task (e.g., Making Tea)
-* **Day 4:** Common Flowchart Mistakes and How to Avoid Them
-* **Day 5:** Assignment: Draw a flowchart for daily routine
+### Week 2: Conditional Logic and Loops in Flowcharts
+- **Day 1:** Introduction to Decision-making (IF-Else Statements) in Flowcharts
+- **Day 2:** Loops in Flowcharts (While Loops, For Loops)
+- **Day 3:** Hands-on: Create a Flowchart for Checking if a Number is Even or Odd
+- **Day 4:** Complex Conditional Flowcharts (Multiple Conditions)
+- **Day 5:** **Assignment:** Design a flowchart to find the largest of three numbers.
 
-=== Week 2: Conditional Logic and Loops in Flowcharts
-* **Day 1:** Introduction to Decision-making (IF-Else Statements) in Flowcharts
-* **Day 2:** Loops in Flowcharts (While Loops, For Loops)
-* **Day 3:** Hands-on: Create a Flowchart for Checking if a Number is Even or Odd
-* **Day 4:** Complex Conditional Flowcharts (Multiple Conditions)
-* **Day 5:** Assignment: Design a flowchart to find the largest of three numbers
-
-=== Week 3: Problem-Solving with Flowcharts
-* **Day 1:** Understanding Problem Solving through Flowcharts
-* **Day 2:** Hands-on: Create a Flowchart for a Simple Calculator (Addition, Subtraction)
-* **Day 3:** Flowchart for Sorting Algorithms (Bubble Sort)
-* **Day 4:** Critical Thinking: Optimize Flowcharts to Minimize Steps
-* **Day 5:** Assignment: Create a flowchart for finding the factorial of a number
+### Week 3: Problem-Solving with Flowcharts
+- **Day 1:** Understanding Problem Solving through Flowcharts
+- **Day 2:** Hands-on: Create a Flowchart for a Simple Calculator (Addition, Subtraction)
+- **Day 3:** Flowchart for Sorting Algorithms (Bubble Sort)
+- **Day 4:** Critical Thinking: Optimize Flowcharts to Minimize Steps
+- **Day 5:** **Assignment:** Create a flowchart for finding the factorial of a number.
 
 ---
 
-== Resources
+## Resources
 
-=== Week 1: Basics of Flowcharts
-* YouTube Video: https://www.youtube.com/watch?v=3agP1cNsl1g[Introduction to Flowcharts]
-* YouTube Video: https://www.youtube.com/watch?v=H4rG2Tl4g70[Flowchart Symbols and Tips]
-* Resource: https://www.lucidchart.com/pages/flowchart/what-is-a-flowchart-tutorial[Lucidchart Flowchart Guide] – Guide to creating flowcharts using Lucidchart.
+### Week 1: Basics of Flowcharts
+- [YouTube Video: Introduction to Flowcharts](https://www.youtube.com/watch?v=3agP1cNsl1g)
+- [YouTube Video: Flowchart Symbols and Tips](https://www.youtube.com/watch?v=H4rG2Tl4g70)
+- [Lucidchart Flowchart Guide](https://www.lucidchart.com/pages/flowchart/what-is-a-flowchart-tutorial)
 
-=== Week 2: Conditional Logic and Loops in Flowcharts
-* YouTube Video: https://www.youtube.com/watch?v=nzYxKXgPFxk[Flowchart with Conditional Statements]
-* YouTube Video: https://www.youtube.com/watch?v=v_qN-LNhCqs[Flowcharts: Loops and Conditionals]
-* Resource: https://creately.com/diagram/example/jwz2tkp11/flowchart-examples[Flowchart Maker Tools - Creately] – Free online flowchart-making tool.
+### Week 2: Conditional Logic and Loops in Flowcharts
+- [YouTube Video: Flowchart with Conditional Statements](https://www.youtube.com/watch?v=nzYxKXgPFxk)
+- [YouTube Video: Flowcharts - Loops and Conditionals](https://www.youtube.com/watch?v=v_qN-LNhCqs)
+- [Flowchart Maker Tools - Creately](https://creately.com/diagram/example/jwz2tkp11/flowchart-examples)
 
-=== Week 3: Problem-Solving with Flowcharts
-* YouTube Video: https://www.youtube.com/watch?v=4KOXwU1WQjk[Flowchart for Simple Calculator Program]
-* YouTube Video: https://www.youtube.com/watch?v=lq3zP7iJHG8[Bubble Sort Algorithm using Flowchart]
-* Resource: https://creately.com/diagram/example/jwz2tkp11/flowchart-examples[Flowcharting Examples - Creately] – Examples of complex flowcharts.
+### Week 3: Problem-Solving with Flowcharts
+- [YouTube Video: Flowchart for Simple Calculator Program](https://www.youtube.com/watch?v=4KOXwU1WQjk)
+- [YouTube Video: Bubble Sort Algorithm using Flowchart](https://www.youtube.com/watch?v=lq3zP7iJHG8)
+- [Flowcharting Examples - Creately](https://creately.com/diagram/example/jwz2tkp11/flowchart-examples)
 
 ---
 
-== Month 3: Advanced Flowcharts and Critical Thinking
+## Month 3: Advanced Flowcharts and Critical Thinking
 
 **Objective:** Improve logical and critical thinking skills through complex problem-solving scenarios using flowcharts.
 
----
+### Week 1: Advanced Flowchart Techniques
+- **Day 1:** Modular Flowcharts (Breaking Down Complex Problems)
+- **Day 2:** Hands-on: Create a Flowchart for a Library Management System
+- **Day 3:** Working with Sub-processes in Flowcharts
+- **Day 4:** Decision Trees in Flowcharts (Multiple Levels of Decision Making)
+- **Day 5:** **Assignment:** Create a modular flowchart for an online shopping checkout process.
 
-=== Week 1: Advanced Flowchart Techniques
-* **Day 1:** Modular Flowcharts (Breaking Down Complex Problems)
-* **Day 2:** Hands-on: Create a Flowchart for a Library Management System
-* **Day 3:** Working with Sub-processes in Flowcharts
-* **Day 4:** Decision Trees in Flowcharts (Multiple Levels of Decision Making)
-* **Day 5:** Assignment: Create a modular flowchart for an online shopping checkout process
+### Week 2: Solving Logical Problems
+- **Day 1:** Solve Logical Problems using Flowcharts (e.g., Finding Prime Numbers)
+- **Day 2:** Hands-on: Design a Flowchart for a Simple Banking System (Deposit, Withdraw)
+- **Day 3:** Logical Puzzles and Flowchart Solutions (Water Jug Problem)
+- **Day 4:** Complex Algorithms in Flowcharts (Binary Search Algorithm)
+- **Day 5:** **Assignment:** Create a flowchart to solve the "Towers of Hanoi" problem.
 
-=== Week 2: Solving Logical Problems
-* **Day 1:** Solve Logical Problems using Flowcharts (e.g., Finding Prime Numbers)
-* **Day 2:** Hands-on: Design a Flowchart for a Simple Banking System (Deposit, Withdraw)
-* **Day 3:** Logical Puzzles and Flowchart Solutions (Water Jug Problem)
-* **Day 4:** Complex Algorithms in Flowcharts (Binary Search Algorithm)
-* **Day 5:** Assignment: Create a flowchart to solve the "Towers of Hanoi" problem
+### Week 3: Critical Thinking Questions
+- **Day 1:** Analyzing a Flowchart and Finding Logical Errors
+- **Day 2:** Challenge: Create a Flowchart for the Elevator Control System
+- **Day 3:** Real-world Problem Solving using Flowcharts (e.g., Traffic Light Control System)
+- **Day 4:** Critical Thinking: Simplifying Complex Flowcharts
+- **Day 5:** Final Assignment: Design a comprehensive flowchart for a real-world application (such as a School Attendance System).
 
-=== Week 3: Critical Thinking Questions
-* **Day 1:** Analyzing a Flowchart and Finding Logical Errors
-* **Day 2:** Challenge: Create a Flowchart for the Elevator Control System
-* **Day 3:** Real-world Problem Solving using Flowcharts (e.g., Traffic Light Control System)
-* **Day 4:** Critical Thinking: Simplifying Complex Flowcharts
-* **Day 5:** Final Assignment: Design a comprehensive flowchart for a real-world application (such as a School Attendance System)
-
-=== Week 4: Review and Project
-* **Day 1:** Review Key Concepts (Basic Computer Skills and Flowcharts)
-* **Day 2:** Group Work: Collaborative Flowchart Design for a Complex System
-* **Day 3:** Hands-on: Review and Optimize Your Flowchart
-* **Day 4:** Presentation of Final Projects (Students Present Their Flowcharts)
-* **Day 5:** Assessment and Feedback
+### Week 4: Review and Project
+- **Day 1:** Review Key Concepts (Basic Computer Skills and Flowcharts)
+- **Day 2:** Group Work: Collaborative Flowchart Design for a Complex System
+- **Day 3:** Hands-on: Review and Optimize Your Flowchart
+- **Day 4:** Presentation of Final Projects (Students Present Their Flowcharts)
+- **Day 5:** Assessment and Feedback
 
 ---
 
-== Resources
+## Resources
 
-=== Week 1: Advanced Flowchart Techniques
-* YouTube Video: https://www.youtube.com/watch?v=_oY-BABNVK8[Modular Flowchart Design]
-* YouTube Video: https://www.youtube.com/watch?v=4BohtlnsAZo[Flowchart for a Library Management System]
-* Resource: https://www.edrawsoft.com/templates/[Flowchart Design Templates - Edraw Max] – Templates for complex flowcharts.
+### Week 1: Advanced Flowchart Techniques
+- [YouTube Video: Modular Flowchart Design](https://www.youtube.com/watch?v=_oY-BABNVK8)
+- [YouTube Video: Flowchart for a Library Management System](https://www.youtube.com/watch?v=4BohtlnsAZo)
+- [Flowchart Design Templates - Edraw Max](https://www.edrawsoft.com/templates/)
 
-=== Week 2: Solving Logical Problems
-* YouTube Video: https://www.youtube.com/watch?v=zkpUgzf1OuU[Prime Numbers with Flowchart]
-* YouTube Video: https://www.youtube.com/watch?v=xRT48C_jucM[How to Solve the Water Jug Problem (Flowchart Explanation)]
-* Resource: https://www.tutorialspoint.com/index.htm[Flowcharts for Logical Problems - TutorialsPoint] – Tutorials on solving logical problems using flowcharts.
+### Week 2: Solving Logical Problems
+- [YouTube Video: Prime Numbers with Flowchart](https://www.youtube.com/watch?v=zkpUgzf1OuU)
+- [YouTube Video: Water Jug Problem Flowchart Explanation](https://www.youtube.com/watch?v=xRT48C_jucM)
+- [Flowcharts for Logical Problems - TutorialsPoint](https://www.tutorialspoint.com/index.htm)
 
-=== Week 3: Critical Thinking Questions
-* YouTube Video: https://www.youtube.com/watch?v=wZ5uXkw2Uuw[Elevator Control System Flowchart]
-* YouTube Video: https://www.youtube.com/watch?v=ZC_gMvnM6Sc[Traffic Light Control System Flowchart]
-* Resource: https://creately.com/diagram/example/jwz2tkp11/flowchart-examples[Real-World Problem Solving with Flowcharts] – Examples of how flowcharts solve real-world problems.
+### Week 3: Critical Thinking Questions
+- [YouTube Video: Elevator Control System Flowchart](https://www.youtube.com/watch?v=wZ5uXkw2Uuw)
+- [YouTube Video: Traffic Light Control System Flowchart](https://www.youtube.com/watch?v=ZC_gMvnM6Sc)
+- [Real-World Problem Solving with Flowcharts](https://creately.com/diagram/example/jwz2tkp11/flowchart-examples)
 
 ---
 
-== Tools for Hands-on Learning
-* Lucidchart: https://www.lucidchart.com/ – Free online tool for creating flowcharts.
-* Creately: https://creately.com/ – Collaborative online flowchart tool.
-* Draw.io: https://app.diagrams.net/ – Free and easy-to-use diagramming tool.
+## Tools for Hands-on Learning
+- [Lucidchart](https://www.lucidchart.com/) – Free online tool for creating flowcharts.
+- [Creately](https://creately.com/) – Collaborative online flowchart tool.
+- [Draw.io](https://app.diagrams.net/) – Free and easy-to-use diagramming tool.
 
+---
 
 === Critical Thinking & Logical Reasoning Courses
 
@@ -185,4 +280,273 @@
 
 3. **Udemy: Logical and Critical Thinking - Improve Your Problem Solving Skills**
    https://www.udemy.com/course/logical-and-critical-thinking/[Link to Course]
+
+## Month 4: JavaScript, covering the fundamentals, modern JavaScript (ES6), and practical projects. By the end of the course, you'll have a solid understanding of JavaScript concepts and be able to apply them in real-world projects.
+
+
+## Week 1: Basic JavaScript Fundamentals
+
+### Day 1-3: Introduction to JavaScript
+- **Topics**: Variables, Data Types, Operators
+- **Resources**:
+  - FreeCodeCamp: [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/)
+  - YouTube:
+    - [JavaScript Tutorial for Beginners - Mosh](https://www.youtube.com/watch?v=W6NZfCO5SIk)
+    - [JavaScript Basics - Traversy Media](https://www.youtube.com/watch?v=hdI2bqOjy3c)
+  - **Practice**: Work through basic JavaScript exercises on FreeCodeCamp.
+
+### Day 4-7: Control Structures and Functions
+- **Topics**: If/else, Loops, Functions
+- **Resources**:
+  - FreeCodeCamp: Continue with JavaScript Algorithms and Data Structures
+  - YouTube:
+    - [JavaScript Functions - Web Dev Simplified](https://www.youtube.com/watch?v=PsB2VHxKZHA)
+  - **Practice**: Solve problems using loops and functions on FreeCodeCamp.
+
+---
+
+## Week 2: Intermediate JavaScript Concepts
+
+### Day 1-3: Objects and Arrays
+- **Topics**: Arrays, Objects, Methods
+- **Resources**:
+  - FreeCodeCamp: [Basic Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/)
+  - YouTube:
+    - [JavaScript Arrays and Objects - Traversy Media](https://www.youtube.com/watch?v=R8rmfD9Y5-c)
+  - **Practice**: Work through exercises involving arrays and objects.
+
+### Day 4-7: DOM Manipulation (Optional)
+- **Topics**: Basic DOM Manipulation (Optional), Events
+- **Resources**:
+  - FreeCodeCamp: [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
+  - YouTube:
+    - [DOM Manipulation - Traversy Media](https://www.youtube.com/watch?v=0ik6X4DJKCc)
+  - **Practice**: Build a basic project involving user interactions (optional).
+
+---
+
+## Week 3: Introduction to Modern JavaScript (ES6)
+
+### Day 1-4: ES6 Syntax and Features
+- **Topics**: Let, Const, Arrow Functions, Template Literals
+- **Resources**:
+  - FreeCodeCamp: [ES6](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/)
+  - YouTube:
+    - [JavaScript ES6 Tutorial - Traversy Media](https://www.youtube.com/watch?v=NCwa_xi0Uuc)
+  - **Practice**: Work through FreeCodeCamp's ES6 exercises and build small code snippets using new syntax.
+
+### Day 5-7: Destructuring, Spread, and Rest Operators
+- **Topics**: Destructuring, Spread Operator, Rest Operator
+- **Resources**:
+  - FreeCodeCamp: Continue with ES6 curriculum
+  - YouTube:
+    - [JavaScript Destructuring - Web Dev Simplified](https://www.youtube.com/watch?v=NIq3qLaHCIs)
+  - **Practice**: Create small projects or solve problems using these advanced ES6 features.
+
+---
+
+## Week 4: Final Project and Advanced Topics
+
+### Day 1-3: Async JavaScript and Promises
+- **Topics**: Promises, Async/Await
+- **Resources**:
+  - FreeCodeCamp: [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
+  - YouTube:
+    - [JavaScript Promises - Traversy Media](https://www.youtube.com/watch?v=DHvZLI7Db8E)
+    - [Async/Await - Traversy Media](https://www.youtube.com/watch?v=PoRJizFvM7s)
+  - **Practice**: Build asynchronous code examples using Promises and Async/Await.
+
+### Day 4-7: Final JavaScript Project
+- **Objective**: Build a small JavaScript project that incorporates everything you’ve learned.
+- **Suggestions**:
+  - To-Do List, Quiz App, or a Weather Application using an API.
+- **Resources**:
+  - YouTube:
+    - [JavaScript Projects - Traversy Media](https://www.youtube.com/watch?v=PkZNo7MFNFg)
+    - [Build a JavaScript Weather App - Web Dev Simplified](https://www.youtube.com/watch?v=WZNG8UomjSI)
+  - **Practice**: Work on your project daily, incorporating JavaScript concepts and ES6 features.
+
+---
+
+## Additional Resources
+
+- **Books**: 
+  - *Eloquent JavaScript* (Chapters 1-7): [Read Online](https://eloquentjavascript.net/)
+  - *You Don't Know JS* series (for deeper understanding): [Available on GitHub](https://github.com/getify/You-Dont-Know-JS)
+
+
+## Month 5 & 6: Understand fundamentals of a programming language and be able to solve problems in that language.
+
+
+### Week 1: Asynchronous Programming (Async/Await)  
+
+#### (a) Introduction to Asynchronous Programming  
+Understand the limitations of synchronous code and the need for asynchronous operations.  
+- Resources: [FreeCodeCamp asynchronous programming course](https://www.freecodecamp.org/learn), online tutorials.  
+
+#### (b) Async/Await Fundamentals  
+Learn the syntax and usage of `async` and `await` keywords for handling asynchronous operations effectively.  
+- Resources: [FreeCodeCamp lessons](https://www.freecodecamp.org/learn), practice exercises.  
+
+#### (c) Working with Promises  
+Review Promises as a precursor to async/await. Learn how to manage asynchronous code using Promises and explore chaining and error handling.  
+- Resources: Online tutorials, practice working with Promises.  
+
+#### (d) Building Asynchronous Applications  
+Apply your learning by building a small project that utilizes async/await for tasks like fetching data or handling user interactions.
+
+---
+
+### Week 2: Classes  
+
+#### (a) Introduction to Classes  
+- **Classes vs. Objects:** Understand the difference between traditional objects and class-based objects.  
+  Explore benefits of using classes for code organization, reusability, and object creation with specific properties and methods.  
+- **Defining Classes:** Learn the syntax for creating classes in JavaScript using the `class` keyword.  
+  Understand the concept of constructors and how they are used to initialize properties when creating objects from a class.  
+- **Properties & Methods:** Explore defining both instance properties (specific to each object) and static properties (shared across all instances) within a class. Learn how to define methods (functions) within a class that operate on the object's data.  
+- **Creating Objects from Classes (Object Instantiation):** Practice creating objects (instances) from a class definition and accessing their properties and methods. Explore the concept of the `this` keyword within methods to reference the current object instance.
+
+#### (b) Class Inheritance & Polymorphism  
+- **Inheritance:** Understand the concept of inheritance where one class (subclass) can inherit properties and methods from another class (superclass). Learn the syntax for creating subclasses and how they inherit properties and methods from the superclass.  
+- **Method Overriding:** Explore how subclasses can override inherited methods from the superclass to provide specialized functionality.  
+- **Polymorphism:** Understand the concept of polymorphism, where objects of different classes can be treated similarly due to shared interfaces or methods.
+
+#### (c) Advanced Class Concepts  
+- **Encapsulation & Data Hiding:** Understand the concept of encapsulation, where a class controls access to its properties and methods through getters and setters.  
+- **Static Methods & Properties:** Learn about defining static methods and properties within a class that can be accessed without creating an object instance. - move to week 1
+
+#### (d) Continued Learning (Optional)  
+Explore advanced topics like class decorators, mixins, and abstract classes for more complex object-oriented programming scenarios in JavaScript.
+
+---
+
+### Week 3: Unit Testing  
+
+#### (a) Introduction to Unit Testing  
+- **What is Unit Testing?** Understand the importance of unit testing for code quality, maintainability, and bug detection.  
+- **Choosing the Right Tool:** Learn about [Jest](https://jestjs.io/) and [Cypress](https://www.cypress.io/) as popular JavaScript testing frameworks.
+
+#### (b) Setting Up Jest  
+- **Installing Jest & Project Setup:** Install Jest as a development dependency and initialize a new project.  
+- **Writing Basic Tests with Jest:** Explore the Jest syntax for writing unit tests, including test cases, assertions, and expectations.
+
+#### (c) Advanced Jest Features  
+- **Mocking Dependencies:** Understand the concept of mocking external dependencies for unit testing isolation.  
+- **Asynchronous Testing with Jest:** Explore techniques like callbacks, promises, and async/await for asynchronous testing with Jest.  
+- **Test Coverage & Reporting:** Learn about generating code coverage reports with Jest.
+
+
+---
+
+### Week 4: Functional Programming Paradigms  
+
+#### (a) Introduction to Functional Programming  
+Explore the principles of functional programming and its benefits for writing concise and maintainable code.  
+- Resources: [MDN Web Docs - Functional Programming](https://developer.mozilla.org/en-US/docs/Glossary/Functional_programming).  
+
+#### (b) Functional Programming Techniques  
+Deep dive into core functional programming concepts like Higher-Order Functions (HOFs), pure functions, immutability, and explore `map`, `filter`, and `reduce` functions.  
+
+#### (c) Building Functional Programs  
+Practice writing code using functional programming principles in a small project.
+
+---
+
+### Weeks 5 & 6: Data Structures & Algorithms  
+
+#### (a) Map/Hashing Fundamentals  
+- Implement basic hash table operations.
+
+#### (b) Tree & Binary Search Tree (BST)  
+- Implement BST insertion, deletion, and search.
+
+#### (c) Sorting Algorithms  
+- Implement and analyze time complexity for selection, bubble, insertion, and quick sort.  
+
+#### (d) Optional Sorting & Searching Algorithms  
+- Merge Sort, Heap Sort, Linear & Binary Search.
+
+---
+
+### Weeks 7 & 8: Dynamic Programming (DP) & Problem Solving  
+
+#### (a) Implementing DP Solutions  
+- Focus on classic problems like Fibonacci, Longest Common Substring.
+
+#### (b) Practice DSA Problems  
+- Practice various problems using learned data structures and algorithms on platforms like [LeetCode](https://leetcode.com/) and [HackerRank](https://www.hackerrank.com/).
+
+---
+
+## Course Links  
+
+### Week 1: Asynchronous Programming (Async/Await)  
+- **[FreeCodeCamp: JavaScript Asynchronous Programming](https://www.freecodecamp.org/learn)**  
+- **[Asynchronous JavaScript - Traversy Media](https://www.youtube.com/watch?v=PoRJizFvM7s)**  
+- **[Asynchronous JavaScript: Callbacks, Promises, and Async/Await - Academind](https://www.youtube.com/watch?v=568g8xEgeGk)**  
+- **[Asynchronous JavaScript - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)**  
+- **[JavaScript Async/Await - FreeCodeCamp](https://www.freecodecamp.org/news/javascript-async-await-tutorial/)**  
+- **[Async/Await Tutorial - Traversy Media](https://www.youtube.com/watch?v=V_Kr9OSb3xU)**  
+- **[Understanding Async/Await - Programming with Mosh](https://www.youtube.com/watch?v=2d7wWcVf7aY)**  
+- **[JavaScript Promises Tutorial - The Net Ninja](https://www.youtube.com/watch?v=93p3LxR9fWc)**  
+- **[Understanding JavaScript Promises - Traversy Media](https://www.youtube.com/watch?v=JcWZdvJ2c0Q)**  
+- **[JavaScript Promises - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises)**  
+- **[Building an Asynchronous Application - Traversy Media](https://www.youtube.com/watch?v=5a_aGsF7Nkk)**  
+- **[JavaScript Async/Await Project Tutorial - CodeAcademy](https://www.codecademy.com/learn/introduction-to-javascript/modules/async-await)**  
+- **[JavaScript Projects - FreeCodeCamp](https://www.freecodecamp.org/news/15-javascript-projects-for-beginners/)**  
+
+### Week 2: Classes  
+- **[JavaScript Classes Tutorial - Traversy Media](https://www.youtube.com/watch?v=5p6XU4h2A4M)**  
+- **[JavaScript Classes - The Net Ninja](https://www.youtube.com/watch?v=QF_7xW8K1vM)**  
+- **[JavaScript Classes - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)**  
+- **[JavaScript Inheritance Tutorial - Traversy Media](https://www.youtube.com/watch?v=8VjEhlW2XfQ)**  
+- **[JavaScript Polymorphism - The Net Ninja](https://www.youtube.com/watch?v=kTyIZZmKT9Q)**  
+- **[JavaScript Encapsulation & Static Methods - Traversy Media](https://www.youtube.com/watch?v=fbYDJX15J_I)**  
+- **[Advanced JavaScript Classes - The Net Ninja](https://www.youtube.com/watch?v=aaVR2lRFNfE)**  
+- **[JavaScript Design Patterns - Refactoring Guru](https://refactoring.guru/design-patterns)**
+
+### Week 3: Unit Testing  
+- **[Introduction to Unit Testing - Traversy Media](https://www.youtube.com/watch?v=4BteFzTCU9U)**  
+- **[Unit Testing Overview - Academind](https://www.youtube.com/watch?v=5yGJJpgDbYQ)**  
+- **[Unit Testing - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Unit_testing)**  
+- **[Jest Crash Course - Traversy Media](https://www.youtube.com/watch?v=7r4xVDI2vho)**  
+- **[Getting Started with Jest - Academind](https://www.youtube.com/watch?v=R5P5vX28bOM)**  
+- **[Jest Documentation](https://jestjs.io/docs/getting-started)**  
+- **[Advanced Jest Testing - Traversy Media](https://www.youtube.com/watch?v=5mtBQGyC_IY)**  
+- **[Jest Mocking & Asynchronous Testing - Academind](https://www.youtube.com/watch?v=0jvlH8D7DpI)**  
+- **[Jest Advanced Features - Jest Documentation](https://jestjs.io/docs/advanced-setup)**  
+
+
+### Week 4: Functional Programming Paradigms  
+- **[Functional Programming Concepts - The Net Ninja](https://www.youtube.com/watch?v=0Z6R2bnLw8w)**  
+- **[Introduction to Functional Programming - Academind](https://www.youtube.com/watch?v=0Z6R2bnLw8w)**  
+- **[Functional Programming - MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functional_Programming)**  
+- **[JavaScript Functional Programming - Traversy Media](https://www.youtube.com/watch?v=HEtqAdXclP0)**  
+- **[Higher Order Functions in JavaScript - The Net Ninja](https://www.youtube.com/watch?v=9D8wGLOdWJw)**  
+- **[Functional Programming with JavaScript - FreeCodeCamp](https://www.freecodecamp.org/news/functional-programming-with-javascript/)**
+- **[Functional Programming Projects - Traversy Media](https://www.youtube.com/watch?v=KQx5-yvW6Uk)**  
+- **[Practice Functional Programming - CodeAcademy](https://www.codecademy.com/learn/paths/functional-programming)**  
+
+### Week 5 & 6: Data Structures & Algorithms  
+- **[Hash Tables - GeeksforGeeks](https://www.geeksforgeeks.org/hashing-data-structure/)**
+- **[Introduction to Trees - The Net Ninja](https://www.youtube.com/watch?v=UR4r9Ql0_Qc)**  
+- **[Binary Search Tree - Traversy Media](https://www.youtube.com/watch?v=J3v5vFJvYVE)**  
+- **[Sorting Algorithms - The Net Ninja](https://www.youtube.com/watch?v=5h1gSkYXhYQ)**  
+- **[Sorting Algorithms Explained - Traversy Media](https://www.youtube.com/watch?v=JjD74NJpLeU)**  
+- **[Merge Sort & Heap Sort - The Net Ninja](https://www.youtube.com/watch?v=02l_Mt5b4tM)**  
+- **[Linear & Binary Search Algorithms - Traversy Media](https://www.youtube.com/watch?v=upB-z9j1d-4)**  
+- **[Dynamic Programming - GeeksforGeeks](https://www.geeksforgeeks.org/dynamic-programming/)**  
+- **[Dynamic Programming Basics - The Net Ninja](https://www.youtube.com/watch?v=9uO4o0hPUtM)**  
+- **[Introduction to Dynamic Programming - Traversy Media](https://www.youtube.com/watch?v=7YVg3TzAXdM)**  
+
+### Week 7 & 8: Dynamic Programming (DP) & Problem Solving  
+- **[Dynamic Programming Examples - The Net Ninja](https://www.youtube.com/watch?v=YJ5guZK5wC4)**  
+- **[Dynamic Programming Problems - Traversy Media](https://www.youtube.com/watch?v=6C1AC2PpEl4)**  
+- **[LeetCode Practice - LeetCode](https://leetcode.com/)**
+- **[HackerRank Practice - HackerRank](https://www.hackerrank.com/)**
+- **[Reflecting on Coding Progress - The Net Ninja](https://www.youtube.com/watch?v=s1Y9K4LxqXw)**  
+- **[Self-Assessment & Progress Reflection - Medium Articles](https://medium.com/@self-assessment/)**  
+
+---
 
