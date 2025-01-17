@@ -25,13 +25,13 @@ Both Moodle and EDX meet all our critical requirements, including:
 4. Proctoring Support
 5. Mobile Learning Support
 However, there are notable differences between the two that can influence our decision-making:
-# Advantages of Moodle:
+### Advantages of Moodle:
 1. Established User Base: Being older, Moodle has a large and active community of code contributors.
 1. Plugin Ecosystem: Moodle supports inbuilt plugins like H5P for course creation, enhancing its usability.
 1. Community Support: There is a wealth of resources, including study materials, forums, and YouTube tutorials, for troubleshooting and learning.
 1. Offline Learning: Moodle provides comprehensive offline learning capabilities, unlike EDX, which is still developing this feature.
-# Advantages of EDX:
+### Advantages of EDX:
 1. Modern Technology: EDX is developed in Python and incorporates cutting-edge technologies like Docker and Kubernetes, which enhance scalability and ease of management.
 1. Future-Ready Architecture: Its tech stack positions it as a forward-looking solution that aligns well with modern infrastructure requirements.
-# Key Consideration:
+### Key Consideration:
 Moodle's reliance on PHP could be a drawback as it may not align with our long-term technology strategy, whereas EDX's modern tools and architecture make it a strong candidate for scalability and innovation.
