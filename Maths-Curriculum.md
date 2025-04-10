@@ -16,12 +16,12 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 ---
 
 ### 2️⃣ Basic Arithmetic Operations  
-- [Addition & subtraction](https://www.khanacademy.org/math/arithmetic/arith-addition-subtraction)  
-- [Multiplication & division](https://www.khanacademy.org/math/arithmetic/arith-multiplication-division)  
+- [Addition & subtraction](https://www.khanacademy.org/math/arithmetic-home/addition-subtraction)  
+- [Multiplication & division](https://www.khanacademy.org/math/arithmetic-home/multiply-divide)  
 
 📝 **Practice:**  
-- [Mixed operations](https://www.khanacademy.org/math/arithmetic/arith-review-add-subtract/e/adding-subtracting-whole-numbers)  
-- [Multiplication and division exercises](https://www.khanacademy.org/math/arithmetic/arith-multiplication-division/e/multiplication_3)  
+- [Mixed operations](https://www.khanacademy.org/math/arithmetic)  
+- [Multiplication and division exercises](https://www.khanacademy.org/math/arithmetic/x18ca194a:intro-to-multiplication)  
 
 ---
 
@@ -30,18 +30,19 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 - [Converting between fractions, decimals & percents](https://www.khanacademy.org/math/arithmetic/decimals)  
 
 📝 **Practice:**  
-- [Fraction to decimal conversion](https://www.khanacademy.org/math/arithmetic/fractions/e/fraction-decimal-conversions)  
-- [Comparing fractions](https://www.khanacademy.org/math/arithmetic/fractions/e/comparing_fractions)  
+- [Decimal](https://khanacademy.org/math/arithmetic-home/arith-review-decimals)
+- [Fractions to Decimal Conversion](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-fractions-decimals/cc-7th-fracs-to-decimals/e/converting_fractions_to_decimals)  
+- [Comparing fractions](https://www.khanacademy.org/math/cc-fourth-grade-math/comparing-fractions-and-equivalent-fractions)  
 
 ---
 
 ### 4️⃣ Ratios & Proportions  
-- [What is a ratio?](https://www.khanacademy.org/math/pre-algebra/ratios-rates)  
-- [Solving proportion problems](https://www.khanacademy.org/math/pre-algebra/proportions)  
+- [What is a ratio?](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic/intro-to-ratios/v/ratios-intro)  
+- [Solving proportion problems](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-ratio-proportion/cc-7th-write-and-solve-proportions/v/find-an-unknown-in-a-proportion)  
 
 📝 **Practice:**  
-- [Ratio word problems](https://www.khanacademy.org/math/pre-algebra/ratios-rates/e/ratios_1)  
-- [Proportion exercises](https://www.khanacademy.org/math/pre-algebra/proportions/e/solving-proportions)  
+- [Ratio word problems](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic/cc-6th-equivalent-ratios/e/ratio_word_problems)  
+- [Proportion exercises](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-ratio-proportion/cc-7th-write-and-solve-proportions/e/constructing-proportions-to-solve-application-problems)  
 
 ---
 
@@ -53,8 +54,8 @@ Learn **variables, expressions, equations, and graphing**—essential for writin
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Variables & Expressions  
-- [What is a variable?](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:intro-to-algebra)  
-- [Simplifying expressions](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:expressions-with-variables)  
+- [What is a variable?](https://www.khanacademy.org/math/algebra-home/alg-intro-to-algebra)  
+- [Simplifying expressions](https://www.khanacademy.org/math/algebra-basics/alg-basics-algebraic-expressions)  
 
 📝 **Practice:**  
 - [Evaluating expressions](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:expressions-with-variables/e/evaluating_expressions_1)  
@@ -62,7 +63,7 @@ Learn **variables, expressions, equations, and graphing**—essential for writin
 ---
 
 ### 2️⃣ Order of Operations (PEMDAS)  
-- [Order of operations explained](https://www.khanacademy.org/math/arithmetic/arith-review-order-of-operations)  
+- [Order of operations explained](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-order-of-operations/v/introduction-to-order-of-operations)  
 
 📝 **Practice:**  
 - [PEMDAS exercises](https://www.khanacademy.org/math/arithmetic/arith-review-order-of-operations/e/order_of_operations)  
@@ -70,11 +71,11 @@ Learn **variables, expressions, equations, and graphing**—essential for writin
 ---
 
 ### 3️⃣ Solving Equations & Graphing  
-- [Solving for x in equations](https://www.khanacademy.org/math/algebra/one-variable-linear-equations)  
-- [Graphing equations](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:graphing-linear-equations)  
+- [Solving for x in equations](https://www.khanacademy.org/math/algebra-home/alg-basic-eq-ineq/alg-old-school-equations/v/algebra-linear-equations-1)  
+- [Graphing equations](https://www.khanacademy.org/math/in-in-grade-9-ncert/xfd53e0255cd302f8:linear-equations-in-two-variables/xfd53e0255cd302f8:graph-of-a-linear-equation-in-two-variables/v/plotting-x-y-relationships)  
 
 📝 **Practice:**  
-- [Graphing points](https://www.khanacademy.org/math/basic-geo/basic-geo-coord-plane/e/graphing-points)  
+- [Graphing points](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs)  
 
 ---
 
@@ -86,10 +87,10 @@ Develop deeper **problem-solving** abilities using algebra, functions, and logic
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Multi-Step Equations & Inequalities  
-- [Solving two-step equations](https://www.khanacademy.org/math/algebra/one-variable-linear-equations)  
+- [Solving two-step equations](https://www.khanacademy.org/math/in-in-class-8th-math-cbse/xa9e4cdc50bd97244:linear-equations-in-one-variable)  
 
 📝 **Practice:**  
-- [Equation solving exercises](https://www.khanacademy.org/math/algebra/one-variable-linear-equations/e/solving-two-step-equations)  
+- [Equation solving exercises](https://www.khanacademy.org/math/high-school-math-india/x0c294f77689b44d8:bridge-9th/x0c294f77689b44d8:linear-equations-in-one-variable/e/linear-equations-in-one-variable)  
 
 ---
 
@@ -97,7 +98,7 @@ Develop deeper **problem-solving** abilities using algebra, functions, and logic
 - [What is a function?](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions)  
 
 📝 **Practice:**  
-- [Graphing linear functions](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:graphing-linear-equations/e/graphing_linear_equations)  
+- [Graphing linear functions](https://www.khanacademy.org/math/algebra-home/alg-linear-eq-func)  
 
 ---
 
@@ -109,20 +110,19 @@ Recognize patterns, understand sequences, and apply math concepts to real-world 
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Patterns & Sequences  
-- [Introduction to sequences](https://www.khanacademy.org/math/algebra/sequences/introduction-to-sequences/v/what-is-a-sequence)  
+- [Introduction to sequences](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences)  
 
 📝 **Practice:**  
-- [Arithmetic sequence practice](https://www.khanacademy.org/math/algebra/sequences/arithmetic-sequences/e/arithmetic_sequences_1)  
+- [Arithmetic sequence practice](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences/x2f8bb11595b61c86:introduction-to-arithmetic-sequences/e/arithmetic_sequences_1)  
 
 ---
 
 ### 2️⃣ Boolean Logic & Conditional Statements  
-- [Boolean expressions](https://www.khanacademy.org/math/math-for-fun-and-glory/logic)  
-
-📝 **Practice:**  
-- [Boolean logic exercises](https://www.khanacademy.org/computing/computer-science/cryptography/cryptography-math/e/boolean-logic)  
+- [Boolean expressions](https://www.khanacademy.org/computing/ap-computer-science-principles/programming-101/x2d2f703b37b450a3:logical-equivalence/a/introducing-logical-equivalence)  
+- [Introduction to Programming](https://www.khanacademy.org/computing/ap-computer-science-principles/programming-101/boolean-logic)
 
 ---
 
 ## ✅ Additional Steps
 - **[Algorithms & Data Structures](https://www.khanacademy.org/computing/computer-science/algorithms)**   
+- **[Information Theory](https://www.khanacademy.org/computing/computer-science/informationtheory)**
