@@ -6,12 +6,12 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Place Value & Number Operations  
-- [Understanding place value](https://www.khanacademy.org/math/arithmetic/arith-decimals/arith-review-decimal-place-value/v/place-value-with-decimals)  
-- [Introduction to negative numbers](https://www.khanacademy.org/math/arithmetic/arith-negative-numbers/arith-review-negative-number-line/v/negative-numbers-introduction)  
+- [Understanding place value](https://www.khanacademy.org/math/cc-fifth-grade-math/imp-place-value-and-decimals/imp-decimal-place-value-intro/v/place-value-with-decimals)  
+- [Introduction to negative numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/neg-num-intro/v/negative-numbers-introduction)  
 
 📝 **Practice:**  
-- [Place value exercises](https://www.khanacademy.org/math/arithmetic/arith-decimals/e/decimal-place-value)  
-- [Negative number problems](https://www.khanacademy.org/math/arithmetic/arith-negative-numbers/e/negative_numbers)  
+- [Place value exercises](https://www.khanacademy.org/math/cc-fourth-grade-math/imp-place-value-and-rounding-2)  
+- [Negative number problems](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-negative-number-topic)  
 
 ---
 
