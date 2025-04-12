@@ -2,7 +2,6 @@
 
 ## 🎯 Goal  
 Develop fluency with **numbers, operations, fractions, decimals, and proportions**—essential for handling numerical data in programming.  
-https://www.khanacademy.org/math/arithmetic-home
 
 ## 🔹 Topics to Learn  
 
