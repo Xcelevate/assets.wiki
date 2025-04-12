@@ -7,7 +7,9 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 
 ### 1️⃣ Place Value & Number Operations  
 - [Understanding place value](https://www.khanacademy.org/math/cc-fifth-grade-math/imp-place-value-and-decimals/imp-decimal-place-value-intro/v/place-value-with-decimals)  
-- [Introduction to negative numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/neg-num-intro/v/negative-numbers-introduction)  
+  [Complete the entire unit - Uptill lesson 7 and final quiz]
+- [Introduction to negative numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/neg-num-intro/v/negative-numbers-introduction)
+  [Complete lesson 1 and 3]  
 
 📝 **Practice:**  
 - [Place value exercises](https://www.khanacademy.org/math/cc-fourth-grade-math/imp-place-value-and-rounding-2)  
