@@ -6,10 +6,8 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Place Value & Number Operations  
-- [Understanding place value](https://www.khanacademy.org/math/cc-fifth-grade-math/imp-place-value-and-decimals/imp-decimal-place-value-intro/v/place-value-with-decimals)  
-  [Complete the entire unit - Uptill lesson 7 and final quiz]
-- [Introduction to negative numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/neg-num-intro/v/negative-numbers-introduction)
-  [Complete lesson 1 and 3]  
+- [Understanding place value](https://www.khanacademy.org/math/cc-fifth-grade-math/imp-place-value-and-decimals/imp-decimal-place-value-intro/v/place-value-with-decimals) [Entire Unit]
+- [Introduction to negative numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/neg-num-intro/v/negative-numbers-introduction) [Complete lesson 1 and 3]  
 
 📝 **Practice:**  
 - [Place value exercises](https://www.khanacademy.org/math/cc-fourth-grade-math/imp-place-value-and-rounding-2)  
@@ -17,19 +15,25 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 
 ---
 
-### 2️⃣ Basic Arithmetic Operations  
-- [Addition & subtraction](https://www.khanacademy.org/math/arithmetic-home/addition-subtraction)  
-- [Multiplication & division](https://www.khanacademy.org/math/arithmetic-home/multiply-divide)  
+### 2️⃣ Basic Arithmetic Operations 
+- Unit [Addition and Subtraction](https://www.khanacademy.org/math/arithmetic-home/addition-subtraction)
+- Unit [Multiplication and Division](https://www.khanacademy.org/math/arithmetic-home/multiply-divide)
+- [Basic Addition and Subtraction](https://www.khanacademy.org/math/arithmetic-home/addition-subtraction/basic-add-subtract/v/basic-addition) [Lesson 1]
+- [Addition and Subtraction of Negative Numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/add-negatives-intro/v/adding-negative-numbers) [Lesson - 4,5,6 and Quiz - 2 & 3]
+- [Multiplication](https://www.khanacademy.org/math/arithmetic-home/multiply-divide) [Lesson 1,2,3 and Quiz - 1]
+- [Division](https://www.khanacademy.org/math/arithmetic-home/multiply-divide/division-intro/v/the-idea-of-division) [Lesson - 9,10,11,12 and Quiz -4,5,6]
+- [Multiplication and division of Negative Numbers](https://www.khanacademy.org/math/arithmetic-home/negative-numbers/add-negatives-intro/v/adding-negative-numbers) [Lesson 8 and Quiz - 4]
 
 📝 **Practice:**  
-- [Mixed operations](https://www.khanacademy.org/math/arithmetic)  
-- [Multiplication and division exercises](https://www.khanacademy.org/math/arithmetic/x18ca194a:intro-to-multiplication)  
+- [Mixed operations](https://www.khanacademy.org/math/arithmetic) 
+- [Addition and Subtraction](https://www.khanacademy.org/math/arithmetic-home/addition-subtraction/add-sub-greater-1000/test/addition-subtraction-unit-test?referrer=upsell) 
+- [Multiplication and division](https://www.khanacademy.org/math/arithmetic-home/multiply-divide/multistep-word-problems/test/multiply-divide-unit-test?referrer=upsell)  
 
 ---
 
 ### 3️⃣ Fractions, Decimals & Percentages  
-- [Understanding fractions](https://www.khanacademy.org/math/arithmetic/fractions)  
-- [Converting between fractions, decimals & percents](https://www.khanacademy.org/math/arithmetic/decimals)  
+- [Understanding fractions](https://www.khanacademy.org/math/arithmetic/fractions) [Entire Unit]
+- [Converting between fractions, decimals & percents](https://www.khanacademy.org/math/arithmetic/decimals) [Entire Unit]  
 
 📝 **Practice:**  
 - [Decimal](https://khanacademy.org/math/arithmetic-home/arith-review-decimals)
@@ -39,8 +43,8 @@ Develop fluency with **numbers, operations, fractions, decimals, and proportions
 ---
 
 ### 4️⃣ Ratios & Proportions  
-- [What is a ratio?](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic/intro-to-ratios/v/ratios-intro)  
-- [Solving proportion problems](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-ratio-proportion/cc-7th-write-and-solve-proportions/v/find-an-unknown-in-a-proportion)  
+- [What is a ratio?](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic/intro-to-ratios/v/ratios-intro) [Entire Unit] 
+- [Solving proportion problems](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-ratio-proportion/cc-7th-write-and-solve-proportions/v/find-an-unknown-in-a-proportion) [Entire Unit]
 
 📝 **Practice:**  
 - [Ratio word problems](https://www.khanacademy.org/math/cc-sixth-grade-math/cc-6th-ratios-prop-topic/cc-6th-equivalent-ratios/e/ratio_word_problems)  
