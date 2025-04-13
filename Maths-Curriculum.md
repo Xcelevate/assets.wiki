@@ -59,7 +59,7 @@ Learn **variables, expressions, equations, and graphing**—essential for writin
 
 ## 🔹 Topics to Learn  
 ### 1️⃣ Order of Operations (PEMDAS)  
-- [Order of operations explained](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-order-of-operations/v/introduction-to-order-of-operations)[Entire Unit]
+- [Order of operations explained](https://www.khanacademy.org/math/cc-seventh-grade-math/cc-7th-negative-numbers-multiply-and-divide/cc-7th-order-of-operations/v/introduction-to-order-of-operations) [Entire Unit]
 
 📝 **Practice:**  
 - [PEMDAS exercises](https://www.khanacademy.org/math/arithmetic/arith-review-order-of-operations/e/order_of_operations)  
@@ -67,9 +67,9 @@ Learn **variables, expressions, equations, and graphing**—essential for writin
 ---
 
 ### 2️⃣ Variables, Expressions and Graphs 
-- [Intro to Algebra](https://www.khanacademy.org/math/algebra-home/alg-intro-to-algebra/alg-overview-of-algebra/v/origins-of-algebra)[Entire Unit]
-- [Solving basic equations & inequalities](https://www.khanacademy.org/math/algebra-home/alg-basic-eq-ineq)[Entire Unit]
-- [Simplifying expressions](https://www.khanacademy.org/math/algebra-basics/alg-basics-algebraic-expressions)[Entire Unit] 
+- [Intro to Algebra](https://www.khanacademy.org/math/algebra-home/alg-intro-to-algebra/alg-overview-of-algebra/v/origins-of-algebra) [Entire Unit]
+- [Solving basic equations & inequalities](https://www.khanacademy.org/math/algebra-home/alg-basic-eq-ineq) [Entire Unit]
+- [Simplifying expressions](https://www.khanacademy.org/math/algebra-basics/alg-basics-algebraic-expressions) [Entire Unit] 
 
 📝 **Practice:**  
 - [Evaluating expressions](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:expressions-with-variables/e/evaluating_expressions_1)  
@@ -78,9 +78,10 @@ Learn **variables, expressions, equations, and graphing**—essential for writin
 
 
 ### 3️⃣ Solving Equations & Graphing  
-- [Linear equations, functions, & graphs](https://www.khanacademy.org/math/algebra-home/alg-linear-eq-func)[Entire Unit]
-- [Solving for x in equations](https://www.khanacademy.org/math/algebra-home/alg-basic-eq-ineq/alg-old-school-equations/v/algebra-linear-equations-1)[Entire Unit]  
-- [Graphing equations](https://www.khanacademy.org/math/in-in-grade-9-ncert/xfd53e0255cd302f8:linear-equations-in-two-variables/xfd53e0255cd302f8:graph-of-a-linear-equation-in-two-variables/v/plotting-x-y-relationships)[Entire Unit]  
+- [Linear equations, functions, & graphs](https://www.khanacademy.org/math/algebra-home/alg-linear-eq-func) [Entire Unit]
+- [Solving for x in equations](https://www.khanacademy.org/math/algebra-home/alg-basic-eq-ineq/alg-old-school-equations/v/algebra-linear-equations-1) 
+ [Entire Unit]  
+- [Graphing equations](https://www.khanacademy.org/math/in-in-grade-9-ncert/xfd53e0255cd302f8:linear-equations-in-two-variables/xfd53e0255cd302f8:graph-of-a-linear-equation-in-two-variables/v/plotting-x-y-relationships) [Entire Unit]  
 
 📝 **Practice:**  
 - [Graphing points](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs)  
@@ -95,9 +96,11 @@ Develop deeper **problem-solving** abilities using algebra, functions, and logic
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Multi-Step Equations & Inequalities  
-- [Linear equations in one variable](https://www.khanacademy.org/math/in-in-class-8th-math-cbse/xa9e4cdc50bd97244:linear-equations-in-one-variable)[Entire Unit]
-- [Algebraic expressions and identities](https://www.khanacademy.org/math/in-in-class-8th-math-cbse/xa9e4cdc50bd97244:algebraic-expressions-and-identities)[Entire Unit]  
-- [Linear equations in two variable](https://www.khanacademy.org/math/ncert-class-9/x2757d6348a04b24e:linear-equations-in-two-variables-ncert-new)[Entire Unit] 
+- [Linear equations in one variable](https://www.khanacademy.org/math/in-in-class-8th-math-cbse/xa9e4cdc50bd97244:linear-equations-in-one-variable) 
+ [Entire Unit]
+- [Algebraic expressions and identities](https://www.khanacademy.org/math/in-in-class-8th-math-cbse/xa9e4cdc50bd97244:algebraic-expressions-and-identities) [Entire Unit]  
+- [Linear equations in two variable](https://www.khanacademy.org/math/ncert-class-9/x2757d6348a04b24e:linear-equations-in-two-variables-ncert-new) 
+ [Entire Unit] 
 
 📝 **Practice:**  
 - [Equation solving exercises](https://www.khanacademy.org/math/high-school-math-india/x0c294f77689b44d8:bridge-9th/x0c294f77689b44d8:linear-equations-in-one-variable/e/linear-equations-in-one-variable)  
@@ -105,8 +108,8 @@ Develop deeper **problem-solving** abilities using algebra, functions, and logic
 ---
 
 ### 2️⃣ Understanding Functions & Graphing  
-- [What is a function?](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions)[Entire Unit]
-- [Sequences](https://www.khanacademy.org/math/algebra-home/alg-sequences)[Entire Unit]  
+- [What is a function?](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions) [Entire Unit]
+- [Sequences](https://www.khanacademy.org/math/algebra-home/alg-sequences) [Entire Unit]  
 
 📝 **Practice:**  
 - [Graphing linear functions](https://www.khanacademy.org/math/algebra-home/alg-linear-eq-func)  
@@ -121,7 +124,7 @@ Recognize patterns, understand sequences, and apply math concepts to real-world 
 ## 🔹 Topics to Learn  
 
 ### 1️⃣ Patterns & Sequences  
-- [Introduction to sequences](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences)[Entire Unit]  
+- [Introduction to sequences](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences) [Entire Unit]  
 
 📝 **Practice:**  
 - [Arithmetic sequence practice](https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:sequences/x2f8bb11595b61c86:introduction-to-arithmetic-sequences/e/arithmetic_sequences_1)  
@@ -129,8 +132,8 @@ Recognize patterns, understand sequences, and apply math concepts to real-world 
 ---
 
 ### 2️⃣ Boolean Logic & Conditional Statements  
-- [Boolean expressions](https://www.khanacademy.org/computing/ap-computer-science-principles/programming-101/x2d2f703b37b450a3:logical-equivalence/a/introducing-logical-equivalence)[Entire Unit]
-- [Introduction to Programming](https://www.khanacademy.org/computing/ap-computer-science-principles/programming-101/boolean-logic)[Entire Unit]
+- [Boolean expressions](https://www.khanacademy.org/computing/ap-computer-science-principles/programming-101/x2d2f703b37b450a3:logical-equivalence/a/introducing-logical-equivalence) [Entire Unit]
+- [Introduction to Programming](https://www.khanacademy.org/computing/ap-computer-science-principles/programming-101/boolean-logic) [Entire Unit]
 
 ---
 
