@@ -137,6 +137,12 @@ Recognize patterns, understand sequences, and apply math concepts to real-world 
 
 ---
 
+### 3️⃣ Logarithms 
+- [Logarithms](https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:logs) [Entire Unit]
+
+---
+
+
 ## ✅ Additional Steps
 - **[Algorithms & Data Structures](https://www.khanacademy.org/computing/computer-science/algorithms)**   
 - **[Information Theory](https://www.khanacademy.org/computing/computer-science/informationtheory)**
