@@ -18,10 +18,29 @@
 * What is a database?
 * What is DBMS?
 * What are types of DBs and examples?
+no SQL vs rdbms- schema read /write
+also concept of constraints
+what is RDBMS
+properties ,indexes,FK,
+major concepts of rdbms
+free online databases
 * What is SQL and why SQL?
+
+constrains indexes, basic commandsat are types of DBs and examples?
+no SQL vs rdbms- schema read /write
+what is RDBMS
+properties ,indexes,FK,
+major concepts of rdbms
+free online databases
+* What is SQL and why SQL?
+
+constrains indexes, basic commands
+
+What 
 * What is MySQL?
 * What does SQL helps us with?
 * Installation of SQL
+
 
 #### **Resources:**
 1. **Interactive Tutorials:**
