@@ -1,147 +1,103 @@
-1. Introduction to Databases
 
-What is a database?
+# **15-Day SQL Course Outline**
 
-Why do we need databases vs files?
+## 1. Introduction to Databases
 
-Real-world examples of databases.
+* **What is a database?**
+* Why do we need databases vs files?
+* Real-world examples of databases
+* **Types of databases:**
 
-Types of databases (Relational, NoSQL, Object-oriented, Hierarchical).
+  * Relational (RDBMS)
+  * NoSQL
+  * Object-oriented
+  * Hierarchical
+* Where SQL fits in
 
-Where SQL fits in.
+## 2. DBMS vs RDBMS
 
-2. DBMS vs RDBMS
+* **DBMS:** General database management software
+* **RDBMS:** Special type of DBMS with tables and relationships
+* **Properties of RDBMS:**
 
-What is DBMS?
+  * ACID properties (Atomicity, Consistency, Isolation, Durability)
+  * Data stored in rows and columns
+  * Relationships between tables
 
-What is RDBMS?
+## 3. Database Keys & Constraints
 
-Core properties of RDBMS:
+* **Keys:** Primary Key, Foreign Key, Composite Key
+* **Constraints:** NOT NULL, UNIQUE, DEFAULT, CHECK, FOREIGN KEY
+* Importance of constraints in data integrity
 
-ACID properties (Atomicity, Consistency, Isolation, Durability)
+## 4. Normalization
 
-Data stored in tables (rows and columns)
+* **What is normalization and why it’s needed**
+* Normal Forms: 1NF, 2NF, 3NF (with examples)
+* **Denormalization:** When to relax normalization rules
 
-Relationships between tables
+## 5. NoSQL vs RDBMS
 
-3. Database Keys & Constraints
+* **Schema:**
 
-Primary Key, Foreign Key, Composite Key
+  * RDBMS → schema at write-time
+  * NoSQL → schema at read-time
+* **Use cases:**
 
-Constraints: NOT NULL, UNIQUE, DEFAULT, CHECK, FOREIGN KEY
+  * RDBMS for structured, transactional data
+  * NoSQL for unstructured, fast-changing data
+* Examples of NoSQL databases: MongoDB, Redis
 
-Why constraints ensure data integrity
+## 6. Introduction to SQL
 
-4. Normalization
+* **What is SQL and why SQL?**
+* SQL syntax basics (case sensitivity, semicolons)
+* **SQL command categories:**
 
-What is normalization and why it’s needed
+  * DDL → CREATE, ALTER, DROP
+  * DML → INSERT, UPDATE, DELETE
+  * DQL → SELECT
+  * DCL → GRANT, REVOKE
+  * TCL → COMMIT, ROLLBACK, SAVEPOINT
 
-1NF, 2NF, 3NF with simple examples
+## 7. Creating and Managing Tables
 
-Denormalization (when it’s okay to break rules)
+* CREATE TABLE with constraints
+* ALTER TABLE to add/modify columns or constraints
+* DROP and TRUNCATE differences
 
-5. NoSQL vs RDBMS
+## 8. Basic Data Operations
 
-Schema write-time vs read-time
+* INSERT (single vs multiple rows)
+* UPDATE with WHERE
+* DELETE vs TRUNCATE
+* SELECT basics (columns, WHERE clause, simple filters)
 
-When to use RDBMS vs NoSQL (use cases)
+## 9. Indexes
 
-Examples of NoSQL databases (MongoDB, Redis)
+* **What are indexes and why needed**
+* Types: clustered vs non-clustered (simple overview)
+* Tradeoff: speed vs storage
 
-6. Introduction to SQL
+## 10. Relationships Between Tables
 
-What is SQL and why SQL?
+* One-to-one, One-to-many, Many-to-many
+* Implementing with FOREIGN KEYS and JOINs
+* Referential integrity and cascading actions (ON DELETE/UPDATE)
 
-SQL syntax basics (case sensitivity, semicolons)
+## 11. SQL Joins
 
-SQL command categories:
+* INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN
+* Self join and cross join
+* Practical examples
 
-DDL (CREATE, ALTER, DROP)
+## 12. Aggregations and Grouping
 
-DML (INSERT, UPDATE, DELETE)
+* COUNT, SUM, AVG, MIN, MAX
+* GROUP BY and HAVING
+* Aggregates with joins
 
-DQL (SELECT)
 
-DCL (GRANT, REVOKE)
+---
 
-TCL (COMMIT, ROLLBACK, SAVEPOINT)
-
-7. Creating and Managing Tables
-
-CREATE TABLE with constraints
-
-ALTER TABLE to add/modify columns or constraints
-
-DROP and TRUNCATE differences
-
-8. Basic Data Operations
-
-INSERT single vs multiple rows
-
-UPDATE with WHERE
-
-DELETE vs TRUNCATE
-
-SELECT basics (columns, WHERE clause, simple filters)
-
-9. Indexes
-
-What are indexes and why they are needed
-
-Types: clustered vs non-clustered (simple explanation)
-
-How indexes improve performance but use extra space
-
-10. Relationships Between Tables
-
-One-to-one, One-to-many, Many-to-many
-
-Implementing with FOREIGN KEYS and JOINs
-
-Referential integrity and cascading actions (ON DELETE/UPDATE)
-
-11. SQL Joins
-
-INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN
-
-Self join and cross join (basic examples)
-
-Practical cases of using joins
-
-12. Aggregations and Grouping
-
-COUNT, SUM, AVG, MIN, MAX
-
-GROUP BY and HAVING
-
-Using aggregates with joins
-
-13. Subqueries and Nested Queries
-
-Single-row subqueries (using =, <, >)
-
-Multi-row subqueries (IN, ANY, ALL)
-
-Correlated subqueries (intro only)
-
-14. Free Online Databases for Practice
-
-MySQL (XAMPP, db-fiddle.com, sqlfiddle.com)
-
-PostgreSQL (extendsclass.com)
-
-SQLite (sqliteonline.com)
-
-Cloud free tiers: AWS RDS, Google Cloud SQL, Azure SQL Database
-
-15. MySQL Specifics
-
-What is MySQL?
-
-How it implements SQL standards
-
-Tools to interact with MySQL (Workbench, CLI)
-
-Real-world usage and examples
-
-Would you also like me to map this into a day-by-day teaching schedule with hands-on exercises (e.g., “Day 5: Practice constraints using CREATE TABLE and INSERT with errors”)? Or just keep this as a well-ordered to
+Want me to **turn this into a ready-to-paste day-wise syllabus table** (Day 1 → Topics, Day 2 → Topics, etc.) formatted in Markdown as well? Or keep it as a topic list with headings only?
