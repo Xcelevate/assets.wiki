@@ -7,11 +7,9 @@
 * Why do we need databases vs files?
 * Real-world examples of databases
 * **Types of databases:**
-
-  * Relational (RDBMS)
+  * SQL
   * NoSQL
-  * Object-oriented
-  * Hierarchical
+ 
 * Where SQL fits in
 
 ## 2. DBMS vs RDBMS
