@@ -20,6 +20,8 @@
 * What are types of DBs and examples?
 * What is SQL and why SQL?
 * What is MySQL?
+* What does SQL helps us with?
+* Installation of SQL
 
 #### **Resources:**
 1. **Interactive Tutorials:**
