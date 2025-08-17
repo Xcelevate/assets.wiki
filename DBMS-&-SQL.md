@@ -98,6 +98,3 @@
 * Aggregates with joins
 
 
----
-
-Want me to **turn this into a ready-to-paste day-wise syllabus table** (Day 1 → Topics, Day 2 → Topics, etc.) formatted in Markdown as well? Or keep it as a topic list with headings only?
