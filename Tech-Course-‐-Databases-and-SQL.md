@@ -14,12 +14,12 @@
 - Understand the fundamentals of databases and their types.
 - Learn about relational databases and their key components.
 
-# Topics:
-## What is a database?
-## What is DBMS?
-## What are types of DBs and examples?
-## What is SQL and why SQL?
-## What is MySQL?
+###**Topics:**
+###What is a database?
+###What is DBMS?
+###What are types of DBs and examples?
+###What is SQL and why SQL?
+###What is MySQL?
 
 #### **Resources:**
 1. **Interactive Tutorials:**
