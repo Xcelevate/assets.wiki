@@ -95,4 +95,12 @@
 * GROUP BY and HAVING
 * Aggregates with joins
 
+Online SQL Practice platform- https://www.w3schools.com/sql/sql_editor.asp
+Resources-
+https://www.w3schools.com/mysql/mysql_intro.asp
+https://www.geeksforgeeks.org/sql/30-days-of-sql-from-basic-to-advanced-level/
+
+
+
+
 
