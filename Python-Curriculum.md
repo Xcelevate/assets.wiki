@@ -1,4 +1,3 @@
-# Day 1: Introduction & Basics
 
 ## 1. What is Python?
 
