@@ -22,7 +22,7 @@
 ### Practical Resource Guides:
 * Sign in to [Power Apps](https://make.powerapps.com)
 * [Explore sample apps and templates](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started?utm_source=copilot.com)
-* Solutions overview– https://learn.microsoft.com/en-us/power-platform/alm/solutions-overview
+* [Solutions overview](https://learn.microsoft.com/en-us/power-platform/alm/solutions-overview)
 
 ### Start with First Canvas Power App (Hands‑on):
 1. [Create a Canvas App from blank in your default environment](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started)
