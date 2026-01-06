@@ -5,11 +5,11 @@
 
 ### Components of Power Platform
 * [Power BI](url) 
-* Power Apps – https://learn.microsoft.com/en-us/power-apps/
-* Power Automate – https://learn.microsoft.com/en-us/power-automate/
-* Power Pages – https://learn.microsoft.com/en-us/power-pages/
-* Copilot Studio – https://learn.microsoft.com/en-us/microsoft-copilot-studio/
-* Dataverse – https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro
+* [Power Apps](url)
+* [Power Automate](url)
+* [Power Pages](url)
+* [Copilot Studio](url)
+* [Dataverse](url)
 
 ### Environments in Power Platform
 * Default vs. sandbox vs. production environments
