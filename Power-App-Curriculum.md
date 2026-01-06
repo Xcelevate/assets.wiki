@@ -44,3 +44,48 @@
 * [Connect to Data Sources](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections)
 
 ## Assignment
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# ## Canvas Apps Basics – Day 2
+## Topics 
+### Canvas App Designer Overview
+* Explore the workspace: tree view, properties pane, formula bar
+* Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/
+
+## Screens in Power Apps
+* Add, rename, delete screens
+* Navigation between screens (Navigate function)
+* Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-screen
+
+## Controls in Power Apps
+* Labels, Text Inputs, Buttons, Galleries, Forms
+* Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls
+
+## Properties of Controls
+* Text, Color, Visible, OnSelect, Items
+* Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-properties
+
+## Data Sources and Connectors
+* Connect to Excel, SharePoint, Dataverse
+* Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections
+
+## Introduction to Formulas (Power Fx)
+* Basics: referencing controls, simple calculations, conditional logic
+* Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/formula-reference
+
+## Practical Resource Guides:
+* Canvas App Basics – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/
+* Connect to Data Sources – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections
+* Add and Configure Controls – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls
+
+## Hands‑on Exercises (throughout the day):
+1. Exercise 1: Create a Canvas App with two screens (Home + Details). Add navigation buttons.
+
+2. Exercise 2: Insert a Gallery control bound to sample data (e.g., a table of products).
+
+3. Exercise 3: Add a Form control to edit records from the Gallery.
+
+4. Exercise 4: Use formulas to change label text dynamically (e.g., “You selected [Item]”).
+
+5. Exercise 5: Connect to an Excel file in OneDrive and display rows in a Gallery.
