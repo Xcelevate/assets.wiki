@@ -13,7 +13,7 @@
 
 ### Environments in Power Platform
 * [Default vs. sandbox vs. production environments](https://learn.microsoft.com/en-us/power-platform/admin/environments-overview?utm_source=copilot.com)
-* Solutions in Power Platform](https://learn.microsoft.com/en-us/power-platform/alm/solutions-overview)
+* [Solutions in Power Platform](https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm)
 
 ### App Types in Power Apps
 * [Canvas Apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/)
