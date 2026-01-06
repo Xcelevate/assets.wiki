@@ -1,10 +1,10 @@
 # Power Platform Overview – Day 1
 ## Topics
 ### Introduction to Microsoft Power Platform
-*  [text](url)
+*  [Power Platform Overview](url)
 
 ### Components of Power Platform
-* Power BI – https://learn.microsoft.com/en-us/power-bi/
+* [Power BI](url) 
 * Power Apps – https://learn.microsoft.com/en-us/power-apps/
 * Power Automate – https://learn.microsoft.com/en-us/power-automate/
 * Power Pages – https://learn.microsoft.com/en-us/power-pages/
