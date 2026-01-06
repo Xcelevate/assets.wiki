@@ -28,3 +28,19 @@
 1. [Create a Canvas App from blank in your default environment](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started)
 2. Add one screen with a Label that says **“Welcome to Power Apps!”**
 3. Insert a Button that, when clicked, navigates to a second screen [Navigate Function](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/functions/function-navigate)
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Canvas Apps Basics – Day 2
+* [Canvas App Designer Overview](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/)
+* [Screens in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-screen)
+* [Controls in Power Apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls)
+* [Properties of Controls](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-properties)
+* [Data Sources and Connectors](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections)
+* [Introduction to Formulas](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/formula-reference)
+
+## Practical Resource Guides:
+* [Canvas App Basics](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/)
+* [Connect to Data Sources](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections)
+
+## Assignment
