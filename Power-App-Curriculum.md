@@ -1,19 +1,35 @@
 # Power Platform Overview – Day 1
-## Topic
-* Introduction to Power Platform
-* Components of Power Platform (Power BI, Power Apps, Power Automate, Power Virtual Agents, Power Pages, Dataverse)
-* Role of Power Apps in low-code/no-code development
-* Types of Apps in Power Apps (Canvas Apps, Model-driven Apps, Portals)
+## Topics
+### Introduction to Microsoft Power Platform
+*  What the Power Platform is and why it matters
+* Reference: https://learn.microsoft.com/en-us/power-platform/
 
-## Practical Resource Guides:
-* Sign in to Power Apps – https://make.powerapps.com/
-* Explore sample apps and templates – https://learn.microsoft.com/en-us/power-apps/maker/
-* Create your first app (step‑by‑step) – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started
+### Components of Power Platform
+* Power BI – https://learn.microsoft.com/en-us/power-bi/
+* Power Apps – https://learn.microsoft.com/en-us/power-apps/
+* Power Automate – https://learn.microsoft.com/en-us/power-automate/
+* Power Pages – https://learn.microsoft.com/en-us/power-pages/
+* Copilot Studio – https://learn.microsoft.com/en-us/microsoft-copilot-studio/
+* Dataverse – https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro
 
-## First Small Power App (Hands‑on):
--> Create a Canvas App from blank.
--> Add one screen.
--> Insert a Text Input box where the user can type a favorite color.
--> Insert a Button labeled “Show Color.”
--> Insert a Label that changes to display: “Your favorite color is [Color]!” when the button is clicked.
+### Environments in Power Platform
+* Default vs. sandbox vs. production environments
+* Reference: https://learn.microsoft.com/en-us/power-platform/admin/environments-overview
+* Solutions in Power Platform
+* Solutions are containers for apps, flows, and components
+* Reference: https://learn.microsoft.com/en-us/power-platform/alm/solutions-overview
 
+### App Types in Power Apps
+* Canvas Apps – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/
+* Model‑driven Apps – https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/
+* Portals (Power Pages) – https://learn.microsoft.com/en-us/power-pages/
+
+### Practical Resource Guides:
+Sign in to Power Apps – https://make.powerapps.com/
+Explore sample apps and templates – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started
+Solutions overview – https://learn.microsoft.com/en-us/power-platform/alm/solutions-overview
+
+### First Small Power App (Hands‑on):
+Create a Canvas App from blank in your default environment – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started
+Add one screen with a Label that says “Welcome to Power Apps!”
+Insert a Button that, when clicked, navigates to a second screen – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/functions/function-navigate
