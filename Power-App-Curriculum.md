@@ -1,8 +1,7 @@
 # Power Platform Overview – Day 1
 ## Topics
 ### Introduction to Microsoft Power Platform
-*  What the Power Platform is and why it matters
-* Reference: https://learn.microsoft.com/en-us/power-platform/
+*  [text](url)
 
 ### Components of Power Platform
 * Power BI – https://learn.microsoft.com/en-us/power-bi/
