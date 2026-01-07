@@ -119,7 +119,7 @@
 3. Define a business rule (require Email if Phone is blank).
 4. Package the table into a solution.
 
-# Day 4 – Model‑Driven Apps & ALM
+# Day 5 – Model‑Driven Apps & ALM
 ## Topics
 * [Model‑Driven Apps overview](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview)
 * [Forms (customize layouts)](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-design-forms)
