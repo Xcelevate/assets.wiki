@@ -79,7 +79,7 @@
 * Connect to Data Sources – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections
 * Add and Configure Controls – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls
 
-## Hands‑on Exercises (throughout the day):
+## Hands‑on Exercises:
 1. Exercise 1: Create a Canvas App with two screens (Home + Details). Add navigation buttons.
 
 2. Exercise 2: Insert a Gallery control bound to sample data (e.g., a table of products).
