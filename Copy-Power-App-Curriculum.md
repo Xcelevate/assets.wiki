@@ -105,7 +105,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Dataverse Fundamentals - Day 4
+# Dataverse Fundamentals 
 ## Topics
 * [Introduction to Dataverse](https://learn.microsoft.com/en-us/power-apps/user/relevance-search-benefits)
 * [Tables and Columns(standard vs. custom)](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-edit-entities-portal?tabs=excel)
@@ -119,7 +119,7 @@
 3. Define a business rule (require Email if Phone is blank).
 4. Package the table into a solution.
 
-# Model‑Driven Apps & ALM - Day 5
+# Model‑Driven Apps & ALM - Day 4
 ## Topics
 * [Model‑Driven Apps overview](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview)
 * [Forms (customize layouts)](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-design-forms)
@@ -137,3 +137,14 @@
 4. Create a business process flow for onboarding.
 5. Configure security roles and field‑level security.
 6. Package/export/import solution into sandbox.
+
+# Final Project & Catch‑Up - Day 5
+## Final Project Assignment
+1. Build a complete Sales CRM or Helpdesk System with:
+2. Dataverse Tables (Customers, Orders, Tickets)
+3. Relationships (learn.microsoft.com in Bing) and lookup fields
+4. Business Rules (learn.microsoft.com in Bing) and calculated fields
+5. Forms (learn.microsoft.com in Bing), views, dashboards
+6. Security Roles (learn.microsoft.com in Bing) and field‑level security
+7. Business Process Flows (learn.microsoft.com in Bing) for onboarding/ticket resolution
+8. ALM Deployment (learn.microsoft.com in Bing) – package into a solution, export, and deploy
