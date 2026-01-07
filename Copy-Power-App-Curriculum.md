@@ -70,35 +70,27 @@
 # Day 3 – Advanced Canvas Apps + Dataverse Fundamentals
 ## Topics
 ### Advanced Canvas Apps
-**1. [Variables in Power Apps (Global vs. Context)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-variables)**
+* [Variables in Power Apps (Global vs. Context)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-variables)
+* 2. [Collections: storing and manipulating local data](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-update-collection)
 
-**2. [Collections: storing and manipulating local data](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-update-collection)**
+*3. [Advanced Power Fx Formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference-canvas-apps?utm_source=copilot.com)
 
-**3. [Advanced Power Fx Formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference-canvas-apps?utm_source=copilot.com)** If, Switch, LookUp, Filter, Sort 
+*4. Conditional Formatting and Dynamic Properties
 
+*5. [Reusable Components](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-component)
 
-**4. Conditional Formatting and Dynamic Properties**
+**6. [Patch Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-patch)
 
-**5. [Reusable Components](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-component)**
-* Headers, footers, navigation bars
+**7. [Remove & RemoveIf Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-remove-removeif)
 
-**6. [Patch Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-patch)**
+**8. [UpdateContext Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-updatecontext)
 
-**7. [Remove & RemoveIf Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-remove-removeif)**
-* Delete records from a data source
+**9. [Error Handling Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-iferror)
 
-**8. [UpdateContext Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-updatecontext)**
-* Create and update context variables 
-
-**9. [Error Handling Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-iferror)**
-* IfError, IsBlank, IsEmpty
-
-**10. [Integration with Power Automate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/using-logic-flows)**
-* Trigger flows from Canvas Apps
+**10. [Integration with Power Automate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/using-logic-flows)
 
 **Hands‑on Exercises**
-1. Build a shopping cart app using collections.
-
+1. build a shopping cart app using collections.
 2. Create reusable header/footer components.
 
 3. Apply conditional formatting to highlight overdue tasks.
