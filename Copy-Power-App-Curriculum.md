@@ -132,13 +132,8 @@
 
 **Hands‑on Exercises**
 1. Build a Model‑Driven App connected to Customer table.
-
 2. Customize forms and views.
-
 3. Add dashboards with charts.
-
 4. Create a business process flow for onboarding.
-
 5. Configure security roles and field‑level security.
-
 6. Package/export/import solution into sandbox.
