@@ -96,3 +96,19 @@
 **10. [Integration with Power Automate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/using-logic-flows)**
 * Trigger flows from Canvas Apps
 
+**Hands‑on Exercises**
+1. Build a shopping cart app using collections.
+
+2. Create reusable header/footer components.
+
+3. Apply conditional formatting to highlight overdue tasks.
+
+4. Use Patch to update customer records.
+
+5. Use RemoveIf to delete inactive customers.
+
+6. Create navigation between multiple screens with Navigate.
+
+7. Add error handling with IfError.
+
+8. Trigger a Power Automate flow from a button click.
