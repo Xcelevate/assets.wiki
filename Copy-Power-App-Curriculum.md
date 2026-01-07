@@ -71,14 +71,25 @@
 # Day 3 – Advanced Canvas Apps + Dataverse Fundamentals
 ## Topics
 **1. Advanced Canvas Apps**
+
 **2. Variables in Power Apps (Global vs. Context)**
+
 **3. Collections: storing and manipulating local data**
+
 **4. Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)**
+
 **5. Conditional formatting and dynamic properties**
+
 **6. Reusable components (headers, footers, navigation bars)**
+
 **7. Dataverse Fundamentals**
+
 **8. Introduction to Dataverse**
+
 **9 Tables and Columns in Dataverse**
+
 **10. Relationships in Dataverse**
+
 **11. Business Rules in Dataverse**
+
 **12. Solutions in Dataverse**
