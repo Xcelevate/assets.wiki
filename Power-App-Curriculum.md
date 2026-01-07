@@ -69,3 +69,25 @@ Exercise 2: Insert a Gallery control bound to sample data (e.g., a table of prod
 Exercise 3: Add a Form control to edit records from the Gallery.
 Exercise 4: Use formulas to change label text dynamically (e.g., “You selected [Item]”).
 Exercise 5: Connect to an Excel file in OneDrive and display rows in a Gallery.
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Day 3 – Advanced Canvas Apps
+## Topics
+### Variables in Power Apps (Global vs. Context)
+Reference: Understand variables (learn.microsoft.com in Bing)
+### Collections: storing and manipulating local data
+Reference: Create and use collections (learn.microsoft.com in Bing)
+### Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)
+Reference: Formula reference
+### Conditional formatting and dynamic properties
+Reference: Control properties
+### Reusable components (headers, footers, navigation bars)
+Reference: Create components (learn.microsoft.com in Bing)
+
+Hands‑on Exercises
+1. Build a shopping cart app using collections.
+1. Create a reusable header/footer component.
+1. Apply conditional formatting to highlight overdue tasks.
+1. Optimize an app by preloading data into collections.
+
+
