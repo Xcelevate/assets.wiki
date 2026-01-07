@@ -102,3 +102,44 @@
 6. Create navigation between multiple screens with Navigate.
 7. Add error handling with IfError.
 8. Trigger a Power Automate flow from a button click.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Day 4 – Dataverse Fundamentals
+## Topics
+Introduction to Dataverse (learn.microsoft.com in Bing)
+Tables and Columns (learn.microsoft.com in Bing) (standard vs. custom)
+Relationships (learn.microsoft.com in Bing) (1:N, N:1, N:N)
+Business Rules (learn.microsoft.com in Bing) (validation, automation)
+Solutions in Dataverse (learn.microsoft.com in Bing)
+
+**Hands‑on Exercises**
+1. Create a custom table (Customer).
+2. Add columns (Name, Email, Phone).
+3. Define a business rule (require Email if Phone is blank).
+4. Package the table into a solution.
+
+# Day 4 – Model‑Driven Apps & ALM
+## Topics
+* Model‑Driven Apps overview (learn.microsoft.com in Bing)
+* Forms (learn.microsoft.com in Bing) (customize layouts)
+*Views (learn.microsoft.com in Bing) (filter and display records)
+*Charts and Dashboards (learn.microsoft.com in Bing) (visualize data)
+*Business Process Flows (learn.microsoft.com in Bing) (guide users step‑by‑step)
+*Security roles (learn.microsoft.com in Bing) and Field‑level security (learn.microsoft.com in Bing)
+*Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
+*Exporting/importing solutions (learn.microsoft.com in Bing)
+*Governance and environment strategy (learn.microsoft.com in Bing)
+
+**Hands‑on Exercises**
+1. Build a Model‑Driven App connected to Customer table.
+
+2. Customize forms and views.
+
+3. Add dashboards with charts.
+
+4. Create a business process flow for onboarding.
+
+5. Configure security roles and field‑level security.
+
+6. Package/export/import solution into sandbox.
