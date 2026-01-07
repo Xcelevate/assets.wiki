@@ -107,11 +107,11 @@
 
 # Day 4 – Dataverse Fundamentals
 ## Topics
-* Introduction to Dataverse (learn.microsoft.com in Bing)
-* Tables and Columns (learn.microsoft.com in Bing) (standard vs. custom)
-* Relationships (learn.microsoft.com in Bing) (1:N, N:1, N:N)
-* Business Rules (learn.microsoft.com in Bing) (validation, automation)
-* Solutions in Dataverse (learn.microsoft.com in Bing)
+* [Introduction to Dataverse](https://learn.microsoft.com/en-us/power-apps/user/relevance-search-benefits)
+* [Tables and Columns(standard vs. custom)](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-edit-entities-portal?tabs=excel)
+* [Relationships (1:N, N:1, N:N)](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-edit-entity-relationships)
+* [Business Rules (validation, automation)](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-business-rules-recommendations-apply-logic-form)
+* [Solutions in Dataverse](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/solutions-overview)
 
 **Hands‑on Exercises**
 1. Create a custom table (Customer).
@@ -121,15 +121,14 @@
 
 # Day 4 – Model‑Driven Apps & ALM
 ## Topics
-* Model‑Driven Apps overview (learn.microsoft.com in Bing)
-* Forms (learn.microsoft.com in Bing) (customize layouts)
-* Views (learn.microsoft.com in Bing) (filter and display records)
-* Charts and Dashboards (learn.microsoft.com in Bing) (visualize data)
-* Business Process Flows (learn.microsoft.com in Bing) (guide users step‑by‑step)
-* Security roles (learn.microsoft.com in Bing) and Field‑level security (learn.microsoft.com in Bing)
-* Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
-* Exporting/importing solutions (learn.microsoft.com in Bing)
-* Governance and environment strategy (learn.microsoft.com in Bing)
+* [Model‑Driven Apps overview](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview)
+* [Forms (customize layouts)](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-design-forms)
+* [Views (filter and display records)](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-edit-views)
+* [Charts and Dashboards (visualize data)](https://learn.microsoft.com/en-us/power-apps/user/track-your-progress-with-dashboard-and-charts)
+* [Business Process Flows (guide users step‑by‑step)](https://learn.microsoft.com/en-us/power-apps/user/work-with-business-processes)
+* [Security roles and Field‑level security](https://learn.microsoft.com/en-us/power-platform/admin/wp-security-cds?context=%2Fpower-apps%2Fmaker%2Fcontext)
+* [Application Lifecycle Management (ALM)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/component-library-alm)
+* [Exporting/importing solutions](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/import-export-data)
 
 **Hands‑on Exercises**
 1. Build a Model‑Driven App connected to Customer table.
