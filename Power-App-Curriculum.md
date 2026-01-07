@@ -1,9 +1,9 @@
 # Power Platform Overview – Day 1
 ## Topics
-### Introduction to Microsoft Power Platform
+**1. Introduction to Microsoft Power Platform**
 *  [Power Platform Overview](https://learn.microsoft.com/en-us/power-platform/?utm_source=copilot.com)
 
-### Components of Power Platform
+**2. Components of Power Platform**
 * [Power BI](https://learn.microsoft.com/en-us/power-bi/?utm_source=copilot.com) 
 * [Power Apps](https://learn.microsoft.com/en-us/power-apps/?utm_source=copilot.com)
 * [Power Automate](https://learn.microsoft.com/en-us/power-automate/?utm_source=copilot.com)
@@ -11,59 +11,59 @@
 * [Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/?utm_source=copilot.com)
 * [Dataverse](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/data-platform-intro?utm_source=copilot.com)
 
-### Environments in Power Platform
+**3. Environments in Power Platform**
 * [Default vs. sandbox vs. production environments](https://learn.microsoft.com/en-us/power-platform/admin/environments-overview?utm_source=copilot.com)
 * [Solutions in Power Platform](https://learn.microsoft.com/en-us/power-platform/alm/solution-concepts-alm)
 
-### App Types in Power Apps
+**4. App Types in Power Apps**
 * [Canvas Apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/)
 * [Model‑driven Apps](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/) 
 
-### Practical Resource Guides:
+**Practical Resource Guides:**
 * Sign in to [Power Apps](https://make.powerapps.com)
 * [Explore sample apps and templates](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started?utm_source=copilot.com)
 * [Solutions overview](https://learn.microsoft.com/en-us/power-platform/alm/solutions-overview)
 
-### Start with First Canvas Power App (Hands‑on):
+**Start with First Canvas Power App (Hands‑on):**
 1. [Create a Canvas App from blank in your default environment](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started)
 2. Add one screen with a Label that says **“Welcome to Power Apps!”**
 3. Insert a Button that, when clicked, navigates to a second screen [Navigate Function](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/functions/function-navigate)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-## Canvas Apps Basics – Day 2
-### Topics 
-### Canvas App Designer Overview
+# Canvas Apps Basics – Day 2
+## Topics 
+**1. Canvas App Designer Overview**
 * Explore the workspace: tree view, properties pane, formula bar
 * Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/
 
-### Screens in Power Apps
+**2. Screens in Power Apps**
 * Add, rename, delete screens
 * Navigation between screens (Navigate function)
 * Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-screen
 
-### Controls in Power Apps
+**3. Controls in Power Apps**
 * Labels, Text Inputs, Buttons, Galleries, Forms
 * Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls
 
-### Properties of Controls
+**4. Properties of Controls**
 * Text, Color, Visible, OnSelect, Items
 * Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-properties
 
-### ## Data Sources and Connectors
+**5. Data Sources and Connectors**
 * Connect to Excel, SharePoint, Dataverse
 * Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections
 
-### Introduction to Formulas (Power Fx)
+**6. Introduction to Formulas (Power Fx)**
 * Basics: referencing controls, simple calculations, conditional logic
 * Reference: https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/formula-reference
 
-### Practical Resource Guides:
+**Practical Resource Guides:**
 * Canvas App Basics – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/
 * Connect to Data Sources – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/connections
 * Add and Configure Controls – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls
 
-### Hands‑on Exercises:
+**Hands‑on Exercises:**
 Exercise 1: Create a Canvas App with two screens (Home + Details). Add navigation buttons.
 Exercise 2: Insert a Gallery control bound to sample data (e.g., a table of products).
 Exercise 3: Add a Form control to edit records from the Gallery.
@@ -73,18 +73,18 @@ Exercise 5: Connect to an Excel file in OneDrive and display rows in a Gallery.
 
 # Day 3 – Advanced Canvas Apps
 ## Topics
-### Variables in Power Apps (Global vs. Context)
+**1. Variables in Power Apps (Global vs. Context)**
 Reference: Understand variables (learn.microsoft.com in Bing)
-### Collections: storing and manipulating local data
+**2. Collections: storing and manipulating local data**
 Reference: Create and use collections (learn.microsoft.com in Bing)
-### Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)
+**3. Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)**
 Reference: Formula reference
-### Conditional formatting and dynamic properties
+**4. Conditional formatting and dynamic properties**
 Reference: Control properties
-### Reusable components (headers, footers, navigation bars)
+**5. Reusable components (headers, footers, navigation bars)**
 Reference: Create components (learn.microsoft.com in Bing)
 
-Hands‑on Exercises
+**Hands‑on Exercises**
 1. Build a shopping cart app using collections.
 1. Create a reusable header/footer component.
 1. Apply conditional formatting to highlight overdue tasks.
