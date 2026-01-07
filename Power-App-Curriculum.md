@@ -74,20 +74,20 @@
 # Day 3 – Advanced Canvas Apps
 ## Topics
 **1. Variables in Power Apps (Global vs. Context)**
-Reference: Understand variables (learn.microsoft.com in Bing)
+* Reference: Understand variables (learn.microsoft.com in Bing)
 **2. Collections: storing and manipulating local data**
-Reference: Create and use collections (learn.microsoft.com in Bing)
+* Reference: Create and use collections (learn.microsoft.com in Bing)
 **3. Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)**
-Reference: Formula reference
+* Reference: Formula reference
 **4. Conditional formatting and dynamic properties**
-Reference: Control properties
+* Reference: Control properties
 **5. Reusable components (headers, footers, navigation bars)**
-Reference: Create components (learn.microsoft.com in Bing)
+* Reference: Create components (learn.microsoft.com in Bing)
 
 **Hands‑on Exercises**
 1. Build a shopping cart app using collections.
-1. Create a reusable header/footer component.
-1. Apply conditional formatting to highlight overdue tasks.
-1. Optimize an app by preloading data into collections.
+2. Create a reusable header/footer component.
+3. Apply conditional formatting to highlight overdue tasks.
+4. Optimize an app by preloading data into collections.
 
 
