@@ -29,35 +29,34 @@
 2. Add one screen with a Label that says **“Welcome to Power Apps!”**
 3. Insert a Button that, when clicked, navigates to a second screen [Navigate Function](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/functions/function-navigate)
 
-
-
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Day 2 – Canvas Apps Basics
 ## Topics
 **1. Canvas App Designer Overview**
 * Workspace: tree view, properties pane, formula bar
-* Reference: Canvas App Basics
+* [Canvas App Basics](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/?utm_source=copilot.com)
 
 **2. Screens in Power Apps**
 * Add, rename, delete screens
 * Navigation between screens (Navigate function)
-* Reference: Add Screens
+* [Add/Navigate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-screen-context-variables)
 
 **3. Controls in Power Apps**
 * Labels, Text Inputs, Buttons, Galleries, Forms
-* Reference: Add and Configure Controls
+* [Add and Configure Controls](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls)
 
 **3. Properties of Controls**
 * Text, Color, Visible, OnSelect, Items
-* Reference: Control Properties
+* [Control Properties](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/properties-core)
 
 **4. Data Sources and Connectors**
 * Connect to Excel, SharePoint, Dataverse
-* Reference: Connect to Data Sources
+* [Connect to Data Sources](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-data-sources)
 
 **5. Introduction to Formulas (Power Fx)**
 * Basics: referencing controls, simple calculations, conditional logic
-* Reference: Formula Reference
+* [Formula Reference](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/commanding-use-powerfx)
 
 **Hands‑on Exercises**
 1. Create a Canvas App with two screens (Home + Details). Add navigation buttons.
@@ -71,24 +70,29 @@
 # Day 3 – Advanced Canvas Apps + Dataverse Fundamentals
 ## Topics
 ### Advanced Canvas Apps
-**1. Variables in Power Apps (Global vs. Context)**
+**1. [Variables in Power Apps (Global vs. Context)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-variables)**
 
-**2. Collections: storing and manipulating local data**
+**2. [Collections: storing and manipulating local data](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-update-collection)**
 
-**3. Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)**
+**3. [Advanced Power Fx Formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference-canvas-apps?utm_source=copilot.com)** If, Switch, LookUp, Filter, Sort 
 
-**4. Conditional formatting and dynamic properties**
 
-**5. Reusable components (headers, footers, navigation bars)**
+**4. Conditional Formatting and Dynamic Properties**
 
-### Dataverse Fundamentals
+**5. [Reusable Components](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-component)**
+* Headers, footers, navigation bars
 
-**6. Introduction to Dataverse**
+**6. [Patch Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-patch)**
 
-**7 Tables and Columns in Dataverse**
+**7. [Remove & RemoveIf Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-remove-removeif)**
+* Delete records from a data source
 
-**8. Relationships in Dataverse**
+**8. [UpdateContext Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-updatecontext)**
+* Create and update context variables 
 
-**9. Business Rules in Dataverse**
+**9. [Error Handling Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-iferror)**
+* IfError, IsBlank, IsEmpty
 
-**10. Solutions in Dataverse**
+**10. [Integration with Power Automate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/using-logic-flows)**
+* Trigger flows from Canvas Apps
+
