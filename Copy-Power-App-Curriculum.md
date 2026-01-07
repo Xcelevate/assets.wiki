@@ -70,7 +70,7 @@
 
 # Day 3 – Advanced Canvas Apps + Dataverse Fundamentals
 ## Topics
-### Advanced Canvas Apps**
+### Advanced Canvas Apps
 **1. Variables in Power Apps (Global vs. Context)**
 
 **2. Collections: storing and manipulating local data**
