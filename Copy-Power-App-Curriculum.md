@@ -107,11 +107,11 @@
 
 # Day 4 – Dataverse Fundamentals
 ## Topics
-Introduction to Dataverse (learn.microsoft.com in Bing)
-Tables and Columns (learn.microsoft.com in Bing) (standard vs. custom)
-Relationships (learn.microsoft.com in Bing) (1:N, N:1, N:N)
-Business Rules (learn.microsoft.com in Bing) (validation, automation)
-Solutions in Dataverse (learn.microsoft.com in Bing)
+* Introduction to Dataverse (learn.microsoft.com in Bing)
+* Tables and Columns (learn.microsoft.com in Bing) (standard vs. custom)
+* Relationships (learn.microsoft.com in Bing) (1:N, N:1, N:N)
+* Business Rules (learn.microsoft.com in Bing) (validation, automation)
+* Solutions in Dataverse (learn.microsoft.com in Bing)
 
 **Hands‑on Exercises**
 1. Create a custom table (Customer).
@@ -123,13 +123,13 @@ Solutions in Dataverse (learn.microsoft.com in Bing)
 ## Topics
 * Model‑Driven Apps overview (learn.microsoft.com in Bing)
 * Forms (learn.microsoft.com in Bing) (customize layouts)
-*Views (learn.microsoft.com in Bing) (filter and display records)
-*Charts and Dashboards (learn.microsoft.com in Bing) (visualize data)
-*Business Process Flows (learn.microsoft.com in Bing) (guide users step‑by‑step)
-*Security roles (learn.microsoft.com in Bing) and Field‑level security (learn.microsoft.com in Bing)
-*Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
-*Exporting/importing solutions (learn.microsoft.com in Bing)
-*Governance and environment strategy (learn.microsoft.com in Bing)
+* Views (learn.microsoft.com in Bing) (filter and display records)
+* Charts and Dashboards (learn.microsoft.com in Bing) (visualize data)
+* Business Process Flows (learn.microsoft.com in Bing) (guide users step‑by‑step)
+* Security roles (learn.microsoft.com in Bing) and Field‑level security (learn.microsoft.com in Bing)
+* Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
+* Exporting/importing solutions (learn.microsoft.com in Bing)
+* Governance and environment strategy (learn.microsoft.com in Bing)
 
 **Hands‑on Exercises**
 1. Build a Model‑Driven App connected to Customer table.
