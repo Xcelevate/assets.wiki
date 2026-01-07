@@ -28,3 +28,40 @@
 1. [Create a Canvas App from blank in your default environment](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/getting-started)
 2. Add one screen with a Label that says **“Welcome to Power Apps!”**
 3. Insert a Button that, when clicked, navigates to a second screen [Navigate Function](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/functions/function-navigate)
+
+
+
+
+# Day 2 – Canvas Apps Basics
+## Topics
+### 1. Canvas App Designer Overview
+* Workspace: tree view, properties pane, formula bar
+* Reference: Canvas App Basics
+
+### 2. Screens in Power Apps
+* Add, rename, delete screens
+* Navigation between screens (Navigate function)
+* Reference: Add Screens
+
+### 3. Controls in Power Apps
+* Labels, Text Inputs, Buttons, Galleries, Forms
+* Reference: Add and Configure Controls
+
+### 3. Properties of Controls
+* Text, Color, Visible, OnSelect, Items
+* Reference: Control Properties
+
+### 4. Data Sources and Connectors
+* Connect to Excel, SharePoint, Dataverse
+* Reference: Connect to Data Sources
+
+### 5. Introduction to Formulas (Power Fx)
+* Basics: referencing controls, simple calculations, conditional logic
+* Reference: Formula Reference
+
+### Hands‑on Exercises
+1. Create a Canvas App with two screens (Home + Details). Add navigation buttons.
+2. Insert a Gallery control bound to sample data.
+3. Add a Form control to edit records from the Gallery.
+4. Use formulas to change label text dynamically.
+5. Connect to an Excel file in OneDrive and display rows in a Gallery.
