@@ -1,4 +1,4 @@
-# Power Platform Overview – Day 1
+# Power Platform Overview & Power Apps Basics - Day 1
 ## Topics
 **1. Introduction to Microsoft Power Platform**
 *  [Power Platform Overview](https://learn.microsoft.com/en-us/power-platform/?utm_source=copilot.com)
@@ -43,7 +43,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Day 2 – Canvas Apps Basics
+# Advanced Power Apps - Day 2
 ## Topics
 **1. Canvas App Designer Overview**
 * Workspace: tree view, properties pane, formula bar
