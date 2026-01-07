@@ -64,11 +64,11 @@
 * Add and Configure Controls – https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls
 
 **Hands‑on Exercises:**
-Exercise 1: Create a Canvas App with two screens (Home + Details). Add navigation buttons.
-Exercise 2: Insert a Gallery control bound to sample data (e.g., a table of products).
-Exercise 3: Add a Form control to edit records from the Gallery.
-Exercise 4: Use formulas to change label text dynamically (e.g., “You selected [Item]”).
-Exercise 5: Connect to an Excel file in OneDrive and display rows in a Gallery.
+1. Create a Canvas App with two screens (Home + Details). Add navigation buttons.
+2. Insert a Gallery control bound to sample data (e.g., a table of products).
+3. Add a Form control to edit records from the Gallery.
+4. Use formulas to change label text dynamically (e.g., “You selected [Item]”).
+5. Connect to an Excel file in OneDrive and display rows in a Gallery.
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Day 3 – Advanced Canvas Apps
