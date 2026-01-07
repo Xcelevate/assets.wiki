@@ -110,15 +110,14 @@
 
 # Day 4 – Model‑Driven Apps & ALM
 Topics
-* Model‑Driven Apps Overview (learn.microsoft.com in Bing)
-* Forms in Model‑Driven Apps (learn.microsoft.com in Bing)
-* Views in Model‑Driven Apps (learn.microsoft.com in Bing)
-* Charts and Dashboards (learn.microsoft.com in Bing)
-* Business Process Flows (learn.microsoft.com in Bing)
-* Security Roles in Dataverse (learn.microsoft.com in Bing)
-* Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
-* Exporting and Importing Solutions (learn.microsoft.com in Bing)
-* Governance and Environment Strategy (learn.microsoft.com in Bing)
+* [Model‑Driven Apps Overview](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview)
+* [Forms in Model‑Driven Apps](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-design-forms) 
+* [Views in Model‑Driven Apps](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-edit-views)
+* [Charts and Dashboards](https://learn.microsoft.com/en-us/power-apps/user/track-your-progress-with-dashboard-and-charts)
+* [Business Process Flows](https://learn.microsoft.com/en-us/power-apps/user/work-with-business-processes)
+* [Security Roles in Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/wp-security-cds)
+* [Application Lifecycle Management (ALM)](https://learn.microsoft.com/en-us/power-platform/alm/)
+* [Exporting and Importing Solutions](https://learn.microsoft.com/en-us/power-platform/alm/overview-alm)
 
 **Hands‑on Exercises**
 1. Build a Model‑Driven App connected to the Customer table.
