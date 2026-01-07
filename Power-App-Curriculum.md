@@ -75,12 +75,16 @@
 ## Topics
 **1. Variables in Power Apps (Global vs. Context)**
 * Reference: Understand variables (learn.microsoft.com in Bing)
+
 **2. Collections: storing and manipulating local data**
 * Reference: Create and use collections (learn.microsoft.com in Bing)
+
 **3. Advanced formulas with Power Fx (If, Switch, LookUp, Filter, Sort)**
 * Reference: Formula reference
+
 **4. Conditional formatting and dynamic properties**
 * Reference: Control properties
+
 **5. Reusable components (headers, footers, navigation bars)**
 * Reference: Create components (learn.microsoft.com in Bing)
 
