@@ -71,23 +71,15 @@
 ## Topics
 ### Advanced Canvas Apps
 * [Variables in Power Apps (Global vs. Context)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-variables)
-* 2. [Collections: storing and manipulating local data](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-update-collection)
-
-*3. [Advanced Power Fx Formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference-canvas-apps?utm_source=copilot.com)
-
-*4. Conditional Formatting and Dynamic Properties
-
-*5. [Reusable Components](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-component)
-
-**6. [Patch Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-patch)
-
-**7. [Remove & RemoveIf Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-remove-removeif)
-
-**8. [UpdateContext Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-updatecontext)
-
-**9. [Error Handling Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-iferror)
-
-**10. [Integration with Power Automate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/using-logic-flows)
+* [Collections: storing and manipulating local data](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-update-collection)
+* [Advanced Power Fx Formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference-canvas-apps?utm_source=copilot.com)
+* Conditional Formatting and Dynamic Properties
+* [Reusable Components](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/create-component)
+* [Patch Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-patch)
+* [Remove & RemoveIf Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-remove-removeif)
+* [UpdateContext Function](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-updatecontext)
+* [Error Handling Functions](https://learn.microsoft.com/en-us/power-platform/power-fx/reference/function-iferror)
+* [Integration with Power Automate](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/using-logic-flows)
 
 **Hands‑on Exercises**
 1. build a shopping cart app using collections.
