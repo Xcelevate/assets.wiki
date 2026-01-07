@@ -96,11 +96,11 @@
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 # Day 3 – Dataverse Fundamentals
 ## Topics
-**1. Introduction to Dataverse (learn.microsoft.com in Bing)**
-**2. Tables and Columns in Dataverse (learn.microsoft.com in Bing)**
-**Relationships in Dataverse (learn.microsoft.com in Bing)**
-**Business Rules in Dataverse (learn.microsoft.com in Bing)**
-**Solutions in Dataverse (learn.microsoft.com in Bing)**
+* Introduction to Dataverse (learn.microsoft.com in Bing)**
+*Tables and Columns in Dataverse (learn.microsoft.com in Bing)**
+*Relationships in Dataverse (learn.microsoft.com in Bing)**
+*Business Rules in Dataverse (learn.microsoft.com in Bing)**
+*Solutions in Dataverse (learn.microsoft.com in Bing)**
 
 **Hands‑on Exercises**
 1. Create a custom table (e.g., “Customer”).
@@ -111,21 +111,21 @@
 # Day 4 – Model‑Driven Apps & ALM
 Topics
 * Model‑Driven Apps Overview (learn.microsoft.com in Bing)
-* 2. Forms in Model‑Driven Apps (learn.microsoft.com in Bing)
-* 3. Views in Model‑Driven Apps (learn.microsoft.com in Bing)
-* 4. Charts and Dashboards (learn.microsoft.com in Bing)
-* 4. Business Process Flows (learn.microsoft.com in Bing)
+* Forms in Model‑Driven Apps (learn.microsoft.com in Bing)
+* Views in Model‑Driven Apps (learn.microsoft.com in Bing)
+* Charts and Dashboards (learn.microsoft.com in Bing)
+* Business Process Flows (learn.microsoft.com in Bing)
 * Security Roles in Dataverse (learn.microsoft.com in Bing)
 * Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
 * Exporting and Importing Solutions (learn.microsoft.com in Bing)
 * Governance and Environment Strategy (learn.microsoft.com in Bing)
 
 **Hands‑on Exercises**
-Build a Model‑Driven App connected to the Customer table.
-Customize a form to show customer details.
-Create a view to filter active customers.
-Add a dashboard with a chart showing customer status.
-Create a business process flow for Customer Onboarding.
-Package your app into a solution and export it.
-Import the solution into a sandbox environment.
+1. Build a Model‑Driven App connected to the Customer table.
+2. Customize a form to show customer details.
+3. Create a view to filter active customers.
+4. Add a dashboard with a chart showing customer status.
+5. Create a business process flow for Customer Onboarding.
+6. Package your app into a solution and export it.
+7. Import the solution into a sandbox environment.
 
