@@ -79,7 +79,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Advanced Canvas Apps - Day 3
+# Advanced Canvas Apps & Dataverse Fundamentals - Day 3
 ## Topics
 ### Advanced Canvas Apps
 * [Variables in Power Apps (Global vs. Context)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-variables)
@@ -119,7 +119,7 @@
 3. Define a business rule (require Email if Phone is blank).
 4. Package the table into a solution.
 
-# Day 5 – Model‑Driven Apps & ALM
+# Model‑Driven Apps & ALM - Day 5
 ## Topics
 * [Model‑Driven Apps overview](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/model-driven-app-overview)
 * [Forms (customize layouts)](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/create-design-forms)
