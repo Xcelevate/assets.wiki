@@ -19,8 +19,8 @@
 * [Canvas Apps](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/)
 * [Model‑driven Apps](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/) 
 
-**5. Canvas App Designer basics (workspace, tree view, formula bar)
-* [Canvas App Designer](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/?utm_source=copilot.com)**
+**5. Canvas App Designer basics (workspace, tree view, formula bar)**
+* [Canvas App Designer](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/?utm_source=copilot.com)
 
 **6. Screens, Controls, Properties, Data Sources & Connectors**
 * [Screens](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-screen)
@@ -28,8 +28,8 @@
 * [Properties](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/reference-properties)
 * [Data Sources & Connectors](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-data-sources)
 
-**7. Form Functions (EditForm, NewForm, SubmitForm, ResetForm, ViewForm)
-* [Form Functions](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-form-detail)**
+**7. Form Functions (EditForm, NewForm, SubmitForm, ResetForm, ViewForm)**
+* [Form Functions](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-form-detail)
 
 **Practical Resource Guides:**
 * Sign in to [Power Apps](https://make.powerapps.com)
