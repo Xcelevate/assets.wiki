@@ -93,5 +93,39 @@
 2. Create a reusable header/footer component.
 3. Apply conditional formatting to highlight overdue tasks.
 4. Optimize an app by preloading data into collections.
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 3 – Dataverse Fundamentals
+## Topics
+**1. Introduction to Dataverse (learn.microsoft.com in Bing)**
+**2. Tables and Columns in Dataverse (learn.microsoft.com in Bing)**
+**Relationships in Dataverse (learn.microsoft.com in Bing)**
+**Business Rules in Dataverse (learn.microsoft.com in Bing)**
+**Solutions in Dataverse (learn.microsoft.com in Bing)**
 
+**Hands‑on Exercises**
+1. Create a custom table (e.g., “Customer”).
+2. Add columns (Name, Email, Phone).
+3. Define a business rule (require Email if Phone is blank).
+4. Package the table into a solution.
+
+# Day 4 – Model‑Driven Apps & ALM
+Topics
+* Model‑Driven Apps Overview (learn.microsoft.com in Bing)
+* 2. Forms in Model‑Driven Apps (learn.microsoft.com in Bing)
+* 3. Views in Model‑Driven Apps (learn.microsoft.com in Bing)
+* 4. Charts and Dashboards (learn.microsoft.com in Bing)
+* 4. Business Process Flows (learn.microsoft.com in Bing)
+* Security Roles in Dataverse (learn.microsoft.com in Bing)
+* Application Lifecycle Management (ALM) (learn.microsoft.com in Bing)
+* Exporting and Importing Solutions (learn.microsoft.com in Bing)
+* Governance and Environment Strategy (learn.microsoft.com in Bing)
+
+**Hands‑on Exercises**
+Build a Model‑Driven App connected to the Customer table.
+Customize a form to show customer details.
+Create a view to filter active customers.
+Add a dashboard with a chart showing customer status.
+Create a business process flow for Customer Onboarding.
+Package your app into a solution and export it.
+Import the solution into a sandbox environment.
 
