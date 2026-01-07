@@ -26,7 +26,7 @@
 * **[Controls](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/add-configure-controls?utm_source=copilot.com)**
 * **[Properties](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/reference-properties)**
 * **[Data Sources & Connectors](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-data-sources)**
-*** [Form Functions (EditForm, NewForm, SubmitForm, ResetForm, ViewForm)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-form-detail)**
+* ** [Form Functions (EditForm, NewForm, SubmitForm, ResetForm, ViewForm)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/controls/control-form-detail)**
 
 **Practical Resource Guides:**
 * Sign in to [Power Apps](https://make.powerapps.com)
