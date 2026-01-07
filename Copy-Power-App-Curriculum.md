@@ -79,7 +79,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Day 3 – Advanced Canvas Apps + Dataverse Fundamentals
+# Advanced Canvas Apps - Day 3
 ## Topics
 ### Advanced Canvas Apps
 * [Variables in Power Apps (Global vs. Context)](https://learn.microsoft.com/en-us/power-apps/maker/canvas-apps/working-with-variables)
@@ -105,7 +105,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Day 4 – Dataverse Fundamentals
+# Dataverse Fundamentals - Day 4
 ## Topics
 * [Introduction to Dataverse](https://learn.microsoft.com/en-us/power-apps/user/relevance-search-benefits)
 * [Tables and Columns(standard vs. custom)](https://learn.microsoft.com/en-us/power-apps/maker/data-platform/create-edit-entities-portal?tabs=excel)
