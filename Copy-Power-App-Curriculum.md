@@ -43,7 +43,7 @@
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------
 
-# Advanced Power Apps - Day 2
+# Start With Canvas Apps - Day 2
 ## Topics
 **1. Canvas App Designer Overview**
 * Workspace: tree view, properties pane, formula bar
