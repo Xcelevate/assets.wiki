@@ -142,9 +142,9 @@
 ## Final Project Assignment
 1. Build a complete Sales CRM or Helpdesk System with:
 2. Dataverse Tables (Customers, Orders, Tickets)
-3. Relationships (learn.microsoft.com in Bing) and lookup fields
-4. Business Rules (learn.microsoft.com in Bing) and calculated fields
-5. Forms (learn.microsoft.com in Bing), views, dashboards
-6. Security Roles (learn.microsoft.com in Bing) and field‑level security
-7. Business Process Flows (learn.microsoft.com in Bing) for onboarding/ticket resolution
-8. ALM Deployment (learn.microsoft.com in Bing) – package into a solution, export, and deploy
+3. Relationships and lookup fields
+4. Business Rules and calculated fields
+5. Forms, views, dashboards
+6. Security Roles and field‑level security
+7. Business Process Flows for onboarding/ticket resolution
+8. ALM Deployment – package into a solution, export, and deploy
