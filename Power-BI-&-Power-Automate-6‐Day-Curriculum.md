@@ -1,4 +1,4 @@
-**Pre-requisites**
+### **Pre-requisites**
 
 * Microsoft Account (Work/Personal)
 * Power BI Desktop installed
