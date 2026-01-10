@@ -1,10 +1,10 @@
 **Pre-requisites**
 
-Microsoft Account (Work/Personal)
-Power BI Desktop installed
-Access to Power BI Service (Pro license)
-Access to Power Automate (Premium license)
-OneDrive & SharePoint access
+* Microsoft Account (Work/Personal)
+* Power BI Desktop installed
+* Access to Power BI Service (Pro license)
+* Access to Power Automate (Premium license)
+* OneDrive & SharePoint access
 
 **Books / Reference**
 
