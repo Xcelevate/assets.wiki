@@ -158,11 +158,12 @@ Open: "Financial_Sales_Day1.pbix"
 Manage Roles → "RegionManager"
 [Region] = USERPRINCIPALNAME()
 Test: View As → "Central" region
+
 ✅ 5. Production Deploy
-✅ Publish → Pro Workspace "Financial Analytics"
-✅ Gateway → Daily Refresh 6AM
-✅ Share → Workspace Members
-✅ Test RLS across regions
+* ✅ Publish → Pro Workspace "Financial Analytics"
+* ✅ Gateway → Daily Refresh 6AM
+* ✅ Share → Workspace Members
+* ✅ Test RLS across regions
 
 
 
