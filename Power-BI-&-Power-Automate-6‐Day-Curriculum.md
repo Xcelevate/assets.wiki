@@ -167,7 +167,9 @@ Capstone Project: Power BI + Power Automate Integration
 -  Power Virtual Agents handoff
 
 **ALM:** Export/Import solutions, Environment promotion
+
 ✋ Hands-On / Practice
+
 [🎖️ FINAL CAPSTONE:](https://github.com/Xcelevate/assets/wiki/Power-Automate-%E2%80%93-Day-6) 
 
 
