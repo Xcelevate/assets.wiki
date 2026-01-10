@@ -1,285 +1,222 @@
-### **Pre-requisites**
+# Power BI & Power Automate **6-Day Curriculum**
 
-* Microsoft Account (Work/Personal)
-* Power BI Desktop installed
-* Access to Power BI Service (Pro license)
-* Access to Power Automate (Premium license)
-* OneDrive & SharePoint access
+## 📋 **Pre-requisites**
+- [ ] Microsoft Account (Work/Personal)
+- [ ] **Power BI Desktop** installed
+- [ ] **Power BI Service** (Pro license)
+- [ ] **Power Automate** (Premium license)
+- [ ] **OneDrive & SharePoint** access
 
-### **Books / Reference**
+## 📚 **Books / References**
+| Resource | Link |
+|----------|------|
+| [Microsoft Learn – Power BI](https://learn.microsoft.com/power-bi) | 🟢 Free |
+| [Microsoft Learn – Power Automate](https://learn.microsoft.com/power-automate) | 🟢 Free |
+| [SQLBI DAX Guide](https://dax.guide/) | 🟢 Free |
 
-Microsoft Learn – Power BI
-https://learn.microsoft.com/power-bi
+---
 
-Microsoft Learn – Power Automate
-https://learn.microsoft.com/power-automate
+## **Power BI – Day 1**
+### **Power BI Introduction & Data Preparation**
 
-SQLBI DAX Guide
-https://dax.guide/
+**📖 Topics**
+- Introduction to Business Intelligence
+- **What is Power BI?**
+- Power BI Architecture
+- **Power BI Desktop vs Service vs Mobile**
+- **Power BI Licensing** (Pro license features)
+- Power BI Workflow
+- **Power BI Environments** (Workspace with Pro)
+- **Data Sources in Power BI**
+  - Excel files ✅
+  - CSV files ✅
+  - **SharePoint Lists** ✅
+  - **Dataverse** ✅
+  - SQL Server (Import vs DirectQuery)
 
-## Power BI – Day 1
-Power BI Introduction & Data Preparation
-Topics
+**🔧 Power Query Editor**
+- Data Cleaning Techniques
+- Data Types & Formatting
+- Applied Steps
+- **Query Folding** (Concept)
+- **Industry Best Practices** for Data Preparation
 
-Introduction to Business Intelligence
+### **📥 Practical Resource Guides**
+| Resource | Link |
+|----------|------|
+| [Download Power BI Desktop](https://powerbi.microsoft.com/desktop) | 🔽 Free |
+| [Power BI Overview](https://learn.microsoft.com/power-bi/fundamentals/power-bi-overview) | 📖 Docs |
 
-* What is Power BI?
+### **✋ Hands-On / Practice**
+Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
 
-* Power BI Architecture
+✅ Remove duplicates (CustomerID + OrderID)
 
-* Power BI Desktop vs Service vs Mobile
+✅ Replace null SalesAmount → 0
 
-* Power BI Licensing (Pro license features)
+✅ Fix data types: SalesAmount → Currency, OrderDate → Date
 
-* Power BI Workflow
+✅ Rename: Sales_Amount, Order_Date, Product_Category
 
-* Power BI Environments (Workspace with Pro)
+✅ Create base tables: Fact_Sales, Dim_Customers
 
-* Data Sources in Power BI
+💾 Save: "Sales_Project_Day1.pbix"
 
-* Excel files
 
-* CSV files
+---
 
-* SharePoint Lists
+## **Power BI – Day 2**
+### **Data Modeling, DAX & Complete Dashboard**
 
-* Dataverse
+**📖 Topics**
+- **Data Modeling Concepts**
+- **Fact vs Dimension tables**
+- **Star Schema** implementation
+- Relationships & Cardinality
+- **Date Table** (Industry Mandatory)
+- **Introduction to DAX**
+- Calculated Columns vs Measures
+- Row Context vs Filter Context
+- **Core DAX Functions**
+✅ Add Date table (2024-2026)
+✅ Create relationships (CustomerID, OrderDate)
 
-* SQL Server (Import vs DirectQuery)
-
-* Power Query Editor
-
-* Data Cleaning Techniques
-
-* Data Types & Formatting
-
-* Applied Steps
-
-* Query Folding (Concept)
-
-Industry Best Practices for Data Preparation
-
-### Practical Resource Guides
-
-Download Power BI Desktop
-https://powerbi.microsoft.com/desktop
-
-Power BI Overview
-https://learn.microsoft.com/power-bi/fundamentals/power-bi-overview
-
-### Hands-On / Practice
-
-* Load "Sales_Raw_Data.xlsx"
-
-* Remove duplicates (CustomerID + OrderID)
-
-* Replace null SalesAmount → 0
-
-* Fix data types: SalesAmount → Currency, OrderDate → Date
-
-* Rename: Sales_Amount, Order_Date, Product_Category
-
-* Create base tables: Fact_Sales, Dim_Customers
-
-* Save: "Sales_Project_Day1.pbix"
-
-## Power BI – Day 2
-
-Data Modeling, DAX & Complete Dashboard
-Topics
-
-* Data Modeling Concepts
-
-* Fact vs Dimension tables
-
-* Star Schema implementation
-
-* Relationships & Cardinality
-
-* Date Table (Industry Mandatory)
-
-* Introduction to DAX
-
-* Calculated Columns vs Measures
-
-* Row Context vs Filter Context
-
-* Core DAX Functions
-
-* SUM, COUNT, AVERAGE
-
-* CALCULATE, FILTER
-
-* IF, SWITCH, ALL, ALLEXCEPT, DIVIDE
-
-* Power BI Visualizations (Table, Charts, Cards, Slicers)
-
-* Power BI Service (Pro): Publish, Refresh, RLS
-
-### Hands-On / Practice
-Complete Sales Dashboard from Day 1 file:
-
-Add Date table (2024-2026)
-
-Create relationships (CustomerID, OrderDate)
-
-### DAX measures:
-
+DAX Measures:
 Total Sales = SUM(Fact_Sales[Sales_Amount])
 YTD Sales = TOTALYTD([Total Sales], Date[Date])
 
-* Build 8 visuals: KPI, Bar (Region), Line (Trend), Matrix, Slicers
+✅ Build 8 visuals:
 
-* Apply RLS (Region filter)
+KPI Card - Bar (Region) - Line (Trend)
 
-* Publish to Pro workspace + Gateway refresh
+Matrix - Slicers (Year/Month)
 
-## Power Automate – Day 3
+✅ Apply RLS (Region filter)
+✅ Publish to Pro workspace + Gateway refresh
 
-Power Automate Fundamentals
-Topics
+---
 
-* Introduction to Automation
+## **Power Automate – Day 3**
+### **Power Automate Fundamentals**
 
-* What is Power Automate?
+**📖 Topics**
+Components: Flows → Triggers → Actions → Connector
 
-* Power Automate Architecture
 
-* Components: Flows, Triggers, Actions, Connectors
+**🔌 Connector Types**
+| Type | Details |
+|------|---------|
+| **Out-of-Box** | 500+ pre-built connectors |
+| **SharePoint** | Lists, permissions, files |
+| **Dataverse** | Microsoft data tables |
+| **Standard vs Premium** | Premium unlocks 400+ |
+| **Custom Connectors** | Build your own APIs |
 
-* Connector Types
+**⚡ Flow Types**
+- Automated Cloud Flow
+- Instant Cloud Flow
+- Scheduled Cloud Flow
 
-* Out-of-Box Connectors (500+ pre-built)
+**💰 Licensing & Limits**
+Per User Plan: 5,000 flows/day
+Per Flow Plan: Unlimited flows
+API Limits: 100,000 calls/day (Premium)
 
-* SharePoint Connector (lists, permissions)
+### **📥 Practical Resource Guides**
+| Resource | Link |
+|----------|------|
+| [Power Automate Portal](https://make.powerautomate.com/) | 🚀 Live |
+| [Getting Started](https://learn.microsoft.com/power-automate/getting-started) | 📖 Docs |
 
-* Dataverse Connector
+### **✋ Hands-On / Practice**
+✅ Create SharePoint List: "Purchase_Requests"
+(Title, Amount, Status, Requester)
 
-* Standard vs Premium (Premium unlocks 400+)
+🔊 Simple Alert Flow
+SharePoint item created → Email notification
 
-* Custom Connectors (your own APIs)
+⏰ Scheduled Flow
+Daily pending items reminder
 
-* Flow Types: Automated, Instant, Scheduled
+💾 Save: "Base_Approval_Flow_Day3"
 
-* Power Automate Licensing
 
-* Per User: 5,000 flows/day
+---
 
-* Per Flow: Unlimited flows
+## **Power Automate – Day 4**
+### **Flow Logic, Conditions & Variables**
 
-* API Limits: 100,000 calls/day (Premium)
+**📖 Topics**
+Core Actions: Get Items, Create/Update, Email, Teams
+Control Actions: Condition, Apply to Each, Switch, Do Until
+Variables: Initialize, Set, Increment, Arrays
 
-* Flow Design Best Practices
 
-### Practical Resource Guides
+**🌐 MS Product Integration**
+| Product | Integration |
+|---------|-------------|
+| **Teams** | Post message, Adaptive Cards |
+| **Outlook** | Send email, attachments |
+| **Planner** | Create tasks, assignments |
+| **OneDrive** | File operations |
 
-Power Automate Portal
-https://make.powerautomate.com/
-Power Automate Getting Started
-https://learn.microsoft.com/power-automate/getting-started
+### **✋ Hands-On / Practice**
+**🔄 Enhance Day 3 Flow:**
+✅ Add Condition: Amount > $500
+✅ Variable: ApprovalStatus = "Pending"
+✅ Start/Wait Approval → Manager
+✅ Switch: Approve/Reject → Update SharePoint
+✅ Teams notification (Adaptive Card)
 
-### Hands-On / Practice
+---
 
-* Create SharePoint List: "Purchase_Requests" (Title, Amount, Status, Requester)
+## **Power Automate – Day 5**
+### **Advanced Flows & Error Handling**
 
-* Simple Alert Flow: SharePoint item created → Email notification
+**📖 Topics**
+Error Handling: Scope, Run After, Try/Catch Pattern
+Performance: Pagination, Concurrency Control
+Security: Connections, DLP Policies, Environments
 
-* Scheduled Flow: Daily pending items reminder
+**⚙️ Premium Limits**
+40,000 API calls/day
+500MB attachment limit
+30-day run history
 
-* Save: "Base_Approval_Flow_Day3"
 
-## Power Automate – Day 4
-
-Flow Logic, Conditions & Variables
-Topics
-
-* Triggers with Filter Query
-
-* Core Actions: Get Items, Create/Update, Email, Teams
-
-* Control Actions: Condition, Apply to Each, Switch, Do Until
-
-* Dynamic Content & Expressions
-
-* Variables: Initialize, Set, Increment, Arrays
-
-* MS Product Integration
-
-* Teams: Post message, Adaptive Cards
-
-* Outlook, Planner, OneDrive
-
-* Business Logic Design Patterns
-
-### Hands-On / Practice
-
-Enhance Day 3 Flow:
-
-Add Condition: Amount > $500
-
-* Variable: ApprovalStatus = "Pending"
-
-* Start/Wait Approval → Manager
-
-* Switch: Approve/Reject → Update SharePoint
-
-* Teams notification (Adaptive Card)
-
-## Power Automate – Day 5
-
-Advanced Flows & Error Handling
-Topics
-
-* Multi-level Approval Workflows
-
-* Error Handling: Scope, Run After, Try/Catch
-
-* Logging & Monitoring
-
-* Performance: Pagination, Concurrency Control
-
-* Security: Connections, DLP Policies, Environments
-
-* Premium Limits: 40,000 API calls/day, 500MB attachments
-
-### Hands-On / Practice
-Productionize Day 4 Flow:
-
-├── Scope "TRY": Day 4 logic
-├── Scope "CATCH": Log errors to SharePoint
-├── Run After: Success/Failed/Timed Out
-└── Pagination: 5000 items threshold
-
-## Power Automate – Day 6
-
+### **✋ Hands-On / Practice**
+**🏭 Productionize Day 4 Flow:**
+```mermaid
+graph TD
+    A[Scope TRY<br/>Day 4 Logic] --> B[Scope CATCH<br/>Log Errors]
+    C[Run After:<br/>Success/Failed/Timed Out]
+    D[Pagination:<br/>5000 items threshold]
+Power Automate – Day 6
 Capstone Project: Power BI + Power Automate Integration
-Topics
+📖 Topics
+**Power BI Integration**
+-  Alerts → Flows
+-  Dataset rows → Parameters
 
-* Power BI Integration: Alerts → Flows, Dataset rows
+**Microsoft 365 Deep Integration**
+-  Teams Power Automate App
+-  Power Apps → Flow backend
+-  Power Virtual Agents handoff
 
-* Microsoft 365 Deep Integration
-
-* Teams Power Automate App
-
-* Power Apps → Flow backend
-
-* Power Virtual Agents handoff
-
-* ALM: Export/Import solutions, Environment promotion
-
-* Production Scenarios & Documentation
-
-### Hands-On / Practice
-
-Final Capstone: Sales Intelligence Solution
-
-
+**ALM:** Export/Import solutions, Environment promotion
+✋ Hands-On / Practice
+🎖️ FINAL CAPSTONE: Sales Intelligence Solution
 **MASTER PROJECT** (Power BI Day 2 + Automate)
 
-1. Power BI Alert: "Sales < 80% Target"
-2. → Power Automate Master Flow:
-   ├── Parse alert data (Store, Target, Actual)
-   ├── Multi-level approval (Day 5 logic)
-   ├── Planner task + Teams card
-   ├── Error handling (Day 5)
-3. Deploy: Pro workspace + Premium environment
+PHASE 1: Power BI Alert
+"Sales < 80% Target" → HTTP POST
+
+PHASE 2: Power Automate Master Flow
+├── Parse alert data (Store, Target, Actual)
+├── Multi-level approval (Day 5 logic)
+├── Planner task + Teams Adaptive Card
+└── Error handling (Day 5)
+
+PHASE 3: Production Deployment
+✅ Pro workspace + Premium environment
+✅ Complete documentation package
