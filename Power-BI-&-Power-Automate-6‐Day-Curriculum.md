@@ -1,5 +1,3 @@
-# Power BI & Power Automate **6-Day Curriculum**
-
 ## 📋 **Pre-requisites**
 - [ ] Microsoft Account (Work/Personal)
 - [ ] **Power BI Desktop** installed
