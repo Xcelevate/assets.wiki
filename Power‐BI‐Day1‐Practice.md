@@ -1,37 +1,58 @@
-Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
+Download the dataset: [Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)
 
-1. Data Cleaning
-Remove Duplicates: Product + Country columns → Remove Rows → Remove Duplicates
+📊 Step 1: Data Cleaning
+Remove Duplicates
 
-Fix Nulls/Errors:
+Select Product + Country columns
 
-Profit → Replace Errors → 0
+Remove Rows → Remove Duplicates
 
-Discount → Replace Nulls → 0
+Fix Nulls/Errors
 
-Data Types:
+* Profit        → Replace Errors → 0
+* Discount      → Replace Nulls  → 0
 
-Sales → Currency
+Set Data Types
 
-Profit → Currency
+* Sales         → Currency
+* Profit        → Currency  
+* Quantity      → Whole Number
+* Date          → Date
 
-Quantity → Whole Number
+🔄 Step 2: Rename Columns
 
-Date → Date
+* Sales         → Sales_Amount
+* Profit        → Gross_Profit
+* Country       → Customer_Country
+* Segment       → Customer_Segment
+* Region        → Sales_Region
+* Product       → Product_Name
 
-2. Rename Columns
-Sales → Sales_Amount Profit → Gross_Profit Country → Customer_Country Segment → Customer_Segment Region → Sales_Region Product → Product_Name
+⭐ Step 3: Create Star Schema
+Fact Table
 
-3. Create Star Schema
-Fact Table: Duplicate → "Fact_Sales"
+* Duplicate sheet → Rename "Fact_Sales"
+* Dimension Tables
 
-Dimension Tables:
+• Reference → "Dim_Products" (Product_Name only)
+• Reference → "Dim_Customers" (Country, Region, Segment)
+• New Table → "DateTable"
 
-Reference → "Dim_Products" (Product_Name only)
+DateTable DAX:
 
-Reference → "Dim_Customers" (Country, Region, Segment)
+DateTable = CALENDAR(DATE(2013,1,1), DATE(2015,12,31))
 
-New Table → "DateTable": dax DateTable = CALENDAR(DATE(2013,1,1), DATE(2015,12,31))
+💾 Step 4: Save File
 
-4. Save
 File → Save As → "Financial_Sales_Day1.pbix"
+✅ Completion Checklist
+
+ * Dataset loaded and cleaned
+
+*  Columns renamed properly
+
+*  Star schema created (Fact + 3 Dimensions)
+
+*  File saved as .pbix
+
+🎯 Pro Tip: Always verify your DateTable covers your data range (2013-2015) before building reports!
