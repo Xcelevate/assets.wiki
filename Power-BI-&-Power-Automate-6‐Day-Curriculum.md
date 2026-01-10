@@ -125,16 +125,18 @@ YTD Sales = TOTALYTD([Total Sales], Date[Date])
 Open: "Financial_Sales_Day1.pbix"
 
 ✅ 1. Complete Star Schema (Model View)
-Date → DateTable[Date] (Many:1)
-Product → Dim_Products[Product] (Many:1)
-Country → Dim_Customers[Country] (Many:1)
+* Date → DateTable[Date] (Many:1)
+* Product → Dim_Products[Product] (Many:1)
+* Country → Dim_Customers[Country] (Many:1)
+
 ✅ 2. DAX Measures (New Measure)
-Total Sales = SUM(Fact_Sales[Sales])
-Total Profit = SUM(Fact_Sales[Profit])
-YTD Sales = TOTALYTD([Total Sales], DateTable[Date])
-Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
-Sales per Region = 
-CALCULATE([Total Sales], ALLEXCEPT(Dim_Customers, Dim_Customers[Region]))
+* Total Sales = SUM(Fact_Sales[Sales])
+* Total Profit = SUM(Fact_Sales[Profit])
+* YTD Sales = TOTALYTD([Total Sales], DateTable[Date])
+* Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+* Sales per Region = 
+* CALCULATE([Total Sales], ALLEXCEPT(Dim_Customers, Dim_Customers[Region]))
+
 ✅ 3. Build 8 Visuals Dashboard
 🎯 **KPI Cards (3):**
 • Total Sales ($818,127)
@@ -148,6 +150,7 @@ CALCULATE([Total Sales], ALLEXCEPT(Dim_Customers, Dim_Customers[Region]))
 • Matrix: Segment vs Region (Profit)
 
 🔽 **Slicers:** Year, Segment, Region
+
 ✅ 4. Row Level Security
 Manage Roles → "RegionManager"
 [Region] = USERPRINCIPALNAME()
