@@ -50,20 +50,20 @@
 ### **✋ Hands-On / Practice**
 Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
 
-✅ Remove duplicates (CustomerID + OrderID)
+Remove Duplicates:
+• Select: Product + Country columns
+• Home → Remove Rows → Remove Duplicates
 
-✅ Replace null SalesAmount → 0
+Handle Nulls/Errors:
+• Profit column → Replace Errors → 0
+• Discount → Replace Nulls → 0
 
-✅ Fix data types: SalesAmount → Currency, OrderDate → Date
+Fix Data Types:
+• Sales → Currency ($23,376.78 format)
+• Profit → Currency ($11,734.47 format) 
+• Quantity → Whole Number
+• Date → Date (1/6/2014 format)
 
-✅ Rename: Sales_Amount, Order_Date, Product_Category
-
-✅ Create base tables: Fact_Sales, Dim_Customers
-
-💾 Save: "Sales_Project_Day1.pbix"
-
-
----
 
 ## **Power BI – Day 2**
 ### **Data Modeling, DAX & Complete Dashboard**
