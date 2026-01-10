@@ -50,21 +50,48 @@
 ### **✋ Hands-On / Practice**
 Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
 
-Remove Duplicates
-• Select: Product + Country columns
-• Home → Remove Rows → Remove Duplicates
+#### **2. Data Cleaning**
+Remove Duplicates: Product + Country columns → Remove Rows → Remove Duplicates
 
-Handle Nulls/Error
-• Profit column → Replace Errors → 0
-• Discount → Replace Nulls → 0
+Fix Nulls/Errors:
 
-Fix Data Types
-• Sales → Currency ($23,376.78 format)
-• Profit → Currency ($11,734.47 format) 
-• Quantity → Whole Number
-• Date → Date (1/6/2014 format)
+Profit → Replace Errors → 0
 
+Discount → Replace Nulls → 0
 
+Data Types:
+
+Sales → Currency
+
+Profit → Currency
+
+Quantity → Whole Number
+
+Date → Date
+
+#### **3. Rename Columns**
+Sales → Sales_Amount
+Profit → Gross_Profit
+Country → Customer_Country
+Segment → Customer_Segment
+Region → Sales_Region
+Product → Product_Name
+
+#### **4. Create Star Schema**
+Fact Table: Duplicate → "Fact_Sales"
+
+Dimension Tables:
+
+Reference → "Dim_Products" (Product_Name only)
+
+Reference → "Dim_Customers" (Country, Region, Segment)
+
+New Table → "DateTable":
+```dax
+DateTable = 
+CALENDAR(DATE(2013,1,1), DATE(2015,12,31))
+#### **5. Save**
+File → Save As → "Financial_Sales_Day1.pbix"
 ## **Power BI – Day 2**
 ### **Data Modeling, DAX & Complete Dashboard**
 
