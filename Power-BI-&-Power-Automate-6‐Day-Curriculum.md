@@ -42,10 +42,10 @@
 - **Industry Best Practices** for Data Preparation
 
 ### **📥 Practical Resource Guides**
-| Resource | Link |
-|----------|------|
-| [Download Power BI Desktop](https://powerbi.microsoft.com/desktop) | 🔽 Free |
-| [Power BI Overview](https://learn.microsoft.com/power-bi/fundamentals/power-bi-overview) | 📖 Docs |
+| Resource |
+|----------|
+| [Download Power BI Desktop](https://powerbi.microsoft.com/desktop) 
+| [Power BI Overview](https://learn.microsoft.com/power-bi/fundamentals/power-bi-overview)
 
 ### **✋ Hands-On / Practice**
 Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
