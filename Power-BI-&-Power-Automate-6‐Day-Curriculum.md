@@ -10,9 +10,9 @@
 ## 📚 **Books / References**
 | Resource | Link |
 |----------|------|
-| [Microsoft Learn – Power BI](https://learn.microsoft.com/power-bi) | 🟢 Free |
-| [Microsoft Learn – Power Automate](https://learn.microsoft.com/power-automate) | 🟢 Free |
-| [SQLBI DAX Guide](https://dax.guide/) | 🟢 Free |
+| [Microsoft Learn – Power BI](https://learn.microsoft.com/power-bi)
+| [Microsoft Learn – Power Automate](https://learn.microsoft.com/power-automate)
+| [SQLBI DAX Guide](https://dax.guide/)
 
 ---
 
