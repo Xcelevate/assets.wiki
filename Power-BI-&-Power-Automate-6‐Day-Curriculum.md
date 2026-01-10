@@ -46,9 +46,7 @@
 | [Power BI Overview](https://learn.microsoft.com/power-bi/fundamentals/power-bi-overview)
 
 ### **✋ Hands-On / Practice**
-Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
-
-"[Power BI Day 1 Practice](https://github.com/Xcelevate/assets/wiki/Power%E2%80%90BI%E2%80%90Day1%E2%80%90Practice)"
+[Power BI Day 1 Practice](https://github.com/Xcelevate/assets/wiki/Power%E2%80%90BI%E2%80%90Day1%E2%80%90Practice)
 
 ## **Power BI – Day 2**
 ### **Data Modeling, DAX & Complete Dashboard** *(Financial Sample Dataset)*
@@ -80,51 +78,7 @@ YTD Sales = TOTALYTD([Total Sales], Date[Date])
 
 ### **✋ Hands-On / Practice** *(Financial Sample - 7004 Rows)*
 
-Open: "Financial_Sales_Day1.pbix"
-
-✅ 1. Complete Star Schema (Model View)
-
-* Date → DateTable[Date] (Many:1)
-* Product → Dim_Products[Product] (Many:1)
-* Country → Dim_Customers[Country] (Many:1)
-
-✅ 2. DAX Measures (New Measure)
-
-* Total Sales = SUM(Fact_Sales[Sales])
-* Total Profit = SUM(Fact_Sales[Profit])
-* YTD Sales = TOTALYTD([Total Sales], DateTable[Date])
-* Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
-* Sales per Region = 
-* CALCULATE([Total Sales], ALLEXCEPT(Dim_Customers, Dim_Customers[Region]))
-
-✅ 3. Build 8 Visuals Dashboard
-
-🎯 **KPI Cards (3):**
-• Total Sales ($818,127)
-• Total Profit ($281,202) 
-• Profit Margin (34.4%)
-
-📊 **Charts:**
-• Bar: Sales by Region (Central, East, West)
-• Line: Monthly Sales Trend (DateTable[Month])
-• Map: Sales by Country
-• Matrix: Segment vs Region (Profit)
-
-🔽 **Slicers:** Year, Segment, Region
-
-✅ 4. Row Level Security
-Manage Roles → "RegionManager"
-[Region] = USERPRINCIPALNAME()
-Test: View As → "Central" region
-
-✅ 5. Production Deploy
-* ✅ Publish → Pro Workspace "Financial Analytics"
-* ✅ Gateway → Daily Refresh 6AM
-* ✅ Share → Workspace Members
-* ✅ Test RLS across regions
-
-
-
+[Power‐BI‐Day2‐Practice] (https://github.com/Xcelevate/assets/wiki/Power%E2%80%90BI%E2%80%90Day2%E2%80%90Practice)
 ## **Power Automate – Day 3**
 ### **Power Automate Fundamentals**
 
@@ -161,19 +115,7 @@ API Limits: 100,000 calls/day (Premium)
 | [Power Automate Portal](https://make.powerautomate.com/)
 | [Getting Started](https://learn.microsoft.com/power-automate/getting-started)
 ### **✋ Hands-On / Practice**
-✅ Create SharePoint List: "Purchase_Requests"
-(Title, Amount, Status, Requester)
-
-🔊 Simple Alert Flow
-SharePoint item created → Email notification
-
-⏰ Scheduled Flow
-Daily pending items reminder
-
-💾 Save: "Base_Approval_Flow_Day3"
-
-
----
+[Power Automate Day 3: Hands‐On Practice](https://github.com/Xcelevate/assets/wiki/Power-Automate-Day-3:-Hands%E2%80%90On-Practice-%F0%9F%9A%80)
 
 ## **Power Automate – Day 4**
 ### **Flow Logic, Conditions & Variables**
@@ -193,14 +135,7 @@ Daily pending items reminder
 | **OneDrive** | File operations |
 
 ### **✋ Hands-On / Practice**
-**🔄 Enhance Day 3 Flow:**
-✅ Add Condition: Amount > $500
-✅ Variable: ApprovalStatus = "Pending"
-✅ Start/Wait Approval → Manager
-✅ Switch: Approve/Reject → Update SharePoint
-✅ Teams notification (Adaptive Card)
-
----
+[Power Automate Day 4: Hands‐On Practice](https://github.com/Xcelevate/assets/wiki/Power-Automate-Day-4:-Hands%E2%80%90On-Practice)
 
 ## **Power Automate – Day 5**
 ### **Advanced Flows & Error Handling**
@@ -217,12 +152,8 @@ Daily pending items reminder
 
 
 ### **✋ Hands-On / Practice**
-**🏭 Productionize Day 4 Flow:**
-mermaid
-graph TD
-    A[Scope TRY<br/>Day 4 Logic] --> B[Scope CATCH<br/>Log Errors]
-    C[Run After:<br/>Success/Failed/Timed Out]
-    D[Pagination:<br/>5000 items threshold]
+[Power Automate – Day 5](https://github.com/Xcelevate/assets/wiki/Power-Automate-%E2%80%93-Day-5)
+
 Power Automate – Day 6
 Capstone Project: Power BI + Power Automate Integration
 📖 Topics
@@ -237,18 +168,6 @@ Capstone Project: Power BI + Power Automate Integration
 
 **ALM:** Export/Import solutions, Environment promotion
 ✋ Hands-On / Practice
-🎖️ FINAL CAPSTONE: Sales Intelligence Solution
-**MASTER PROJECT** (Power BI Day 2 + Automate)
+[🎖️ FINAL CAPSTONE:](https://github.com/Xcelevate/assets/wiki/Power-Automate-%E2%80%93-Day-6) 
 
-PHASE 1: Power BI Alert
-"Sales < 80% Target" → HTTP POST
 
-PHASE 2: Power Automate Master Flow
-├── Parse alert data (Store, Target, Actual)
-├── Multi-level approval (Day 5 logic)
-├── Planner task + Teams Adaptive Card
-└── Error handling (Day 5)
-
-PHASE 3: Production Deployment
-✅ Pro workspace + Premium environment
-✅ Complete documentation package
