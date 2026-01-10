@@ -50,15 +50,15 @@
 ### **✋ Hands-On / Practice**
 Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
 
-Remove Duplicates:
+Remove Duplicates
 • Select: Product + Country columns
 • Home → Remove Rows → Remove Duplicates
 
-Handle Nulls/Errors:
+Handle Nulls/Error
 • Profit column → Replace Errors → 0
 • Discount → Replace Nulls → 0
 
-Fix Data Types:
+Fix Data Types
 • Sales → Currency ($23,376.78 format)
 • Profit → Currency ($11,734.47 format) 
 • Quantity → Whole Number
