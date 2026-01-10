@@ -87,7 +87,7 @@ Reference → "Dim_Products" (Product_Name only)
 Reference → "Dim_Customers" (Country, Region, Segment)
 
 New Table → "DateTable":
-```dax
+dax
 DateTable = 
 CALENDAR(DATE(2013,1,1), DATE(2015,12,31))
 #### **4. Save**
