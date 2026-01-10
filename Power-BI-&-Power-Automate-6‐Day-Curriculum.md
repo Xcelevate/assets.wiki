@@ -171,7 +171,11 @@ Test: View As → "Central" region
 ### **Power Automate Fundamentals**
 
 **📖 Topics**
-Components: Flows → Triggers → Actions → Connector
+Components:
+> Flows 
+> Triggers 
+> Actions 
+> Connector
 
 
 **🔌 Connector Types**
@@ -194,11 +198,10 @@ Per Flow Plan: Unlimited flows
 API Limits: 100,000 calls/day (Premium)
 
 ### **📥 Practical Resource Guides**
-| Resource | Link |
-|----------|------|
-| [Power Automate Portal](https://make.powerautomate.com/) | 🚀 Live |
-| [Getting Started](https://learn.microsoft.com/power-automate/getting-started) | 📖 Docs |
-
+| Resource |
+|----------|
+| [Power Automate Portal](https://make.powerautomate.com/)
+| [Getting Started](https://learn.microsoft.com/power-automate/getting-started)
 ### **✋ Hands-On / Practice**
 ✅ Create SharePoint List: "Purchase_Requests"
 (Title, Amount, Status, Requester)
@@ -218,9 +221,9 @@ Daily pending items reminder
 ### **Flow Logic, Conditions & Variables**
 
 **📖 Topics**
-Core Actions: Get Items, Create/Update, Email, Teams
-Control Actions: Condition, Apply to Each, Switch, Do Until
-Variables: Initialize, Set, Increment, Arrays
+* Core Actions: Get Items, Create/Update, Email, Teams
+* Control Actions: Condition, Apply to Each, Switch, Do Until
+* Variables: Initialize, Set, Increment, Arrays
 
 
 **🌐 MS Product Integration**
@@ -245,19 +248,19 @@ Variables: Initialize, Set, Increment, Arrays
 ### **Advanced Flows & Error Handling**
 
 **📖 Topics**
-Error Handling: Scope, Run After, Try/Catch Pattern
-Performance: Pagination, Concurrency Control
-Security: Connections, DLP Policies, Environments
+* Error Handling: Scope, Run After, Try/Catch Pattern
+* Performance: Pagination, Concurrency Control
+* Security: Connections, DLP Policies, Environments
 
 **⚙️ Premium Limits**
-40,000 API calls/day
-500MB attachment limit
-30-day run history
+* 40,000 API calls/day
+* 500MB attachment limit
+* 30-day run history
 
 
 ### **✋ Hands-On / Practice**
 **🏭 Productionize Day 4 Flow:**
-```mermaid
+mermaid
 graph TD
     A[Scope TRY<br/>Day 4 Logic] --> B[Scope CATCH<br/>Log Errors]
     C[Run After:<br/>Success/Failed/Timed Out]
