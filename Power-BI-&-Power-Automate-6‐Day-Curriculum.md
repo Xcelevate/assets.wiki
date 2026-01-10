@@ -50,7 +50,7 @@
 ### **✋ Hands-On / Practice**
 Load "[Financial Sample Excel workbook](https://go.microsoft.com/fwlink/?LinkID=521962)"
 
-#### **2. Data Cleaning**
+#### **1. Data Cleaning**
 Remove Duplicates: Product + Country columns → Remove Rows → Remove Duplicates
 
 Fix Nulls/Errors:
@@ -69,7 +69,7 @@ Quantity → Whole Number
 
 Date → Date
 
-#### **3. Rename Columns**
+#### **2. Rename Columns**
 Sales → Sales_Amount
 Profit → Gross_Profit
 Country → Customer_Country
@@ -77,7 +77,7 @@ Segment → Customer_Segment
 Region → Sales_Region
 Product → Product_Name
 
-#### **4. Create Star Schema**
+#### **3. Create Star Schema**
 Fact Table: Duplicate → "Fact_Sales"
 
 Dimension Tables:
@@ -90,7 +90,7 @@ New Table → "DateTable":
 ```dax
 DateTable = 
 CALENDAR(DATE(2013,1,1), DATE(2015,12,31))
-#### **5. Save**
+#### **4. Save**
 File → Save As → "Financial_Sales_Day1.pbix"
 ## **Power BI – Day 2**
 ### **Data Modeling, DAX & Complete Dashboard**
