@@ -1,6 +1,6 @@
 ### Error Handling 
 
-**✋ Hands-On **
+✋ Hands-On 
 
 **Prerequisites:** Day 4 "Day4_Simple_Flow"
 
@@ -8,7 +8,7 @@
 
 ## Step 1: Add TRY Scope (Wrap Day 4 Logic)
 ```
-**Edit** Day 4 flow → Select **Condition + Update item** → **Move to Scope**
+Edit** Day 4 flow → Select **Condition + Update item** → **Move to Scope
 ```
 **Rename Scope → "TRY"**
 
@@ -21,8 +21,8 @@ TRY Scope contains:
 ***
 
 ## Step 2: Add CATCH Scope (Error Handler)
-```
-**After TRY scope** → **New Scope** → Rename "CATCH"
+
+After TRY scope** → **New Scope** → Rename "CATCH"
 
 Inside CATCH → Add:
 1. **Email yourself:**
