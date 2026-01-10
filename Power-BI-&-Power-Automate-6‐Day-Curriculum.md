@@ -8,8 +8,8 @@
 - [ ] **OneDrive & SharePoint** access
 
 ## 📚 **Books / References**
-| Resource | Link |
-|----------|------|
+| Resource |
+|----------|
 | [Microsoft Learn – Power BI](https://learn.microsoft.com/power-bi)
 | [Microsoft Learn – Power Automate](https://learn.microsoft.com/power-automate)
 | [SQLBI DAX Guide](https://dax.guide/)
