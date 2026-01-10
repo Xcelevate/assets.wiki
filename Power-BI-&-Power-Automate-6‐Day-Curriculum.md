@@ -93,35 +93,72 @@ CALENDAR(DATE(2013,1,1), DATE(2015,12,31))
 #### **4. Save**
 File → Save As → "Financial_Sales_Day1.pbix"
 ## **Power BI – Day 2**
-### **Data Modeling, DAX & Complete Dashboard**
+### **Data Modeling, DAX & Complete Dashboard** *(Financial Sample Dataset)*
 
 **📖 Topics**
 - **Data Modeling Concepts**
 - **Fact vs Dimension tables**
-- **Star Schema** implementation
-- Relationships & Cardinality
+- **Star Schema** implementation [web:23]
+- **Relationships & Cardinality**
 - **Date Table** (Industry Mandatory)
 - **Introduction to DAX**
-- Calculated Columns vs Measures
-- Row Context vs Filter Context
+- **Calculated Columns vs Measures**
+- **Row Context vs Filter Context**
 - **Core DAX Functions**
-✅ Add Date table (2024-2026)
-✅ Create relationships (CustomerID, OrderDate)
+
+SUM, COUNT, AVERAGE
+CALCULATE, FILTER
+IF, SWITCH, ALL, ALLEXCEPT, DIVIDE
 
 DAX Measures:
 Total Sales = SUM(Fact_Sales[Sales_Amount])
 YTD Sales = TOTALYTD([Total Sales], Date[Date])
 
-✅ Build 8 visuals:
 
-KPI Card - Bar (Region) - Line (Trend)
+**📊 Power BI Service (Pro)**
+- Publish reports
+- Scheduled Refresh (Gateway)
+- **Row Level Security (RLS)**
 
-Matrix - Slicers (Year/Month)
+### **✋ Hands-On / Practice** *(Financial Sample - 7004 Rows)*
 
-✅ Apply RLS (Region filter)
-✅ Publish to Pro workspace + Gateway refresh
+Open: "Financial_Sales_Day1.pbix"
 
----
+✅ 1. Complete Star Schema (Model View)
+Date → DateTable[Date] (Many:1)
+Product → Dim_Products[Product] (Many:1)
+Country → Dim_Customers[Country] (Many:1)
+✅ 2. DAX Measures (New Measure)
+Total Sales = SUM(Fact_Sales[Sales])
+Total Profit = SUM(Fact_Sales[Profit])
+YTD Sales = TOTALYTD([Total Sales], DateTable[Date])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Sales per Region = 
+CALCULATE([Total Sales], ALLEXCEPT(Dim_Customers, Dim_Customers[Region]))
+✅ 3. Build 8 Visuals Dashboard
+🎯 **KPI Cards (3):**
+• Total Sales ($818,127)
+• Total Profit ($281,202) 
+• Profit Margin (34.4%)
+
+📊 **Charts:**
+• Bar: Sales by Region (Central, East, West)
+• Line: Monthly Sales Trend (DateTable[Month])
+• Map: Sales by Country
+• Matrix: Segment vs Region (Profit)
+
+🔽 **Slicers:** Year, Segment, Region
+✅ 4. Row Level Security
+Manage Roles → "RegionManager"
+[Region] = USERPRINCIPALNAME()
+Test: View As → "Central" region
+✅ 5. Production Deploy
+✅ Publish → Pro Workspace "Financial Analytics"
+✅ Gateway → Daily Refresh 6AM
+✅ Share → Workspace Members
+✅ Test RLS across regions
+
+
 
 ## **Power Automate – Day 3**
 ### **Power Automate Fundamentals**
