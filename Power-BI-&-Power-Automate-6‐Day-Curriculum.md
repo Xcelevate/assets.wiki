@@ -62,7 +62,8 @@ Industry Best Practices for Data Preparation
 ### Practical Resource Guides
 
 Download Power BI Desktop
-https://powerbi.microsoft.com/desktop/
+https://powerbi.microsoft.com/desktop
+
 Power BI Overview
 https://learn.microsoft.com/power-bi/fundamentals/power-bi-overview
 
