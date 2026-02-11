@@ -1,5 +1,7 @@
 # Encryption Basics: The Keys to the Kingdom
 
+Reference: https://github.com/Xcelevate/assets/wiki/network%E2%80%90fundamentals%E2%80%90course
+
 This guide covers the two main ways we protect data: **Symmetric** and **Asymmetric** encryption.
 
 ---
