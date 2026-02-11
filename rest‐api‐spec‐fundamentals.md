@@ -1,5 +1,5 @@
 # CORS Masterclass (Cross-Origin Resource Sharing)
-
+Refrence : https://github.com/[cloudbackenddev/rest-api-spec-fundamentals](https://github.com/cloudbackenddev/rest-api-spec-fundamentals)
 CORS is essential when your API is consumed by browser-based JavaScript applications. This guide covers the theory and provides a hands-on laboratory to master CORS.
 
 ## 1. Theory: Understanding CORS
