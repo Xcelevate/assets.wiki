@@ -1,187 +1,186 @@
-🚀 Final Capstone Project
+🚀 Capstone Project
 Enterprise Integration Using Custom Connector
-🏢 Business Scenario
-Global Travel Risk & Operations Management System
+🏢 Scenario
 
-A multinational travel management company operates across multiple countries.
+A corporate travel management team processes travel requests for employees traveling across cities and countries. Before approving any trip, coordinators must verify external conditions such as weather alerts or travel risk information for the destination.
 
-The company manages:
+At present, coordinators manually check multiple external websites to gather this information. This approach takes time, creates delays, and can lead to inconsistent decisions. There is no centralized system to track risk checks or maintain historical records.
 
-Corporate travel bookings
+The organization plans to build an internal solution using the Microsoft Power Platform that connects to an external public API. The system should retrieve real-time data, evaluate predefined risk rules, notify coordinators when conditions are unsafe, and display results in a dashboard for reference.
 
-Travel risk monitoring
+The solution should demonstrate how enterprise systems connect to external services, automate logic, and present structured information to users. It should also be packaged so it can be moved to another environment.
 
-Regional travel advisory updates
+🎯 Objective
 
-Emergency response alerts
+Design and implement a Travel Risk Monitoring solution that integrates an external API through a Custom Connector and uses Power Platform components to automate evaluation and display results.
 
-Currently, the organization manually checks weather and external risk data before approving travel requests. This process is slow, inconsistent, and error-prone.
+The system should:
 
-The company wants to automate travel risk validation using Microsoft Power Platform.
+Retrieve real-time data from an external service
 
-The solution must be built using:
+Evaluate conditions using defined rules
 
-Microsoft Power Apps
+Store the results for tracking
 
-Microsoft Power Automate
+Notify stakeholders when risk thresholds are met
 
-Custom Connector (built by learner)
+Provide a dashboard for coordinators
 
-🎯 Project Objective
+Be packaged and deployable
 
-Design and implement a Travel Risk Monitoring System that integrates with an external public API using a Custom Connector.
+🔌 External API Integration
 
-The system must:
+Select any public REST API that provides data related to travel conditions (for example, weather or advisory data).
 
-Retrieve real-time external data (e.g., weather or travel advisory API)
+You must:
 
-Analyze conditions
+Create a Custom Connector
 
-Trigger alerts if risk thresholds are met
+Configure authentication
 
-Provide a dashboard for travel coordinators
+Define request parameters
 
-Be packaged and deployable to another environment
+Define response schema
 
-🌍 External Integration Requirement
+Return structured data usable in apps and flows
 
-Learners must:
+The connector should be reusable and securely configured.
 
-Select a public REST API (Weather, Travel Advisory, Risk Index, Currency, etc.)
+⚙️ Automation Requirement
 
-Implement authentication (API Key, Basic, or OAuth 2.0)
+Create a cloud flow that:
 
-Build a fully functional Custom Connector
+Calls the Custom Connector
 
-Properly define request and response schemas
+Retrieves external data
 
-🧩 Functional Requirements
-1️⃣ Custom Connector
+Evaluates risk conditions
 
-The connector must:
+Stores results in a data source
 
-Be created from blank OR imported via OpenAPI
+Sends notifications when risk is detected
 
-Use secure authentication
+The flow must include:
 
-Define at least one action with parameters
+Conditional logic
 
-Handle response schema correctly
+Clear structure
 
-Return structured, usable data
+Basic error handling for API failures or invalid responses
 
-2️⃣ Power Automate Flow
+📱 Application Requirement
 
-A cloud flow must:
+Create a Canvas App for travel coordinators.
 
-Trigger manually or automatically (scheduled)
+The app must:
 
-Call the Custom Connector
+Accept destination input
 
-Evaluate risk conditions using business logic
+Retrieve real-time data
 
-Store data in SharePoint or Dataverse
+Display risk level indicators
 
-Send notifications (Email and/or Teams)
+Show stored historical records
 
-Implement error handling (non-200 responses, invalid data, API failure)
+Display user-friendly error messages
 
-Flow must include structured logic (conditions, scopes, or parallel branches).
+The interface should be clear and organized for daily use.
 
-3️⃣ Power Apps Canvas Application
+🧠 Business Logic
 
-The application must:
+Implement at least two decision rules based on external data.
 
-Allow user input (e.g., destination city or country)
+Examples:
 
-Call the Custom Connector directly or via flow
-
-Display real-time API data
-
-Show risk level indicators (color-coded or status-based)
-
-Display historical records stored from flow
-
-Handle errors gracefully (friendly user message)
-
-4️⃣ Business Logic Requirements
-
-The system must implement at least two decision rules such as:
-
-Temperature exceeds defined threshold
+Temperature exceeds a defined threshold
 
 Severe weather detected
 
-High risk index value
+High advisory level
 
-Restricted travel advisory
+Based on these rules, the system should:
 
-Based on logic:
+Flag destinations
 
-Notify travel manager
+Trigger notifications
 
-Flag destination as high risk
+Indicate unsafe travel status (simulation)
 
-Prevent approval status (simulated)
+🗄 Data Storage
 
-🔐 Security Requirements
+Store evaluated results in a persistent data source such as:
+
+Dataverse
+or
+
+SharePoint
+
+Stored data should allow:
+
+Tracking of previous checks
+
+Display inside the application
+
+Reference for coordinators
+
+🔐 Security
 
 The solution must demonstrate:
 
-Secure credential handling
+Proper authentication setup in the connector
 
-Proper authentication configuration in connector
+Secure handling of credentials
 
-No hardcoded secrets inside app formulas
+No hardcoded secrets in formulas
 
-Use of environment variables (if using solutions)
+Awareness of secure integration practices
 
-📦 Deployment & ALM Requirements
+📦 Deployment
 
-Learners must:
-
-Create a Solution
-
-Add:
+The solution must be created inside a Solution and include:
 
 Custom Connector
 
-Flow
+Cloud Flow
 
 Canvas App
 
-Export solution
+You must:
 
-Import into another environment (simulated or documented)
+Export the solution
 
-Versioning impact must be explained.
+Import into another environment (or document steps)
 
-🛡 Governance Requirement
+Explain how updates or version changes affect the solution
 
-Learners must demonstrate:
+🛡 Governance Awareness
 
-Understanding of DLP policy impact
+Provide a short explanation of:
 
-Classification of Custom Connector
+How DLP policies can affect connectors
 
-Explanation of enterprise data boundary risks
+How external connectors are classified
 
-(Implementation or documented explanation required.)
+Considerations when connecting to external services
 
-📊 Non-Functional Requirements
+📊 Expected Outcome
 
-The solution must demonstrate:
+The completed solution should demonstrate:
+
+External API integration
+
+Functional Custom Connector
+
+Automated risk evaluation
+
+Clear user interface
 
 Error handling
 
-Clean UI design
+Logical naming and structure
 
-Logical naming conventions
+Deployable solution
 
-Modular flow structure
+🧠 Purpose of the Capstone
 
-Performance awareness (avoid unnecessary API calls)
-
-📄 Required Deliverables
-
-Each
+This capstone evaluates the ability to design and build an end-to-end Power Platform solution that integrates with external services, applies business logic, and can be packaged for deployment in an enterprise-style environment.
